@@ -276,6 +276,30 @@
     "usd_in": 34.52,
     "usd_out": 380.93,
     "wallet": "0x8b12f1448c5503ea1fc246374d103a675e5a0905"
+   },
+   {
+    "avg_entry_mcap": 12007,
+    "first_buy_sig": "0xcdb07cfc901bde8a12ddde354521b6b04a3cdb5446dae9ee8d9c968d5a9e8dd7",
+    "first_buy_time": 1796061015,
+    "first_entry_mcap": 12007,
+    "found_at": "2026-11-30T19:16:43.996793+00:00",
+    "hold_fraction_at_target": 0.0,
+    "mint": "0x9eca2565b6cdd6aaae2ec681d9bb716863ea59bc",
+    "multiple": 8.29,
+    "n_trades": 2,
+    "origin": "pons",
+    "pnl_usd": 139.34,
+    "qualified": true,
+    "realised_multiple": 8.29,
+    "still_holding_pct": 0.0,
+    "symbol": "BENI",
+    "tier": "5x+",
+    "total_multiple": 8.29,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 19.11,
+    "usd_out": 158.45,
+    "wallet": "0x8b12f1448c5503ea1fc246374d103a675e5a0905"
    }
   ]
  },
