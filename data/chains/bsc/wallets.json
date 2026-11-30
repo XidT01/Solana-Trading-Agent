@@ -1224,6 +1224,30 @@
     "usd_in": 16.91,
     "usd_out": 177.26,
     "wallet": "0x88904c5817eed868b3b698c13a94a5c4c9591e59"
+   },
+   {
+    "avg_entry_mcap": 4403,
+    "first_buy_sig": "0x1cc43722472b7d157fb266b1f97f0d414ab8f00a8cdf64b39615c8c7d5ea92d9",
+    "first_buy_time": 1796022232,
+    "first_entry_mcap": 4403,
+    "found_at": "2026-11-30T07:36:12.513109+00:00",
+    "hold_fraction_at_target": 0.0,
+    "mint": "0x9cd059e7241d65cbc9089fb4c42f0c305fe17777",
+    "multiple": 6.2,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 93.45,
+    "qualified": true,
+    "realised_multiple": 6.2,
+    "still_holding_pct": 0.0,
+    "symbol": "MEME",
+    "tier": "5x+",
+    "total_multiple": 6.2,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 17.98,
+    "usd_out": 111.43,
+    "wallet": "0x88904c5817eed868b3b698c13a94a5c4c9591e59"
    }
   ]
  },
