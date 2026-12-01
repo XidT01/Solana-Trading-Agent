@@ -387,6 +387,34 @@
    }
   ]
  },
+ "0x2fc2a32f16d683038187b87e0409d122da6f17d4": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8245,
+    "first_buy_sig": "0x7b02be0eb922505bfe03182b6459012614b2a28100cee2a36c9996f542b10037",
+    "first_buy_time": 1796103872,
+    "first_entry_mcap": 7692,
+    "found_at": "2026-12-01T06:07:58.721075+00:00",
+    "hold_fraction_at_target": 0.506,
+    "mint": "0x1d0f2ca8430383fd3382566fb981e361ac4e7777",
+    "multiple": 5.79,
+    "n_trades": 11,
+    "origin": "flap",
+    "pnl_usd": 1287.11,
+    "qualified": true,
+    "realised_multiple": 5.79,
+    "still_holding_pct": 37.9,
+    "symbol": "WCI6900",
+    "tier": "5x+",
+    "total_multiple": 7.17,
+    "transferred_out": false,
+    "unrealised_usd": 288.78,
+    "usd_in": 208.47,
+    "usd_out": 1206.8,
+    "wallet": "0x2fc2a32f16d683038187b87e0409d122da6f17d4"
+   }
+  ]
+ },
  "0x33f3384c9c1b8d0b3d77466cd3823d9503a114cf": {
   "hits": [
    {
@@ -860,6 +888,34 @@
     "usd_in": 171.1,
     "usd_out": 899.66,
     "wallet": "0x5aa68e27c8bbfac0e7a4dff675649f84c73a12bc"
+   }
+  ]
+ },
+ "0x5b2dda1f006a10bd894b308aaaf2309cbea1419f": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8439,
+    "first_buy_sig": "0xcef9891f5ea71233c9bdb34a74b71ae19bedc7b450ecc0f84745b3300410d044",
+    "first_buy_time": 1796103883,
+    "first_entry_mcap": 8439,
+    "found_at": "2026-12-01T06:07:58.721075+00:00",
+    "hold_fraction_at_target": 0.206,
+    "mint": "0x1d0f2ca8430383fd3382566fb981e361ac4e7777",
+    "multiple": 5.28,
+    "n_trades": 12,
+    "origin": "flap",
+    "pnl_usd": 110.17,
+    "qualified": true,
+    "realised_multiple": 5.28,
+    "still_holding_pct": 0.0,
+    "symbol": "WCI6900",
+    "tier": "5x+",
+    "total_multiple": 5.28,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 25.73,
+    "usd_out": 135.9,
+    "wallet": "0x5b2dda1f006a10bd894b308aaaf2309cbea1419f"
    }
   ]
  },
@@ -1472,6 +1528,34 @@
     "usd_in": 52.82,
     "usd_out": 300.97,
     "wallet": "0x90905f1046c6ba91b79fe262a1cad30b55fc3bb0"
+   }
+  ]
+ },
+ "0x95e02ed458ba54fd640f5b3956ff4178aac809d5": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8211,
+    "first_buy_sig": "0x7a329f4b7fd1991fa8b282d605cd425ebf8c83233eca4eb72c20c88eb904e20c",
+    "first_buy_time": 1796103872,
+    "first_entry_mcap": 7692,
+    "found_at": "2026-12-01T06:07:58.721075+00:00",
+    "hold_fraction_at_target": 0.509,
+    "mint": "0x1d0f2ca8430383fd3382566fb981e361ac4e7777",
+    "multiple": 5.82,
+    "n_trades": 11,
+    "origin": "flap",
+    "pnl_usd": 1376.36,
+    "qualified": true,
+    "realised_multiple": 5.82,
+    "still_holding_pct": 38.2,
+    "symbol": "WCI6900",
+    "tier": "5x+",
+    "total_multiple": 7.22,
+    "transferred_out": false,
+    "unrealised_usd": 310.72,
+    "usd_in": 221.14,
+    "usd_out": 1286.79,
+    "wallet": "0x95e02ed458ba54fd640f5b3956ff4178aac809d5"
    }
   ]
  },
