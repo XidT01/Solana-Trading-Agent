@@ -3574,6 +3574,34 @@
    }
   ]
  },
+ "BavuE4KkGf5sNeNie5UymX1MAPBgRAbVkKiB7jWkg2va": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5902,
+    "first_buy_sig": "2VSLy9MuYqatQFmZABz8R7so89jf6vedGUhycttUCEuh47bur7ko5VTAhyVzQCbW5twHJhJ4MYaTtvqr8jA29dJk",
+    "first_buy_time": 1796149697,
+    "first_entry_mcap": 5902,
+    "found_at": "2026-12-01T19:27:21.196875+00:00",
+    "hold_fraction_at_target": 0.526,
+    "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
+    "multiple": 7.02,
+    "n_trades": 27,
+    "origin": "pumpfun",
+    "pnl_sol": 22.0647,
+    "qualified": true,
+    "realised_multiple": 7.02,
+    "sol_in": 1.5015,
+    "sol_out": 10.5348,
+    "still_holding_pct": 46.7,
+    "symbol": "AST",
+    "tier": "5x+",
+    "total_multiple": 15.69,
+    "transferred_out": false,
+    "unrealised_sol": 13.0315,
+    "wallet": "BavuE4KkGf5sNeNie5UymX1MAPBgRAbVkKiB7jWkg2va"
+   }
+  ]
+ },
  "Bgcrbz4BvTdajCbRgAKbwVU4hQcHPYy9Nk5rL9xpA8eu": {
   "hits": [
    {
@@ -5999,6 +6027,34 @@
     "transferred_out": false,
     "unrealised_sol": 0.2651,
     "wallet": "efAkDpEbv5Fjqx58go9f8utbg61SMgoAkqFMD4WuzGn"
+   }
+  ]
+ },
+ "iiie9K3nzRaKmY4SwYEDuFnxZamM3dUgysTa71HEeAT": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6245,
+    "first_buy_sig": "bb8e1BDyWax5Jx34huqgHDX3cZz9F3PdfwFhbZEvmTp1oeZ8dURWw7qYkPZMVHYR2DsjAx75kxbwvdCCwGBAU92",
+    "first_buy_time": 1796146474,
+    "first_entry_mcap": 6245,
+    "found_at": "2026-12-01T19:27:21.196875+00:00",
+    "hold_fraction_at_target": 0.0,
+    "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
+    "multiple": 5.63,
+    "n_trades": 2,
+    "origin": "pumpfun",
+    "pnl_sol": 0.4719,
+    "qualified": true,
+    "realised_multiple": 5.63,
+    "sol_in": 0.102,
+    "sol_out": 0.5739,
+    "still_holding_pct": 0.0,
+    "symbol": "AST",
+    "tier": "5x+",
+    "total_multiple": 5.63,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "iiie9K3nzRaKmY4SwYEDuFnxZamM3dUgysTa71HEeAT"
    }
   ]
  },
