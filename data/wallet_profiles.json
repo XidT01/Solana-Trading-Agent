@@ -520,17 +520,17 @@
   "wins": 1
  },
  "5BFpe4dumhGjeCU59MtgsxhudmtBhMhtf1ppEoTp3iJQ": {
-  "big_wins": 0,
-  "coins_traded": 0,
-  "days_covered": 0,
-  "losses": 0,
-  "median_roi": null,
-  "pnl_sol": 0.0,
-  "profiled_at": "2026-11-30T12:54:37.467384+00:00",
-  "realised_pnl_sol": 0.0,
-  "txs_read": 0,
-  "win_rate": null,
-  "wins": 0
+  "big_wins": 2,
+  "coins_traded": 68,
+  "days_covered": 5.0,
+  "losses": 49,
+  "median_roi": 0.89,
+  "pnl_sol": -8.98,
+  "profiled_at": "2026-12-02T00:23:49.458070+00:00",
+  "realised_pnl_sol": -8.98,
+  "txs_read": 500,
+  "win_rate": 0.279,
+  "wins": 19
  },
  "5BzBjwiKz7tBn5sYA7KzqvwqCjYWdQKdFSirqFhNYJ3Q": {
   "big_wins": 7,
@@ -1937,17 +1937,17 @@
   "wins": 13
  },
  "DVxREzTfTtzjrPt2uxgNnWRfLKrTSxEjeKpoYh2QG5Ud": {
-  "big_wins": 0,
-  "coins_traded": 0,
-  "days_covered": 0,
-  "losses": 0,
-  "median_roi": null,
-  "pnl_sol": 0.0,
-  "profiled_at": "2026-11-30T12:55:08.574532+00:00",
-  "realised_pnl_sol": 0.0,
-  "txs_read": 0,
-  "win_rate": null,
-  "wins": 0
+  "big_wins": 2,
+  "coins_traded": 126,
+  "days_covered": 4.8,
+  "losses": 93,
+  "median_roi": 0.92,
+  "pnl_sol": -12.13,
+  "profiled_at": "2026-12-02T00:25:30.144378+00:00",
+  "realised_pnl_sol": -13.67,
+  "txs_read": 500,
+  "win_rate": 0.262,
+  "wins": 33
  },
  "DXDMXoZSAuNrNLVRqzSjvNGUcVbkyqSA8FkiBTTMwkdY": {
   "big_wins": 0,
@@ -2392,17 +2392,17 @@
   "wins": 10
  },
  "FwaCphi2NiKZYKrFVepjRU7caesEPy6sSrcnNmCX7gQX": {
-  "big_wins": 0,
-  "coins_traded": 0,
-  "days_covered": 0,
-  "losses": 0,
-  "median_roi": null,
-  "pnl_sol": 0.0,
-  "profiled_at": "2026-11-30T13:25:37.759281+00:00",
-  "realised_pnl_sol": 0.0,
-  "txs_read": 0,
-  "win_rate": null,
-  "wins": 0
+  "big_wins": 4,
+  "coins_traded": 15,
+  "days_covered": 7.0,
+  "losses": 6,
+  "median_roi": 1.37,
+  "pnl_sol": 2.09,
+  "profiled_at": "2026-12-02T00:25:37.262634+00:00",
+  "realised_pnl_sol": 2.09,
+  "txs_read": 45,
+  "win_rate": 0.6,
+  "wins": 9
  },
  "FydengGoLB7BYmG7p9hJPqUuucv9uqREPRA714vPLEcc": {
   "big_wins": 0,
