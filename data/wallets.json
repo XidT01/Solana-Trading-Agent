@@ -1087,6 +1087,34 @@
    }
   ]
  },
+ "4yR2DDP8YViZBwHFB6LiudtVCcDh8yfiB123wzSQ2KNz": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8132,
+    "first_buy_sig": "5QzpA1qHq7Z9eDPEgmrUUttGoGoEncebEceTov9P5nMUCSyDo3HHuytkuDZrE9HP3Am69e235VbzGxMqtCDtasJC",
+    "first_buy_time": 1796223891,
+    "first_entry_mcap": 8132,
+    "found_at": "2026-12-02T16:31:58.931454+00:00",
+    "hold_fraction_at_target": 0.015,
+    "mint": "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump",
+    "multiple": 5.73,
+    "n_trades": 37,
+    "origin": "pumpfun",
+    "pnl_sol": 12.7104,
+    "qualified": true,
+    "realised_multiple": 5.73,
+    "sol_in": 2.5695,
+    "sol_out": 14.7232,
+    "still_holding_pct": 1.5,
+    "symbol": "R.I.P-Buffett",
+    "tier": "5x+",
+    "total_multiple": 5.95,
+    "transferred_out": false,
+    "unrealised_sol": 0.5566,
+    "wallet": "4yR2DDP8YViZBwHFB6LiudtVCcDh8yfiB123wzSQ2KNz"
+   }
+  ]
+ },
  "53qJzES8Q14rDvdtQypXhq6UZHTvEcjMUiqWk6ibxXnR": {
   "hits": [
    {
@@ -2204,6 +2232,34 @@
     "transferred_out": false,
     "unrealised_sol": 49.4639,
     "wallet": "7WSDcEgN5GJFTmEdsi61U1hytqLVxDSqoLbazJFsqtav"
+   }
+  ]
+ },
+ "7WrX41ynMRsiqudWK7jGWuFdE5rH649srmYKBnEzHyVM": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5567,
+    "first_buy_sig": "4RL8dwctjUNdspASzPmcGXqD7pP7seSBP6JbvJDUztJC9pv21G6CoG37MS6BFo18cL9e9u9dV4dNtHsq3sAW7x7G",
+    "first_buy_time": 1796223691,
+    "first_entry_mcap": 5567,
+    "found_at": "2026-12-02T16:31:58.931454+00:00",
+    "hold_fraction_at_target": 0.0,
+    "mint": "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump",
+    "multiple": 5.26,
+    "n_trades": 2,
+    "origin": "pumpfun",
+    "pnl_sol": 0.4331,
+    "qualified": true,
+    "realised_multiple": 5.26,
+    "sol_in": 0.1017,
+    "sol_out": 0.5348,
+    "still_holding_pct": 0.0,
+    "symbol": "R.I.P-Buffett",
+    "tier": "5x+",
+    "total_multiple": 5.26,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "7WrX41ynMRsiqudWK7jGWuFdE5rH649srmYKBnEzHyVM"
    }
   ]
  },
@@ -3626,6 +3682,30 @@
     "total_multiple": 15.69,
     "transferred_out": false,
     "unrealised_sol": 13.0315,
+    "wallet": "BavuE4KkGf5sNeNie5UymX1MAPBgRAbVkKiB7jWkg2va"
+   },
+   {
+    "avg_entry_mcap": 5123,
+    "first_buy_sig": "2WfqSJsPnEy4ELTCnWuxUAMsr9JBAtrEWWinQMWiib6VoKw8P45JgZ3siSrSQ9jqpJ4W5AXeKqPox9WvNE6mmEHT",
+    "first_buy_time": 1796223891,
+    "first_entry_mcap": 5123,
+    "found_at": "2026-12-02T16:31:58.931454+00:00",
+    "hold_fraction_at_target": 0.002,
+    "mint": "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump",
+    "multiple": 9.25,
+    "n_trades": 30,
+    "origin": "pumpfun",
+    "pnl_sol": 10.3364,
+    "qualified": true,
+    "realised_multiple": 9.25,
+    "sol_in": 1.2465,
+    "sol_out": 11.5279,
+    "still_holding_pct": 0.2,
+    "symbol": "R.I.P-Buffett",
+    "tier": "5x+",
+    "total_multiple": 9.29,
+    "transferred_out": false,
+    "unrealised_sol": 0.055,
     "wallet": "BavuE4KkGf5sNeNie5UymX1MAPBgRAbVkKiB7jWkg2va"
    }
   ]
