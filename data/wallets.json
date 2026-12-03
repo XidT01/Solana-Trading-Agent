@@ -2095,6 +2095,34 @@
    }
   ]
  },
+ "6ivKY4P9BU2SBqHVndAaHDWWzrnv3ntWt7styFAo2qzw": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3805,
+    "first_buy_sig": "2Q8bXaA9J6d5noy1U4DwRhvGQsyvLUEmKX2TAXk8m8was8dY8M8pAEPZYEPrz5dv696eEKj2jHvQSAtRpbFwBTWV",
+    "first_buy_time": 1796193099,
+    "first_entry_mcap": 3805,
+    "found_at": "2026-12-03T06:12:53.904068+00:00",
+    "hold_fraction_at_target": 0.243,
+    "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
+    "multiple": 5.88,
+    "n_trades": 10,
+    "origin": "pumpfun",
+    "pnl_sol": 12.3796,
+    "qualified": true,
+    "realised_multiple": 5.88,
+    "sol_in": 1.4965,
+    "sol_out": 8.7924,
+    "still_holding_pct": 24.3,
+    "symbol": "Goonberg",
+    "tier": "5x+",
+    "total_multiple": 9.27,
+    "transferred_out": false,
+    "unrealised_sol": 5.0837,
+    "wallet": "6ivKY4P9BU2SBqHVndAaHDWWzrnv3ntWt7styFAo2qzw"
+   }
+  ]
+ },
  "6qfPANVM1CriAPd1CXWUMNBm2TX2SRxGEi1YxBb4iPa9": {
   "hits": [
    {
@@ -2372,6 +2400,34 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "7TFFwVMWvRDMVf6bH41xt94A424Qw5ab2g5x7cTiaL3V"
+   }
+  ]
+ },
+ "7Utf5tBdReWbPHyxw1XvnKLQohXf7BtAhA9UD4hYcSXV": {
+  "hits": [
+   {
+    "avg_entry_mcap": 2016,
+    "first_buy_sig": "3Sd8JpRGD2ahmwcMwBe78Mc4vQbeGY2fyMd9oxKqMFCDcDkCBWPfhDE7iuTbAiYcaSzN52YVhhH5Xsztw2GmBrvu",
+    "first_buy_time": 1796193075,
+    "first_entry_mcap": 2016,
+    "found_at": "2026-12-03T06:12:53.904068+00:00",
+    "hold_fraction_at_target": 0.379,
+    "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
+    "multiple": 8.45,
+    "n_trades": 16,
+    "origin": "pumpfun",
+    "pnl_sol": 17.0633,
+    "qualified": true,
+    "realised_multiple": 8.45,
+    "sol_in": 0.9766,
+    "sol_out": 8.2554,
+    "still_holding_pct": 37.9,
+    "symbol": "Goonberg",
+    "tier": "5x+",
+    "total_multiple": 18.47,
+    "transferred_out": false,
+    "unrealised_sol": 9.7845,
+    "wallet": "7Utf5tBdReWbPHyxw1XvnKLQohXf7BtAhA9UD4hYcSXV"
    }
   ]
  },
@@ -3795,6 +3851,34 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "BMKvvgLhG6jse8Jo7nrpi1ZHocABq4sBgWBbAJBsLv4C"
+   }
+  ]
+ },
+ "BPCao8RtxCSxTYNT8HbYfFhEF1YfvgLLhbLyndcfbYSC": {
+  "hits": [
+   {
+    "avg_entry_mcap": 2253,
+    "first_buy_sig": "4AvgpdbqkRAmzUgBcjPURVQoQezdeYMzKV1KJ4AEtC4PtVRMhmKdaVdLZKWgNgiGaR1dPqX3Lq5kB9A7dJc3tpKY",
+    "first_buy_time": 1796193075,
+    "first_entry_mcap": 2253,
+    "found_at": "2026-12-03T06:12:53.904068+00:00",
+    "hold_fraction_at_target": 0.0,
+    "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
+    "multiple": 7.59,
+    "n_trades": 7,
+    "origin": "pumpfun",
+    "pnl_sol": 5.7246,
+    "qualified": true,
+    "realised_multiple": 7.59,
+    "sol_in": 0.8692,
+    "sol_out": 6.5938,
+    "still_holding_pct": 0.0,
+    "symbol": "Goonberg",
+    "tier": "5x+",
+    "total_multiple": 7.59,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "BPCao8RtxCSxTYNT8HbYfFhEF1YfvgLLhbLyndcfbYSC"
    }
   ]
  },
