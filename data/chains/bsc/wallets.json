@@ -2171,6 +2171,34 @@
    }
   ]
  },
+ "0xcb4c0a2aa9d437fb7b2d308f30982a461ddf30ab": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7397,
+    "first_buy_sig": "0x7202edd785737e5c8b2c951f785aaf4cd42745a33cec24b08c3c63edb2550a74",
+    "first_buy_time": 1796398130,
+    "first_entry_mcap": 7397,
+    "found_at": "2026-12-04T16:46:27.993721+00:00",
+    "hold_fraction_at_target": 0.398,
+    "mint": "0x0e6ddc488ec8f739dc32291e7cdd8fe511227777",
+    "multiple": 7.9,
+    "n_trades": 9,
+    "origin": "flap",
+    "pnl_usd": 2159.57,
+    "qualified": true,
+    "realised_multiple": 7.9,
+    "still_holding_pct": 19.1,
+    "symbol": "miao",
+    "tier": "5x+",
+    "total_multiple": 12.03,
+    "transferred_out": false,
+    "unrealised_usd": 808.46,
+    "usd_in": 195.73,
+    "usd_out": 1546.84,
+    "wallet": "0xcb4c0a2aa9d437fb7b2d308f30982a461ddf30ab"
+   }
+  ]
+ },
  "0xcec078908a1070e03ab3faba932613b2d168f015": {
   "hits": [
    {
