@@ -9,7 +9,7 @@
   "min_multiple": 5,
   "target_mcap_usd": 100000
  },
- "generated_at": "2026-12-04T11:42:05.401176+00:00",
+ "generated_at": "2026-12-05T04:46:36.242943+00:00",
  "leaderboard": [
   {
    "avg_entry_mcap": 10604,
@@ -341,14 +341,19 @@
  "new_wallets": [],
  "passed_tokens": [],
  "pnl_unit": "USD",
- "rejection_reasons": [],
+ "rejection_reasons": [
+  [
+   "low_liquidity",
+   1
+  ]
+ ],
  "stats": {
   "analyzed": 0,
-  "discovered": 2233,
-  "rejected": 0,
-  "runs": 23,
+  "discovered": 4690,
+  "rejected": 1,
+  "runs": 48,
   "skipped": 0,
-  "tokens_checked": 0,
+  "tokens_checked": 1,
   "wallets_10x": 0,
   "wallets_found": 0
  }
