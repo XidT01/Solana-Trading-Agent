@@ -1,6 +1,6 @@
 {
  "122afypNGSwp7NBuEC5EjD5wbN9ydeJaWHUVVxGYukzm": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 59621
  },
@@ -70,9 +70,9 @@
   "peak": 64614
  },
  "2S6fjwaHXcjXuk7Qt3zDKMibk7HiaHfQAnaqWJcFgiwa": {
-  "at": "2026-12-06T11:12:01.874938+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
-  "peak": 34264
+  "peak": 35465
  },
  "2W4qHv6x5k2K61v8gunoKi7bATi6TSA3GP6hSMSLSPqY": {
   "at": "2026-12-06T12:42:01.296676+00:00",
@@ -135,7 +135,7 @@
   "peak": 20526
  },
  "3HUjXQxan19EAU56imcwbsPT3cPh8PjZrnJE9t8Hr1L4": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 44982
  },
@@ -155,7 +155,7 @@
   "peak": 23336
  },
  "3PAbNEHmZBczLqaaHqbB8EnRXeVDWZCS8YGJm5T68999": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 24631
  },
@@ -223,6 +223,11 @@
   "at": "2026-12-06T12:42:01.296676+00:00",
   "cross": null,
   "peak": 56875
+ },
+ "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump": {
+  "at": "2026-12-06T16:28:43.776593+00:00",
+  "cross": null,
+  "peak": 19183
  },
  "4N44Av2zxturWCDHDusjHSuRjVPmmPNnaxRgY1HAhk6V": {
   "at": "2026-12-06T15:58:43.874684+00:00",
@@ -300,7 +305,7 @@
   "peak": 23599
  },
  "5GxrwfGPuMEdugY1ccAVUqKdmpJUVsLuWNKs4KjVge5G": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 34633
  },
@@ -315,7 +320,7 @@
   "peak": 34932
  },
  "5RjMPjEwhmjFirMaCBHkbRsDxKYYGj8geAUyfPNV21ec": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 90199
  },
@@ -330,9 +335,9 @@
   "peak": 20059
  },
  "5jngRiTtDLVKCZx349y6SB8HC96YWDcx3dkTHhkUpump": {
-  "at": "2026-12-06T11:12:01.874938+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
-  "peak": 48293
+  "peak": 48295
  },
  "5jxZxruxPr1wpv17v8BApWZhP7HBtwinA2SnDbfA9RMa": {
   "at": "2026-12-06T14:42:01.497429+00:00",
@@ -420,14 +425,9 @@
   "peak": 63886
  },
  "6XkTF7Ag8USK5VpAjSqvjPEB5zsnuBY42Q8tENGepump": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
-  "peak": 53366
- },
- "6gUqx3VL7KjTCbR6sTC4HYRdHiwZ3jjXjPiDA51z2aqq": {
-  "at": "2026-12-05T16:25:32.656008+00:00",
-  "cross": null,
-  "peak": 23680
+  "peak": 53362
  },
  "6mtrnwKLJCmJj1jzMYCQWPDPwXV8SwbSb9aweKVVkk15": {
   "at": "2026-12-06T08:02:45.078978+00:00",
@@ -455,7 +455,7 @@
   "peak": 35268
  },
  "6yC5u6EEd9dKdtTkr9538NB8LBJqoQ8pgv6kdRP4yhJC": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 24132
  },
@@ -639,11 +639,6 @@
   "cross": null,
   "peak": 34790
  },
- "9HAJwY6N7raBsyq2NToXQyPUgrEH6sNckX4sfQF9G9GY": {
-  "at": "2026-12-06T15:58:43.874684+00:00",
-  "cross": null,
-  "peak": 26027
- },
  "9T5rBs3d5KeGf1CVPa3NQWxaKXq2Skkmmv6WVhLMpump": {
   "at": "2026-12-05T18:01:19.365273+00:00",
   "cross": null,
@@ -765,7 +760,7 @@
   "peak": 64372
  },
  "AuuTFocpQauvCHzBxxLExUYGJZq3wLEEyCe5rcQPZnWU": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 24095
  },
@@ -830,7 +825,7 @@
   "peak": 28157
  },
  "BMW3ae6BvsjAPdR1JafG3aHAiXRJruFSJVZoVSECXvsV": {
-  "at": "2026-12-06T10:12:01.148103+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 22077
  },
@@ -1039,11 +1034,6 @@
   "cross": null,
   "peak": 23539
  },
- "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": {
-  "at": "2026-12-06T11:42:01.517670+00:00",
-  "cross": null,
-  "peak": 24187
- },
  "DfdzqaySixELRnbP9tpEskjD1hu1QT2MK37hrJj8Wnu": {
   "at": "2026-12-05T23:51:48.205570+00:00",
   "cross": null,
@@ -1065,7 +1055,7 @@
   "peak": 74084
  },
  "DxCrDco7EFp8x2dR3GZdXv9MCdWvw4zijJ5osyvzbLaM": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 64922
  },
@@ -1244,11 +1234,6 @@
   "cross": null,
   "peak": 23426
  },
- "GJT8CyqgmfyJk1US65u4ud3dQLcz4nPrsFGqCVHjSTNK": {
-  "at": "2026-12-06T12:12:01.421463+00:00",
-  "cross": null,
-  "peak": 24506
- },
  "GJuycStHBQ6B9sTRJRjbqFHthCNnpCuCatewDa9aK1NE": {
   "at": "2026-12-05T18:01:19.365273+00:00",
   "cross": null,
@@ -1264,11 +1249,6 @@
   "cross": null,
   "peak": 60492
  },
- "GMRLcFNpNbGi3T6JmUn2w8ociyWN3FcPoFQsXLFtoFDh": {
-  "at": "2026-12-05T15:25:32.945659+00:00",
-  "cross": null,
-  "peak": 27523
- },
  "GSfsBoNRCjzuX4sjpbJAunAyGXFwgrP4ojTNRkLtpump": {
   "at": "2026-12-06T07:32:45.084220+00:00",
   "cross": null,
@@ -1280,7 +1260,7 @@
   "peak": 24125
  },
  "GY5MNDUTaE2AsHEWXiKKCjwFZAgrEeWCwwczueJV2uLq": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 89884
  },
@@ -1295,7 +1275,7 @@
   "peak": 20498
  },
  "Ggn4ygyGkoGE3r4MAnYjH7sTYHFTyAvGVPe3aW68dRMQ": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 24100
  },
@@ -1310,7 +1290,7 @@
   "peak": 63825
  },
  "GpiBdpxwKfo4WtfHcBehNYf4hZx1zoWcdBswZgGGmoon": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 71717
  },
@@ -1325,7 +1305,7 @@
   "peak": 42883
  },
  "GvbQrF8L8qme663XZuep4nzRevHXsZRqHZyUZ2XezCFe": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 63552
  },
@@ -1470,9 +1450,9 @@
   "peak": 45723
  },
  "QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
-  "peak": 52534
+  "peak": 52533
  },
  "QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj": {
   "at": "2026-12-06T14:12:01.733646+00:00",
@@ -1485,7 +1465,7 @@
   "peak": 21732
  },
  "Savpp8AkUKzQ7JskfbTKxDQHJPyKdqPwnfqR1Bx2oMw": {
-  "at": "2026-12-06T11:12:01.874938+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 55678
  },
@@ -1500,14 +1480,14 @@
   "peak": 22337
  },
  "WnBjTgnvV3wx9rjEE3Mjybv8L9gqqsGZUujM41gXi2a": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
   "peak": 24091
  },
  "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump": {
-  "at": "2026-12-06T10:42:01.986643+00:00",
+  "at": "2026-12-06T16:28:43.776593+00:00",
   "cross": null,
-  "peak": 63573
+  "peak": 63607
  },
  "ecsPT5goWg49a5CMZfyFDCszYs4joQ7DVEBEn5tmv3J": {
   "at": "2026-12-06T11:12:01.874938+00:00",
@@ -1529,15 +1509,15 @@
   "cross": null,
   "peak": 22240
  },
+ "jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr": {
+  "at": "2026-12-06T16:28:43.776593+00:00",
+  "cross": null,
+  "peak": 94604
+ },
  "kjEdmyyiYkKs3Nk4GMWUgmjZaXDsomZGPpsEHoSpump": {
   "at": "2026-12-06T14:42:01.497429+00:00",
   "cross": null,
   "peak": 1660
- },
- "vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME": {
-  "at": "2026-12-06T11:42:01.517670+00:00",
-  "cross": null,
-  "peak": 94226
  },
  "wcMzi83z3PPQsg8zHZrgDe6919Lw4QqxfsGuM4Yw888": {
   "at": "2026-12-06T15:28:43.155458+00:00",
