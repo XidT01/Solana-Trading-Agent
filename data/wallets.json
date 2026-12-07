@@ -4207,6 +4207,34 @@
    }
   ]
  },
+ "8HVqdLmVwahGUoQmgJiVJMNcDKVgzqb8Uy7X7fzs7aPt": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4680,
+    "first_buy_sig": "5fpaLfpcz1SYh2uGyU4cYWEWRY7F9SpDxSYjM2yzSmnXuXaNG6LTGepKoN13fucai5xxwnivAdsNsHmPvHAWnjUF",
+    "first_buy_time": 1796613905,
+    "first_entry_mcap": 3413,
+    "found_at": "2026-12-07T07:24:23.556724+00:00",
+    "hold_fraction_at_target": 0.15,
+    "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+    "multiple": 7.02,
+    "n_trades": 7,
+    "origin": "pumpfun",
+    "pnl_sol": 1.0083,
+    "qualified": true,
+    "realised_multiple": 7.02,
+    "sol_in": 0.1675,
+    "sol_out": 1.1758,
+    "still_holding_pct": 0.0,
+    "symbol": "TERELAC",
+    "tier": "5x+",
+    "total_multiple": 7.02,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "8HVqdLmVwahGUoQmgJiVJMNcDKVgzqb8Uy7X7fzs7aPt"
+   }
+  ]
+ },
  "8TAPrnBYZPgMYEQmndDm36qsQuFENpPmmRERbwRe9bz9": {
   "hits": [
    {
@@ -4344,6 +4372,34 @@
     "transferred_out": false,
     "unrealised_sol": 659.8857,
     "wallet": "8hvGFZJVNHMDXNn8kNcvseuNMGvs29GXweDYSCHcUVGY"
+   }
+  ]
+ },
+ "8kWCfoBSzCo8iv55gLDuSdELej2bVdF6PuzLLV7GF5Ar": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4731,
+    "first_buy_sig": "2VqcZU5MqYGCyYfK8nw96x1JauHRGB7TbB3tymBy1GqB1Jj9WN6LfeRs6aG3m8LxdZF85Qe4iP9j2uVXdfwAmfcH",
+    "first_buy_time": 1796613905,
+    "first_entry_mcap": 3443,
+    "found_at": "2026-12-07T07:24:23.556724+00:00",
+    "hold_fraction_at_target": 0.153,
+    "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+    "multiple": 7.04,
+    "n_trades": 7,
+    "origin": "pumpfun",
+    "pnl_sol": 1.0345,
+    "qualified": true,
+    "realised_multiple": 7.04,
+    "sol_in": 0.1713,
+    "sol_out": 1.2059,
+    "still_holding_pct": 0.0,
+    "symbol": "TERELAC",
+    "tier": "5x+",
+    "total_multiple": 7.04,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "8kWCfoBSzCo8iv55gLDuSdELej2bVdF6PuzLLV7GF5Ar"
    }
   ]
  },
@@ -4928,6 +4984,30 @@
     "symbol": "VOLTAGEMS",
     "tier": "10x+",
     "total_multiple": 16.38,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "A7dFgT6dyXmHUPvVphDr8Wp12DEZA8ZGudPsMmJSknkn"
+   },
+   {
+    "avg_entry_mcap": 3170,
+    "first_buy_sig": "3M2AsLKi9VVU4LVDDfhZE3ftnVqwJDDzsXnWoRLub2aTqBMLR6rvUDVFPKc9382CQTKqsSiNBgiFMKgdFq68xx61",
+    "first_buy_time": 1796613913,
+    "first_entry_mcap": 3170,
+    "found_at": "2026-12-07T07:24:23.556724+00:00",
+    "hold_fraction_at_target": 0.0,
+    "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+    "multiple": 23.81,
+    "n_trades": 12,
+    "origin": "pumpfun",
+    "pnl_sol": 2.7269,
+    "qualified": true,
+    "realised_multiple": 23.81,
+    "sol_in": 0.1195,
+    "sol_out": 2.8465,
+    "still_holding_pct": 0.0,
+    "symbol": "TERELAC",
+    "tier": "10x+",
+    "total_multiple": 23.81,
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "A7dFgT6dyXmHUPvVphDr8Wp12DEZA8ZGudPsMmJSknkn"
