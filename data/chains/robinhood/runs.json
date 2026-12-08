@@ -20483,5 +20483,23 @@
   "unknown_factories": {},
   "wallets_found": 0,
   "watchlist": 1221
+ },
+ {
+  "analyzed": 0,
+  "at": "2026-12-08T03:03:19.138559+00:00",
+  "below_target_peak": 375,
+  "discovered": 95,
+  "integrity_rejected": 0,
+  "launchpad_rejected": 2,
+  "market_rejected": 0,
+  "rpc_calls": 18,
+  "safety_rejected": 0,
+  "skipped": 0,
+  "too_old": 0,
+  "unknown_factories": {
+   "0x9b4faba4e85972083167dc86cd358473f5a3d42c": 1
+  },
+  "wallets_found": 0,
+  "watchlist": 1213
  }
 ]
