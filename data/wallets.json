@@ -1615,6 +1615,34 @@
    }
   ]
  },
+ "4WKRrJ2LnVEZgnQhkX2dnu8DJKRQ2SnhLy9q96CodoyL": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4937,
+    "first_buy_sig": "8huPUgPteaPWBByHPfseCZtjNGdKauXBtmBNhCCj8WGKszDMLpLQkGRwguqb7H4cMsth3jDnSQvCFtFhUd9drk7",
+    "first_buy_time": 1796670467,
+    "first_entry_mcap": 4937,
+    "found_at": "2026-12-08T08:08:25.368525+00:00",
+    "hold_fraction_at_target": 1.0,
+    "mint": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+    "multiple": 13.22,
+    "n_trades": 4,
+    "origin": "pumpfun",
+    "pnl_sol": 12.7096,
+    "qualified": true,
+    "realised_multiple": 13.22,
+    "sol_in": 1.0402,
+    "sol_out": 13.7499,
+    "still_holding_pct": 0.0,
+    "symbol": "XStrategy",
+    "tier": "10x+",
+    "total_multiple": 13.22,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "4WKRrJ2LnVEZgnQhkX2dnu8DJKRQ2SnhLy9q96CodoyL"
+   }
+  ]
+ },
  "4ZVorwXaM9XMJBrD8VSEqKoRpAN1n8793492NGxgWXMw": {
   "hits": [
    {
@@ -9470,6 +9498,34 @@
    }
   ]
  },
+ "G4zc4qHwiQH8FHXwPHxyEytMdbtC8zoyr2R1pCX1aCet": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4814,
+    "first_buy_sig": "9Wq8LjaZDFKtCJg3MJF7obxX8Ht7muCv5mGB9dkyKst6jXCkik3n3bS5mCrk7nW1S9XbDfcEcSdEa1Z7K4NF1ct",
+    "first_buy_time": 1796670517,
+    "first_entry_mcap": 4814,
+    "found_at": "2026-12-08T08:08:25.368525+00:00",
+    "hold_fraction_at_target": 1.0,
+    "mint": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+    "multiple": 22.09,
+    "n_trades": 3,
+    "origin": "pumpfun",
+    "pnl_sol": 12.4678,
+    "qualified": true,
+    "realised_multiple": 22.09,
+    "sol_in": 0.5911,
+    "sol_out": 13.0589,
+    "still_holding_pct": 0.0,
+    "symbol": "XStrategy",
+    "tier": "10x+",
+    "total_multiple": 22.09,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "G4zc4qHwiQH8FHXwPHxyEytMdbtC8zoyr2R1pCX1aCet"
+   }
+  ]
+ },
  "G67wdkxeWWtNKYCA1wtQB1h1bEeRjN4Hd7V7ykd9mSmU": {
   "hits": [
    {
@@ -10923,6 +10979,34 @@
     "transferred_out": false,
     "unrealised_sol": 29.1182,
     "wallet": "gqh8o1m1D2QZHqucdMU7yFg7uTBbNnnDPsbjbG7iC35"
+   }
+  ]
+ },
+ "ic1HwNRoMnzug8C8MSwxdYGE6GSoc4udHThvK4VvzxJ": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4733,
+    "first_buy_sig": "2N2NQTATpnqi2sG9UyPSGPrTsM2tnbEp5unkNCLwmnVXs8XAsWf2dn4TQHJiqYKgnEEjowQFC3RaGfkwjFVv9wpx",
+    "first_buy_time": 1796670517,
+    "first_entry_mcap": 4733,
+    "found_at": "2026-12-08T08:08:25.368525+00:00",
+    "hold_fraction_at_target": 1.0,
+    "mint": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+    "multiple": 20.05,
+    "n_trades": 4,
+    "origin": "pumpfun",
+    "pnl_sol": 11.4907,
+    "qualified": true,
+    "realised_multiple": 20.05,
+    "sol_in": 0.6031,
+    "sol_out": 12.0938,
+    "still_holding_pct": 0.0,
+    "symbol": "XStrategy",
+    "tier": "10x+",
+    "total_multiple": 20.05,
+    "transferred_out": false,
+    "unrealised_sol": 0.0,
+    "wallet": "ic1HwNRoMnzug8C8MSwxdYGE6GSoc4udHThvK4VvzxJ"
    }
   ]
  },
