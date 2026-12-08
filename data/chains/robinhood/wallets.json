@@ -83,6 +83,62 @@
    }
   ]
  },
+ "0x2dcb5fbfd4c80ed6428b37db30ffc5abf9555b00": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3370,
+    "first_buy_sig": "0x36f155f5ae841844be59d04c405eab4b45703bad622ff24ce182463e647c785e",
+    "first_buy_time": 1796750700,
+    "first_entry_mcap": 3370,
+    "found_at": "2026-12-08T17:31:48.179542+00:00",
+    "hold_fraction_at_target": 1.0,
+    "mint": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7",
+    "multiple": 9.88,
+    "n_trades": 2,
+    "origin": "pons",
+    "pnl_usd": 412.24,
+    "qualified": true,
+    "realised_multiple": 9.88,
+    "still_holding_pct": 0.0,
+    "symbol": "401k",
+    "tier": "5x+",
+    "total_multiple": 9.88,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 46.41,
+    "usd_out": 458.65,
+    "wallet": "0x2dcb5fbfd4c80ed6428b37db30ffc5abf9555b00"
+   }
+  ]
+ },
+ "0x38c9889975e0694b0edd77003a2baec6cd90504d": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3258,
+    "first_buy_sig": "0xfbf9203cb5b831795142746ac647b06c8fc77aff342dc5a8453a437fdc7d99c3",
+    "first_buy_time": 1796750654,
+    "first_entry_mcap": 3258,
+    "found_at": "2026-12-08T17:31:48.179542+00:00",
+    "hold_fraction_at_target": 0.269,
+    "mint": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7",
+    "multiple": 7.62,
+    "n_trades": 13,
+    "origin": "pons",
+    "pnl_usd": 721.71,
+    "qualified": true,
+    "realised_multiple": 7.62,
+    "still_holding_pct": 0.0,
+    "symbol": "401k",
+    "tier": "5x+",
+    "total_multiple": 7.62,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 109.09,
+    "usd_out": 830.81,
+    "wallet": "0x38c9889975e0694b0edd77003a2baec6cd90504d"
+   }
+  ]
+ },
  "0x4cae41c6199219617dfa73343360d6bf4ebf9981": {
   "hits": [
    {
@@ -108,6 +164,34 @@
     "usd_in": 103.12,
     "usd_out": 668.18,
     "wallet": "0x4cae41c6199219617dfa73343360d6bf4ebf9981"
+   }
+  ]
+ },
+ "0x5d0fa1e3af23a00ba7abe7b757c82bad2b643465": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3260,
+    "first_buy_sig": "0x905deebd37459cfef14becb7e32f279c312175b8b137e488769e360973f1778c",
+    "first_buy_time": 1796750655,
+    "first_entry_mcap": 3260,
+    "found_at": "2026-12-08T17:31:48.179542+00:00",
+    "hold_fraction_at_target": 0.165,
+    "mint": "0xb87fdb173279b7e2e8fe92af0ea66b63d7815de7",
+    "multiple": 6.85,
+    "n_trades": 10,
+    "origin": "pons",
+    "pnl_usd": 158.4,
+    "qualified": true,
+    "realised_multiple": 6.85,
+    "still_holding_pct": 0.0,
+    "symbol": "401k",
+    "tier": "5x+",
+    "total_multiple": 6.85,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 27.07,
+    "usd_out": 185.47,
+    "wallet": "0x5d0fa1e3af23a00ba7abe7b757c82bad2b643465"
    }
   ]
  },
