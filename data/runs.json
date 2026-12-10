@@ -23155,5 +23155,21 @@
   "too_old": 2,
   "wallets_found": 0,
   "watchlist": 718
+ },
+ {
+  "analyzed": 1,
+  "at": "2026-12-10T21:04:44.075563+00:00",
+  "below_target_peak": 504,
+  "discovered": 121,
+  "integrity_rejected": 0,
+  "launchpad_rejected": 1,
+  "market_rejected": 0,
+  "rpc_calls": 615,
+  "safety_rejected": 0,
+  "skipped": 1,
+  "sol_usd": 58.85,
+  "too_old": 0,
+  "wallets_found": 0,
+  "watchlist": 715
  }
 ]
