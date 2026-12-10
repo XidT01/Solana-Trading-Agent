@@ -1,0 +1,770 @@
+{
+ "ai_summary": null,
+ "analyzed_by_launchpad": [
+  [
+   "flap",
+   2
+  ]
+ ],
+ "chain": "bsc",
+ "date": "2026-12-10",
+ "filters": {
+  "highlight_multiple": 10,
+  "max_entry_mcap_usd": 30000,
+  "min_multiple": 5,
+  "target_mcap_usd": 100000
+ },
+ "generated_at": "2026-12-10T11:36:35.185036+00:00",
+ "leaderboard": [
+  {
+   "avg_entry_mcap": 4900,
+   "best_multiple": 34.0,
+   "hits": 2,
+   "last_hit": "2026-12-05T23:52:07.229527+00:00",
+   "median_multiple": 19.52,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC",
+    "$FINE"
+   ],
+   "total_pnl": 3805.34,
+   "wallet": "0x79c9554a5f8952e67ea4f988b5dd3b93428d1425"
+  },
+  {
+   "avg_entry_mcap": 4900,
+   "best_multiple": 24.28,
+   "hits": 2,
+   "last_hit": "2026-12-05T23:52:07.229527+00:00",
+   "median_multiple": 15.27,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC",
+    "$FINE"
+   ],
+   "total_pnl": 729.79,
+   "wallet": "0x3c8b73e24bb1a9feb315f871128266ed164d409e"
+  },
+  {
+   "avg_entry_mcap": 6318,
+   "best_multiple": 13.21,
+   "hits": 2,
+   "last_hit": "2026-11-26T04:03:59.779955+00:00",
+   "median_multiple": 9.95,
+   "tenx_hits": 1,
+   "tokens": [
+    "IDRENT",
+    "SPACEXLIFE"
+   ],
+   "total_pnl": 4269.72,
+   "wallet": "0xb750f03e86980a3dffdfad269a88f008bb78ea51"
+  },
+  {
+   "avg_entry_mcap": 7587,
+   "best_multiple": 10.48,
+   "hits": 2,
+   "last_hit": "2026-11-30T07:36:12.513109+00:00",
+   "median_multiple": 8.34,
+   "tenx_hits": 1,
+   "tokens": [
+    "\u5c0f\u732b\u4ed9\u4eba",
+    "MEME"
+   ],
+   "total_pnl": 253.8,
+   "wallet": "0x88904c5817eed868b3b698c13a94a5c4c9591e59"
+  },
+  {
+   "avg_entry_mcap": 10558,
+   "best_multiple": 9.24,
+   "hits": 2,
+   "last_hit": "2026-11-28T03:00:07.812337+00:00",
+   "median_multiple": 7.28,
+   "tenx_hits": 0,
+   "tokens": [
+    "\u732a\u5c0f\u6212",
+    "\u5c0f\u732b\u4ed9\u4eba"
+   ],
+   "total_pnl": 714.52,
+   "wallet": "0x2590e295e8dc4c82d25efd750e6ddee685ba350a"
+  },
+  {
+   "avg_entry_mcap": 6076,
+   "best_multiple": 8.4,
+   "hits": 2,
+   "last_hit": "2026-11-28T02:00:07.197209+00:00",
+   "median_multiple": 7.17,
+   "tenx_hits": 0,
+   "tokens": [
+    "\u53f2\u514b\u8782",
+    "\u8c46\u6d46\u673a"
+   ],
+   "total_pnl": 179.23,
+   "wallet": "0xed7f4bf093aacfcdec514ce1db7786772a9976be"
+  },
+  {
+   "avg_entry_mcap": 3509,
+   "best_multiple": 63.02,
+   "hits": 1,
+   "last_hit": "2026-12-08T06:43:17.594382+00:00",
+   "median_multiple": 63.02,
+   "tenx_hits": 1,
+   "tokens": [
+    "ALM"
+   ],
+   "total_pnl": 1825.4,
+   "wallet": "0x357784eebd93dd40dde54ab69db12d7feae7c0d0"
+  },
+  {
+   "avg_entry_mcap": 3535,
+   "best_multiple": 43.3,
+   "hits": 1,
+   "last_hit": "2026-12-08T06:43:17.594382+00:00",
+   "median_multiple": 43.3,
+   "tenx_hits": 1,
+   "tokens": [
+    "ALM"
+   ],
+   "total_pnl": 513.29,
+   "wallet": "0x72cba34b963b2d3cb0b02df77a3bcb77e3f906bb"
+  },
+  {
+   "avg_entry_mcap": 7384,
+   "best_multiple": 40.77,
+   "hits": 1,
+   "last_hit": "2026-11-30T15:26:24.248816+00:00",
+   "median_multiple": 40.77,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC"
+   ],
+   "total_pnl": 438.05,
+   "wallet": "0x961a2786ce28af6b14a69aefba61c23e56f03f84"
+  },
+  {
+   "avg_entry_mcap": 3527,
+   "best_multiple": 37.82,
+   "hits": 1,
+   "last_hit": "2026-12-08T06:43:17.594382+00:00",
+   "median_multiple": 37.82,
+   "tenx_hits": 1,
+   "tokens": [
+    "ALM"
+   ],
+   "total_pnl": 691.4,
+   "wallet": "0x134b7cc33c401aaadb128a6e61dc300ceefdd945"
+  },
+  {
+   "avg_entry_mcap": 3490,
+   "best_multiple": 30.97,
+   "hits": 1,
+   "last_hit": "2026-12-08T06:43:17.594382+00:00",
+   "median_multiple": 30.97,
+   "tenx_hits": 1,
+   "tokens": [
+    "ALM"
+   ],
+   "total_pnl": 571.24,
+   "wallet": "0xd82270935df0f46521a86f67b7a7438e53784732"
+  },
+  {
+   "avg_entry_mcap": 4119,
+   "best_multiple": 29.04,
+   "hits": 1,
+   "last_hit": "2026-12-02T08:22:43.965841+00:00",
+   "median_multiple": 29.04,
+   "tenx_hits": 1,
+   "tokens": [
+    "\u66b4\u5bcc\u7f8a"
+   ],
+   "total_pnl": 2254.52,
+   "wallet": "0xcf12d1d44a5a3273487b2df796e79da1397fc51e"
+  },
+  {
+   "avg_entry_mcap": 5055,
+   "best_multiple": 24.55,
+   "hits": 1,
+   "last_hit": "2026-12-10T07:42:33.802719+00:00",
+   "median_multiple": 24.55,
+   "tenx_hits": 1,
+   "tokens": [
+    "$1"
+   ],
+   "total_pnl": 13798.44,
+   "wallet": "0x9a6eabf8d413ffafb71ba878ee2b6d8b3c8c542f"
+  },
+  {
+   "avg_entry_mcap": 7334,
+   "best_multiple": 20.62,
+   "hits": 1,
+   "last_hit": "2026-11-22T14:11:27.003207+00:00",
+   "median_multiple": 20.62,
+   "tenx_hits": 1,
+   "tokens": [
+    "\u5927\u80c6\u5e01"
+   ],
+   "total_pnl": 1090.59,
+   "wallet": "0x3951ce0486fdb2d0a5ed24be9d36f666e467c8b5"
+  },
+  {
+   "avg_entry_mcap": 5376,
+   "best_multiple": 17.44,
+   "hits": 1,
+   "last_hit": "2026-12-04T00:04:37.071172+00:00",
+   "median_multiple": 17.44,
+   "tenx_hits": 1,
+   "tokens": [
+    "X"
+   ],
+   "total_pnl": 1317.24,
+   "wallet": "0xf4e6528f5588fc8f7fa13162bc5ade28278dde11"
+  },
+  {
+   "avg_entry_mcap": 4202,
+   "best_multiple": 16.97,
+   "hits": 1,
+   "last_hit": "2026-11-19T07:06:01.465837+00:00",
+   "median_multiple": 16.97,
+   "tenx_hits": 1,
+   "tokens": [
+    "\u4e2d\u56fd\u5236\u9020"
+   ],
+   "total_pnl": 451.81,
+   "wallet": "0x601bd55b1326d10838e5beebc237a6c51e18c520"
+  },
+  {
+   "avg_entry_mcap": 7736,
+   "best_multiple": 16.74,
+   "hits": 1,
+   "last_hit": "2026-11-30T15:26:24.248816+00:00",
+   "median_multiple": 16.74,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC"
+   ],
+   "total_pnl": 2411.13,
+   "wallet": "0x11e0290cf30c4a7aa4f041b2660470c9bf1fb7b4"
+  },
+  {
+   "avg_entry_mcap": 7736,
+   "best_multiple": 16.34,
+   "hits": 1,
+   "last_hit": "2026-11-30T15:26:24.248816+00:00",
+   "median_multiple": 16.34,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC"
+   ],
+   "total_pnl": 976.83,
+   "wallet": "0xbe74e835a5327e0f56dd0abcb47d81c7c3b8c7aa"
+  },
+  {
+   "avg_entry_mcap": 7736,
+   "best_multiple": 15.89,
+   "hits": 1,
+   "last_hit": "2026-11-30T15:26:24.248816+00:00",
+   "median_multiple": 15.89,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC"
+   ],
+   "total_pnl": 2411.77,
+   "wallet": "0xf46ae52a5a4c65a75cbd7cde79f01e3145bef4b3"
+  },
+  {
+   "avg_entry_mcap": 7736,
+   "best_multiple": 15.65,
+   "hits": 1,
+   "last_hit": "2026-11-30T15:26:24.248816+00:00",
+   "median_multiple": 15.65,
+   "tenx_hits": 1,
+   "tokens": [
+    "TCC"
+   ],
+   "total_pnl": 1954.83,
+   "wallet": "0x4b7f601abc634b25d6cb21d33e6f7d2d672d6727"
+  },
+  {
+   "avg_entry_mcap": 3664,
+   "best_multiple": 14.79,
+   "hits": 1,
+   "last_hit": "2026-11-18T09:27:09.772757+00:00",
+   "median_multiple": 14.79,
+   "tenx_hits": 1,
+   "tokens": [
+    "IDRENT"
+   ],
+   "total_pnl": 816.39,
+   "wallet": "0x074e84898a4c2badaafc3cca68260c8b7f53b860"
+  },
+  {
+   "avg_entry_mcap": 3944,
+   "best_multiple": 13.93,
+   "hits": 1,
+   "last_hit": "2026-12-02T08:22:43.965841+00:00",
+   "median_multiple": 13.93,
+   "tenx_hits": 1,
+   "tokens": [
+    "\u66b4\u5bcc\u7f8a"
+   ],
+   "total_pnl": 2624.06,
+   "wallet": "0x9d6c90ad59f121825857a69c5ba0a5f0412b02ea"
+  },
+  {
+   "avg_entry_mcap": 5772,
+   "best_multiple": 13.7,
+   "hits": 1,
+   "last_hit": "2026-11-26T04:03:59.779955+00:00",
+   "median_multiple": 13.7,
+   "tenx_hits": 1,
+   "tokens": [
+    "SPACEXLIFE"
+   ],
+   "total_pnl": 308.33,
+   "wallet": "0x3be4ddc6e67c88de7ef78ac208fb997906dfbb7a"
+  },
+  {
+   "avg_entry_mcap": 4926,
+   "best_multiple": 13.55,
+   "hits": 1,
+   "last_hit": "2026-12-10T06:34:52.179149+00:00",
+   "median_multiple": 13.55,
+   "tenx_hits": 1,
+   "tokens": [
+    "1"
+   ],
+   "total_pnl": 131.78,
+   "wallet": "0x39493285a74434d54688feaed385d3be34b2a6f8"
+  },
+  {
+   "avg_entry_mcap": 5772,
+   "best_multiple": 13.46,
+   "hits": 1,
+   "last_hit": "2026-11-26T04:03:59.779955+00:00",
+   "median_multiple": 13.46,
+   "tenx_hits": 1,
+   "tokens": [
+    "SPACEXLIFE"
+   ],
+   "total_pnl": 3206.9,
+   "wallet": "0xd27eacb4852c9f064db87e2988046ec46d1f30bb"
+  }
+ ],
+ "new_wallets": [
+  {
+   "avg_entry_mcap": 5055,
+   "first_buy_sig": "0x5baf5e5ef54a97e40db56f2c64d21ecdc5a62e362aa4906d02af494e942569bc",
+   "first_buy_time": 1796886921,
+   "first_entry_mcap": 5055,
+   "hold_fraction_at_target": 1.0,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 24.55,
+   "n_trades": 4,
+   "pnl_usd": 13798.44,
+   "qualified": true,
+   "realised_multiple": 24.55,
+   "still_holding_pct": 72.9,
+   "symbol": "$1",
+   "tier": "10x+",
+   "total_multiple": 70.62,
+   "transferred_out": false,
+   "unrealised_usd": 9130.11,
+   "usd_in": 198.2,
+   "usd_out": 4866.52,
+   "wallet": "0x9a6eabf8d413ffafb71ba878ee2b6d8b3c8c542f"
+  },
+  {
+   "avg_entry_mcap": 4926,
+   "first_buy_sig": "0xd55106fb21cda807a0c6cb1e92dfed5cdd0a729842bce732369fe5521e761b60",
+   "first_buy_time": 1796882625,
+   "first_entry_mcap": 4926,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 13.55,
+   "n_trades": 2,
+   "pnl_usd": 131.78,
+   "qualified": true,
+   "realised_multiple": 13.55,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "10x+",
+   "total_multiple": 13.55,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 10.5,
+   "usd_out": 142.28,
+   "wallet": "0x39493285a74434d54688feaed385d3be34b2a6f8"
+  },
+  {
+   "avg_entry_mcap": 7545,
+   "first_buy_sig": "0x1680c749cdbf040d0045d27d40bc1ba02941b60fa75dfe09102f3595900e28b3",
+   "first_buy_time": 1796886947,
+   "first_entry_mcap": 7545,
+   "hold_fraction_at_target": 0.81,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 8.68,
+   "n_trades": 3,
+   "pnl_usd": 1416.08,
+   "qualified": true,
+   "realised_multiple": 8.68,
+   "still_holding_pct": 81.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 42.97,
+   "transferred_out": false,
+   "unrealised_usd": 1156.93,
+   "usd_in": 33.74,
+   "usd_out": 292.89,
+   "wallet": "0xd48e31f39eda3b2b14c3255919646b50e2166e02"
+  },
+  {
+   "avg_entry_mcap": 4628,
+   "first_buy_sig": "0x059860a917b548c3287e90e0c3a6e4c1bcd839d96af241f8132480661b8d37cc",
+   "first_buy_time": 1796882623,
+   "first_entry_mcap": 4628,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 7.16,
+   "n_trades": 35,
+   "pnl_usd": 267.16,
+   "qualified": true,
+   "realised_multiple": 7.16,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 7.16,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 43.4,
+   "usd_out": 310.56,
+   "wallet": "0xaa9a338d8a8c92a52371c2abe13b685d55f18154"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0x19722b9b406d8384d449d06c51d856472c72a643534426b3a1c34df377e19923",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 253.91,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 52.83,
+   "usd_out": 306.74,
+   "wallet": "0xc0e056cc84c4e69c076ca6f219b68752e7c5b068"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0x3697f4f6084fb5c17516d5c9cb91c42ea4e20afb9fdd1f68e955330892968842",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 287.46,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 59.81,
+   "usd_out": 347.27,
+   "wallet": "0xf4aaaec74056004ad77eece4ad7e0f75d04f29a4"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0x6390a61e7757f6480a76c2a8f3df2083bb2077ec4eff8f250ef15b75881e1fda",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 240.21,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 49.98,
+   "usd_out": 290.19,
+   "wallet": "0x75f20171a8bf55281b56e4a6a1775e92dd81f67d"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0x67db9cc2a1e41ec9dbdcf263e4ac81bb60546c012cbc179b4b8a2bbb7e8e436d",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 135.65,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 28.23,
+   "usd_out": 163.88,
+   "wallet": "0xfff5a1cff91cf25c35eaaca77dd21a07805a382a"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0x9387b83a31a098ef5ba2bf6b4355fdbd139b39a4ff76d75a4fa1adc28d243b7d",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 212.84,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 44.29,
+   "usd_out": 257.13,
+   "wallet": "0x99c4ccc5182c19a074c12a3d7c53182a96912679"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0xb99f7e78b2f490cb821192afbbe05c4948614e4a1457d039ba9a1c5a9a4bc4fe",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 203.98,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 42.44,
+   "usd_out": 246.42,
+   "wallet": "0xa6d0ea8d727c1a65f767fd9a00b4002d5a76be54"
+  },
+  {
+   "avg_entry_mcap": 6470,
+   "first_buy_sig": "0xfdba9b1112b94bafdec00e3a48c1835faf7b0725606bb2c54b3a7f26a85b4727",
+   "first_buy_time": 1796882633,
+   "first_entry_mcap": 6470,
+   "hold_fraction_at_target": 0.0,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "multiple": 5.81,
+   "n_trades": 40,
+   "pnl_usd": 123.96,
+   "qualified": true,
+   "realised_multiple": 5.81,
+   "still_holding_pct": 0.0,
+   "symbol": "1",
+   "tier": "5x+",
+   "total_multiple": 5.81,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 25.79,
+   "usd_out": 149.75,
+   "wallet": "0xd804d581fa8f92d2972612f82bc76c501f28f488"
+  },
+  {
+   "avg_entry_mcap": 6395,
+   "first_buy_sig": "0x50f9281ade3117c4256488c2ef169501a0a4b5904eb1c8c1ef8046ed4c0dc94d",
+   "first_buy_time": 1796886935,
+   "first_entry_mcap": 6395,
+   "hold_fraction_at_target": 0.9,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 5.07,
+   "n_trades": 2,
+   "pnl_usd": 776.77,
+   "qualified": true,
+   "realised_multiple": 5.07,
+   "still_holding_pct": 90.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 50.02,
+   "transferred_out": false,
+   "unrealised_usd": 712.22,
+   "usd_in": 15.85,
+   "usd_out": 80.39,
+   "wallet": "0xc56035d0379cc429ca0534826cace31812ce93cd"
+  },
+  {
+   "avg_entry_mcap": 6395,
+   "first_buy_sig": "0x81e47a14ca401b5ba42fecb567693d3aaf079e01103c2cc0c7436c5f42412fc8",
+   "first_buy_time": 1796886935,
+   "first_entry_mcap": 6395,
+   "hold_fraction_at_target": 0.9,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 5.07,
+   "n_trades": 2,
+   "pnl_usd": 1083.97,
+   "qualified": true,
+   "realised_multiple": 5.07,
+   "still_holding_pct": 90.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 50.02,
+   "transferred_out": false,
+   "unrealised_usd": 993.9,
+   "usd_in": 22.11,
+   "usd_out": 112.18,
+   "wallet": "0x630ae8f59f65d02ea6ceab98682f05488f08d0cd"
+  },
+  {
+   "avg_entry_mcap": 6395,
+   "first_buy_sig": "0xd496b80323730eac4cab26417342b169fb529f2d481fd71548e3f49123fdf327",
+   "first_buy_time": 1796886935,
+   "first_entry_mcap": 6395,
+   "hold_fraction_at_target": 0.9,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 5.07,
+   "n_trades": 2,
+   "pnl_usd": 1066.29,
+   "qualified": true,
+   "realised_multiple": 5.07,
+   "still_holding_pct": 90.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 50.02,
+   "transferred_out": false,
+   "unrealised_usd": 977.69,
+   "usd_in": 21.75,
+   "usd_out": 110.35,
+   "wallet": "0x20b6871b68f6b2a70c1a496c4caabcbaa9393b19"
+  },
+  {
+   "avg_entry_mcap": 6395,
+   "first_buy_sig": "0xa7d383a4a879b176de88f9e61aefd65b59bdc856d455b3c642f279dcc3d4d197",
+   "first_buy_time": 1796886935,
+   "first_entry_mcap": 6395,
+   "hold_fraction_at_target": 0.9,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 5.07,
+   "n_trades": 2,
+   "pnl_usd": 830.77,
+   "qualified": true,
+   "realised_multiple": 5.07,
+   "still_holding_pct": 90.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 50.02,
+   "transferred_out": false,
+   "unrealised_usd": 761.74,
+   "usd_in": 16.95,
+   "usd_out": 85.98,
+   "wallet": "0x5d496b41ca33aa46dba45674c21353e2bec57647"
+  },
+  {
+   "avg_entry_mcap": 6395,
+   "first_buy_sig": "0xd1e497bbebe8a9b15c52acbd5feecf7aa2c437eb785605201493f5aadc80a5fc",
+   "first_buy_time": 1796886935,
+   "first_entry_mcap": 6395,
+   "hold_fraction_at_target": 0.9,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 5.07,
+   "n_trades": 2,
+   "pnl_usd": 1052.24,
+   "qualified": true,
+   "realised_multiple": 5.07,
+   "still_holding_pct": 90.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 50.02,
+   "transferred_out": false,
+   "unrealised_usd": 964.8,
+   "usd_in": 21.47,
+   "usd_out": 108.9,
+   "wallet": "0x2ec92681cf77c3ecc8659c91e624ae3eb5f27b33"
+  },
+  {
+   "avg_entry_mcap": 6395,
+   "first_buy_sig": "0x9606561a4737263ef98b3a2218df04869d762f306691063586bdedaf90cafadc",
+   "first_buy_time": 1796886935,
+   "first_entry_mcap": 6395,
+   "hold_fraction_at_target": 0.9,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "multiple": 5.05,
+   "n_trades": 2,
+   "pnl_usd": 870.43,
+   "qualified": true,
+   "realised_multiple": 5.05,
+   "still_holding_pct": 90.0,
+   "symbol": "$1",
+   "tier": "5x+",
+   "total_multiple": 50.0,
+   "transferred_out": false,
+   "unrealised_usd": 798.41,
+   "usd_in": 17.76,
+   "usd_out": 89.78,
+   "wallet": "0xe593b6af0898cf55d00c58298125b7d8dff436a2"
+  }
+ ],
+ "passed_tokens": [
+  {
+   "early_buyers_checked": 26,
+   "liquidity_usd": 43172.85,
+   "mcap_usd": 319467,
+   "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+   "origin": "flap",
+   "symbol": "$1",
+   "url": "https://dexscreener.com/bsc/0x3f3cd60a9850f55dbefdb4b1d4f746a54e79668d",
+   "wallets_found": 8
+  },
+  {
+   "early_buyers_checked": 50,
+   "liquidity_usd": 18285.56,
+   "mcap_usd": 53326,
+   "mint": "0xbdbc5a1b12b11229da25a0d9e0652be0536a7777",
+   "origin": "flap",
+   "symbol": "1",
+   "url": "https://dexscreener.com/bsc/0x4ae41f0f55a2d220871018eb57615557737e140b",
+   "wallets_found": 9
+  }
+ ],
+ "pnl_unit": "USD",
+ "rejection_reasons": [
+  [
+   "low_liquidity",
+   1
+  ],
+  [
+   "never_pumped",
+   1
+  ]
+ ],
+ "stats": {
+  "analyzed": 2,
+  "discovered": 2094,
+  "rejected": 2,
+  "runs": 22,
+  "skipped": 0,
+  "tokens_checked": 4,
+  "wallets_10x": 2,
+  "wallets_found": 17
+ }
+}
