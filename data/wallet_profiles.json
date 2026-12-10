@@ -1157,17 +1157,17 @@
   "wins": 38
  },
  "5kpVHAHmyzRFZKjn85NDHGn9HbegWfnVFMGWCEMZHNHd": {
-  "big_wins": 3,
-  "coins_traded": 71,
-  "days_covered": 0.5,
-  "losses": 53,
-  "median_roi": 0.85,
-  "pnl_sol": 0.32,
-  "profiled_at": "2026-12-07T10:36:54.377800+00:00",
-  "realised_pnl_sol": -4.74,
+  "big_wins": 5,
+  "coins_traded": 95,
+  "days_covered": 0.6,
+  "losses": 69,
+  "median_roi": 0.89,
+  "pnl_sol": 14.39,
+  "profiled_at": "2026-12-10T02:13:29.263841+00:00",
+  "realised_pnl_sol": -0.37,
   "txs_read": 500,
-  "win_rate": 0.254,
-  "wins": 18
+  "win_rate": 0.274,
+  "wins": 26
  },
  "5qVUZi4JRKeDobzyofNaSag6skzSXfGTUJ5VxxKEwkFJ": {
   "big_wins": 1,
@@ -3030,16 +3030,16 @@
  },
  "CJ4LQpzuJifnkWt1X4vftXuqXkypvZfKLV9uLaeYKnMz": {
   "big_wins": 2,
-  "coins_traded": 91,
-  "days_covered": 0.6,
-  "losses": 61,
-  "median_roi": 0.92,
-  "pnl_sol": -0.82,
-  "profiled_at": "2026-12-07T11:04:10.383400+00:00",
-  "realised_pnl_sol": -1.33,
+  "coins_traded": 113,
+  "days_covered": 0.5,
+  "losses": 77,
+  "median_roi": 0.94,
+  "pnl_sol": -0.02,
+  "profiled_at": "2026-12-10T02:15:08.574421+00:00",
+  "realised_pnl_sol": -2.23,
   "txs_read": 500,
-  "win_rate": 0.33,
-  "wins": 30
+  "win_rate": 0.319,
+  "wins": 36
  },
  "CJh6sU7gLdRBUhA13MMDU9RkriyLdz4mMJR7tEtg6naF": {
   "big_wins": 1,
@@ -5128,9 +5128,9 @@
   "losses": 26,
   "median_roi": 0.9,
   "pnl_sol": -6.59,
-  "profiled_at": "2026-12-07T11:05:41.583114+00:00",
+  "profiled_at": "2026-12-10T02:16:41.697021+00:00",
   "realised_pnl_sol": -6.59,
-  "txs_read": 448,
+  "txs_read": 449,
   "win_rate": 0.257,
   "wins": 9
  },
