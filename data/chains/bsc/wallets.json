@@ -559,6 +559,34 @@
    }
   ]
  },
+ "0x20b6871b68f6b2a70c1a496c4caabcbaa9393b19": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6395,
+    "first_buy_sig": "0xd496b80323730eac4cab26417342b169fb529f2d481fd71548e3f49123fdf327",
+    "first_buy_time": 1796886935,
+    "first_entry_mcap": 6395,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.9,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 5.07,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 1066.29,
+    "qualified": true,
+    "realised_multiple": 5.07,
+    "still_holding_pct": 90.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 50.02,
+    "transferred_out": false,
+    "unrealised_usd": 977.69,
+    "usd_in": 21.75,
+    "usd_out": 110.35,
+    "wallet": "0x20b6871b68f6b2a70c1a496c4caabcbaa9393b19"
+   }
+  ]
+ },
  "0x21e7b57fb2dc219ffe2aa8edaa914981122842d6": {
   "hits": [
    {
@@ -692,6 +720,34 @@
     "usd_in": 58.32,
     "usd_out": 502.13,
     "wallet": "0x2e5453a5f77a80fe7bfd09d98fd53d2cf2f46bbc"
+   }
+  ]
+ },
+ "0x2ec92681cf77c3ecc8659c91e624ae3eb5f27b33": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6395,
+    "first_buy_sig": "0xd1e497bbebe8a9b15c52acbd5feecf7aa2c437eb785605201493f5aadc80a5fc",
+    "first_buy_time": 1796886935,
+    "first_entry_mcap": 6395,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.9,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 5.07,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 1052.24,
+    "qualified": true,
+    "realised_multiple": 5.07,
+    "still_holding_pct": 90.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 50.02,
+    "transferred_out": false,
+    "unrealised_usd": 964.8,
+    "usd_in": 21.47,
+    "usd_out": 108.9,
+    "wallet": "0x2ec92681cf77c3ecc8659c91e624ae3eb5f27b33"
    }
   ]
  },
@@ -1447,6 +1503,34 @@
    }
   ]
  },
+ "0x5d496b41ca33aa46dba45674c21353e2bec57647": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6395,
+    "first_buy_sig": "0xa7d383a4a879b176de88f9e61aefd65b59bdc856d455b3c642f279dcc3d4d197",
+    "first_buy_time": 1796886935,
+    "first_entry_mcap": 6395,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.9,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 5.07,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 830.77,
+    "qualified": true,
+    "realised_multiple": 5.07,
+    "still_holding_pct": 90.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 50.02,
+    "transferred_out": false,
+    "unrealised_usd": 761.74,
+    "usd_in": 16.95,
+    "usd_out": 85.98,
+    "wallet": "0x5d496b41ca33aa46dba45674c21353e2bec57647"
+   }
+  ]
+ },
  "0x5d568ea6453d63ce00129bd231491a1508b2f93e": {
   "hits": [
    {
@@ -1556,6 +1640,34 @@
     "usd_in": 50.0,
     "usd_out": 290.35,
     "wallet": "0x62c4cb25e4aba2fa98d4a7738b107c52759fe80f"
+   }
+  ]
+ },
+ "0x630ae8f59f65d02ea6ceab98682f05488f08d0cd": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6395,
+    "first_buy_sig": "0x81e47a14ca401b5ba42fecb567693d3aaf079e01103c2cc0c7436c5f42412fc8",
+    "first_buy_time": 1796886935,
+    "first_entry_mcap": 6395,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.9,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 5.07,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 1083.97,
+    "qualified": true,
+    "realised_multiple": 5.07,
+    "still_holding_pct": 90.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 50.02,
+    "transferred_out": false,
+    "unrealised_usd": 993.9,
+    "usd_in": 22.11,
+    "usd_out": 112.18,
+    "wallet": "0x630ae8f59f65d02ea6ceab98682f05488f08d0cd"
    }
   ]
  },
@@ -2531,6 +2643,34 @@
    }
   ]
  },
+ "0x9a6eabf8d413ffafb71ba878ee2b6d8b3c8c542f": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5055,
+    "first_buy_sig": "0x5baf5e5ef54a97e40db56f2c64d21ecdc5a62e362aa4906d02af494e942569bc",
+    "first_buy_time": 1796886921,
+    "first_entry_mcap": 5055,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 1.0,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 24.55,
+    "n_trades": 4,
+    "origin": "flap",
+    "pnl_usd": 13798.44,
+    "qualified": true,
+    "realised_multiple": 24.55,
+    "still_holding_pct": 72.9,
+    "symbol": "$1",
+    "tier": "10x+",
+    "total_multiple": 70.62,
+    "transferred_out": false,
+    "unrealised_usd": 9130.11,
+    "usd_in": 198.2,
+    "usd_out": 4866.52,
+    "wallet": "0x9a6eabf8d413ffafb71ba878ee2b6d8b3c8c542f"
+   }
+  ]
+ },
  "0x9d6c90ad59f121825857a69c5ba0a5f0412b02ea": {
   "hits": [
    {
@@ -3227,6 +3367,34 @@
    }
   ]
  },
+ "0xc56035d0379cc429ca0534826cace31812ce93cd": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6395,
+    "first_buy_sig": "0x50f9281ade3117c4256488c2ef169501a0a4b5904eb1c8c1ef8046ed4c0dc94d",
+    "first_buy_time": 1796886935,
+    "first_entry_mcap": 6395,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.9,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 5.07,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 776.77,
+    "qualified": true,
+    "realised_multiple": 5.07,
+    "still_holding_pct": 90.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 50.02,
+    "transferred_out": false,
+    "unrealised_usd": 712.22,
+    "usd_in": 15.85,
+    "usd_out": 80.39,
+    "wallet": "0xc56035d0379cc429ca0534826cace31812ce93cd"
+   }
+  ]
+ },
  "0xc7c5a32cd4bcb1d8c9dc9b5306aff09a7836bbf1": {
   "hits": [
    {
@@ -3476,6 +3644,34 @@
     "usd_in": 104.48,
     "usd_out": 1406.21,
     "wallet": "0xd27eacb4852c9f064db87e2988046ec46d1f30bb"
+   }
+  ]
+ },
+ "0xd48e31f39eda3b2b14c3255919646b50e2166e02": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7545,
+    "first_buy_sig": "0x1680c749cdbf040d0045d27d40bc1ba02941b60fa75dfe09102f3595900e28b3",
+    "first_buy_time": 1796886947,
+    "first_entry_mcap": 7545,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.81,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 8.68,
+    "n_trades": 3,
+    "origin": "flap",
+    "pnl_usd": 1416.08,
+    "qualified": true,
+    "realised_multiple": 8.68,
+    "still_holding_pct": 81.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 42.97,
+    "transferred_out": false,
+    "unrealised_usd": 1156.93,
+    "usd_in": 33.74,
+    "usd_out": 292.89,
+    "wallet": "0xd48e31f39eda3b2b14c3255919646b50e2166e02"
    }
   ]
  },
@@ -3812,6 +4008,34 @@
     "usd_in": 11.05,
     "usd_out": 127.07,
     "wallet": "0xe285f5589adce4d5b22bfc8f9d83a280d1dbffa9"
+   }
+  ]
+ },
+ "0xe593b6af0898cf55d00c58298125b7d8dff436a2": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6395,
+    "first_buy_sig": "0x9606561a4737263ef98b3a2218df04869d762f306691063586bdedaf90cafadc",
+    "first_buy_time": 1796886935,
+    "first_entry_mcap": 6395,
+    "found_at": "2026-12-10T07:42:33.802719+00:00",
+    "hold_fraction_at_target": 0.9,
+    "mint": "0x71e6dd8249b5eb61abe103e35175924d21df7777",
+    "multiple": 5.05,
+    "n_trades": 2,
+    "origin": "flap",
+    "pnl_usd": 870.43,
+    "qualified": true,
+    "realised_multiple": 5.05,
+    "still_holding_pct": 90.0,
+    "symbol": "$1",
+    "tier": "5x+",
+    "total_multiple": 50.0,
+    "transferred_out": false,
+    "unrealised_usd": 798.41,
+    "usd_in": 17.76,
+    "usd_out": 89.78,
+    "wallet": "0xe593b6af0898cf55d00c58298125b7d8dff436a2"
    }
   ]
  },
