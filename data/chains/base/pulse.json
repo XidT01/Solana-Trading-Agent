@@ -214,15 +214,29 @@
    "0x519cd3e5a861e189e755e7ea68207f1618202f43",
    "0x0e6c1146112a56c5a996ae194213a5529eeff479",
    "0xfb114355fccbbfc024a0388ede29d376f826d310",
-   "0xeb0802deee93f8194e08993ebf79e37214e127c1"
+   "0xeb0802deee93f8194e08993ebf79e37214e127c1",
+   "0x68e19777f71be07b816a23f2aacef59af7776856",
+   "0x5b4c4a603677dcfbfa7d1218e991d9d4083bf74d",
+   "0x72d2b83bb362295e0314c47b927ae2255dc38514",
+   "0x0d263af6bc6dedc803872fe9f7945a39ae201236",
+   "0xe9d42d0705befbc26b87ac6b2dd1ccdf02ac7757",
+   "0xa930e5df5f2803b9800fe74f794d3d6455c35e7c",
+   "0x6464d3992f40484f7aaef0f44934295b70a75b88",
+   "0x7c92b2d1dc2cf9ffe2bba2b99a56de2a62431670",
+   "0xe46e95fe4709bce6df97872261245c14b1673324",
+   "0x7af874f62a7a8d3423cbd330c051d1f52240d235",
+   "0x7bc208918a5cb90d48b7d23340e723a5188ee471",
+   "0xa6eaa79fa491ac838c0e46dc21b3712b62adb7c1",
+   "0x90be03f24865380ff4709ae68bf30daa2fe99698",
+   "0x7be034a225051794c604c1bd675c07e2b7f21f63"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 214
+   "zora": 228
   },
-  "near_sum": 1616,
-  "new_sum": 1620,
+  "near_sum": 1736,
+  "new_sum": 1740,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -245,7 +259,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 27,
+  "samples": 29,
   "words": {
    "castro": 3,
    "cobalt": 6,
@@ -253,7 +267,7 @@
    "court": 3,
    "courtroom": 3,
    "dictator": 17,
-   "everyone": 11,
+   "everyone": 18,
    "faucat": 3,
    "ffun": 7,
    "final": 3,
@@ -270,8 +284,8 @@
    "live": 6,
    "man": 3,
    "metadex": 3,
-   "near": 11,
-   "nife": 11,
+   "near": 18,
+   "nife": 18,
    "nora": 7,
    "peace": 5,
    "protocol": 3,

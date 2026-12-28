@@ -1112,5 +1112,41 @@
   "usd": 112,
   "wallet": "0x66e7d1fc6e7ee7ef3aeae9413f6dee0bbb14c843",
   "who": " (1 win, best 10.2x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-28T19:36:19+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 17%"
+  ],
+  "grade": "A",
+  "mcap": 560038,
+  "reject": [],
+  "score": 95,
+  "symbol": "2027",
+  "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+  "type": "buy",
+  "usd": 498,
+  "wallet": "AkCckJHuEpcRoW2vFGXNd5m3HcdAkUHsoHcd8oivsTa1",
+  "who": " (1 win, best 23.1x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-28T19:38:40+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 9776,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ALCOVE",
+  "token": "0x9f157b74060033b1686e621a369343dfc973cccc",
+  "type": "buy",
+  "usd": 148,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
  }
 ]
