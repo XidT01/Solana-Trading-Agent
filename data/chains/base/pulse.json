@@ -153,15 +153,20 @@
    "0x0bec3d224e62376d9da4aafda201c462f9c85569",
    "0xd19a6796a73779d71e88022e479eb5b227119a30",
    "0x9854f04c3b4e17585cf62bf1a99e098bed95ef42",
-   "0x971206c2dae955d3d8c3c8664b252f2bf43653ef"
+   "0x971206c2dae955d3d8c3c8664b252f2bf43653ef",
+   "0xeabcdbe9d8da0c775cdc324f26f68bbb0ff4eb15",
+   "0xae443a0068b345ee5e29d1038e972098039f1592",
+   "0xbcb899dfabb362be8358cfa674651d60597d8cfb",
+   "0x6451a861ed3d399b93ccf0e8eb8a48c96f44eb75",
+   "0x932b2174449ec9a6c73c5dc1a5a482f61276f9cd"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 153
+   "zora": 158
   },
-  "near_sum": 1076,
-  "new_sum": 1080,
+  "near_sum": 1136,
+  "new_sum": 1140,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -184,7 +189,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 18,
+  "samples": 19,
   "words": {
    "castro": 3,
    "cat": 2,
@@ -203,6 +208,7 @@
    "future": 3,
    "goge": 3,
    "gogecoin": 3,
+   "gpro": 3,
    "grown": 2,
    "lab": 2,
    "launchpad": 4,
@@ -213,10 +219,9 @@
    "oil": 2,
    "openrattle": 2,
    "peace": 5,
-   "protocol": 2,
+   "protocol": 3,
    "rattle": 2,
    "solangeles": 2,
-   "staffa": 2,
    "states": 3,
    "test": 4,
    "trump": 22,
