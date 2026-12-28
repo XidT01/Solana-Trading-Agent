@@ -80,8 +80,8 @@
    "flap": 70,
    "fourmeme": 2
   },
-  "near_sum": 1380,
-  "new_sum": 1380,
+  "near_sum": 1500,
+  "new_sum": 1500,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -183,6 +183,11 @@
     "peak": 233471,
     "symbol": "CStock"
    },
+   "0xca520000000000000000003f81784a7ecd027777": {
+    "launchpad": "flap_pve",
+    "peak": 182668,
+    "symbol": "BLOB"
+   },
    "0xca5200000000000000000086742a7547e4727777": {
     "launchpad": "flap_pve",
     "peak": 136517,
@@ -205,7 +210,7 @@
    },
    "0xca52000000000000000000d42f6971bcb0007777": {
     "launchpad": "flap_pve",
-    "peak": 126746,
+    "peak": 143015,
     "symbol": "USDX"
    },
    "0xdbef02ee0459439a3fddd113ea997b34ce0a7777": {
@@ -224,13 +229,14 @@
     "symbol": "\u7a7a\u6c14\u5e01"
    }
   },
-  "samples": 23,
+  "samples": 25,
   "words": {
    "agent": 2,
    "asset": 1,
    "auspicious": 2,
    "ave": 3,
    "awesome": 2,
+   "blob": 2,
    "bottle": 1,
    "captain": 2,
    "cas": 3,
@@ -262,7 +268,6 @@
    "qtswap": 1,
    "quantum": 2,
    "sheep": 6,
-   "souper": 1,
    "ter": 2,
    "usdx": 2,
    "zkore": 2
