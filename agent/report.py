@@ -41,13 +41,26 @@ def reason_key(r: str) -> str:
 CHAIN_NAMES = {"solana": "Solana", "bsc": "BSC", "base": "Base", "robinhood": "Robinhood Chain"}
 
 
+_SOL_USD: list[float] = []
+
+
+def sol_usd_hint() -> float:
+    """SOL price for converting hits from the old on-chain scanner (PnL in SOL): median over its runs."""
+    if not _SOL_USD:
+        prices = [r["sol_usd"] for r in read_json(DATA / "runs.json", []) if r.get("sol_usd")]
+        _SOL_USD.append(statistics.median(prices) if prices else 150.0)
+    return _SOL_USD[0]
+
+
 def pnl_of(h: dict) -> float:
-    """Solana hits carry PnL in SOL, EVM hits in USD."""
-    return h["pnl_sol"] if "pnl_sol" in h else h.get("pnl_usd", 0.0)
+    """PnL in USD. GMGN hits carry USD; old Solana hits carry SOL and are converted."""
+    if "pnl_usd" in h:
+        return h["pnl_usd"]
+    return round(h.get("pnl_sol", 0.0) * sol_usd_hint(), 2)
 
 
 def unit_of(chain: str) -> str:
-    return "SOL" if chain == "solana" else "USD"
+    return "USD"
 
 
 def leaderboard(wallets: dict, until_iso: str, size: int) -> list[dict]:
@@ -119,7 +132,7 @@ def to_markdown(r: dict) -> str:
                          f"{pnl_of(h)} | {h['still_holding_pct']}% |")
     else:
         lines.append("_None today._")
-    lines += ["", "## Leaderboard (campaign to date)", "",
+    lines += ["", "## Leaderboard (all time)", "",
               f"| # | Wallet | Hits | 10x+ hits | Median x | Best x | Avg entry | PnL ({unit}) |",
               "|---|---|---|---|---|---|---|---|"]
     for i, w in enumerate(r["leaderboard"], 1):
@@ -180,9 +193,8 @@ def main(argv=None) -> int:
     cfg = load_config(args.config)
     # GitHub can start the 23:50 run hours late; before 06:00 UTC it still means yesterday's report.
     day = args.date or (utcnow() - timedelta(hours=6)).date().isoformat()
-    c = cfg["campaign"]
-    if not args.force and not (c["start_date"] <= day <= c["end_date"]):
-        log.info("No report: %s is outside the campaign %s..%s", day, c["start_date"], c["end_date"])
+    if not args.force and day < cfg["campaign"]["start_date"]:
+        log.info("No report: %s is before the start date %s", day, cfg["campaign"]["start_date"])
         return 0
     report = build(day, cfg, args.chain)
     md = to_markdown(report)

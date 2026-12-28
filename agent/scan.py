@@ -22,8 +22,8 @@ STABLES = {"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "Es9vMFrzaCERmJfrF4H2
 def in_campaign_window(cfg: dict, now) -> tuple[bool, str]:
     c = cfg["campaign"]
     today = now.date()
-    if today < date.fromisoformat(c["start_date"]) or today > date.fromisoformat(c["end_date"]):
-        return False, f"outside campaign dates {c['start_date']}..{c['end_date']}"
+    if today < date.fromisoformat(c["start_date"]) or (c.get("end_date") and today > date.fromisoformat(c["end_date"])):
+        return False, f"outside campaign dates {c['start_date']}..{c.get('end_date')}"
     start, end = c["scan_hours_utc"]
     if not (start <= now.hour < end):
         return False, f"outside scan hours {start:02d}:00-{end:02d}:00 UTC"

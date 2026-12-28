@@ -174,6 +174,8 @@ def test_campaign_window(cfg):
     assert in_campaign_window(cfg, at("2026-11-15T05:00"))[0]  # around the clock
     cfg["campaign"]["scan_hours_utc"] = [13, 23]
     assert not in_campaign_window(cfg, at("2026-11-15T05:00"))[0]
+    assert in_campaign_window(cfg, at("2027-06-11T15:00"))[0]          # no end date: runs indefinitely
+    cfg["campaign"]["end_date"] = "2026-12-10"
     assert not in_campaign_window(cfg, at("2026-12-11T15:00"))[0]
 
 

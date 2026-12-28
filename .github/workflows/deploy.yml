@@ -30,9 +30,9 @@ jobs:
           mkdir -p public
           cp -r site/. public/
           cp -r data public/data
-          find public/data \( -name seen.json -o -name watchlist.json -o -name peaks.json \) -delete
-          start=$(grep -oP 'start_date: "\K[^"]+' config.yaml); end=$(grep -oP 'end_date: "\K[^"]+' config.yaml)
-          echo "{\"campaign\": {\"start\": \"$start\", \"end\": \"$end\"}}" > public/data/meta.json
+          find public/data \( -name seen.json -o -name watchlist.json -o -name peaks.json -o -name analyzer_state.json \) -delete
+          pip install -q pyyaml
+          python -c "import json, yaml; c = yaml.safe_load(open('config.yaml')); json.dump({'campaign': {'start': c['campaign']['start_date'], 'end': c['campaign'].get('end_date')}, 'source': 'gmgn'}, open('public/data/meta.json', 'w'))"
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

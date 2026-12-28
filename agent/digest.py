@@ -18,10 +18,10 @@ from .common import load_config, read_json, setup_logging, utcnow
 from .report import data_dir
 
 CHAINS = {
-    "solana":    {"name": "Solana", "icon": "🟣", "unit": "SOL", "gmgn": "sol", "explorer": None, "dex": "solana"},
+    "solana":    {"name": "Solana", "icon": "🟣", "unit": "USD", "gmgn": "sol", "explorer": None, "dex": "solana"},
     "bsc":       {"name": "BSC", "icon": "🟡", "unit": "USD", "gmgn": "bsc", "explorer": None, "dex": "bsc"},
     "base":      {"name": "Base", "icon": "🔵", "unit": "USD", "gmgn": "base", "explorer": None, "dex": "base"},
-    "robinhood": {"name": "Robinhood", "icon": "🟢", "unit": "USD", "gmgn": None,
+    "robinhood": {"name": "Robinhood", "icon": "🟢", "unit": "USD", "gmgn": "robinhood",
                   "explorer": "https://robinhoodchain.blockscout.com", "dex": "robinhood"},
 }
 MAX_LEN = 3900          # Telegram's limit is 4096 characters per message
@@ -46,12 +46,13 @@ def money(n: float) -> str:
     return f"${n:,.0f}"
 
 
-def pnl_text(h: dict, unit: str) -> str:
-    v = h.get("pnl_sol", h.get("pnl_usd"))
+def pnl_text(h: dict, unit: str = "USD") -> str:
+    """GMGN hits carry USD; hits from the old Solana scanner carry SOL."""
+    v = h.get("pnl_usd", h.get("pnl_sol"))
     if v is None:
         return ""
     sign = "+" if v >= 0 else "−"
-    return f"{sign}{abs(v):,.1f} SOL" if unit == "SOL" else f"{sign}{money(abs(v))}"
+    return f"{sign}{money(abs(v))}" if "pnl_usd" in h else f"{sign}{abs(v):,.1f} SOL"
 
 
 def wallet_link(chain: str, a: str) -> str:
@@ -84,14 +85,50 @@ def win_rate_text(profiles: dict, wallet: str) -> str:
     return f" · WR {round(p['win_rate'] * 100)}% ({p['coins_traded']})"
 
 
-def chain_section(chain: str, r: dict | None, day: str, profiles: dict | None = None) -> str:
+def pulse_line(p: dict | None) -> str:
+    if not p:
+        return ""
+    mood = {"Hot": "🔥 Hot", "Warm": "🌤 Warm", "Cold": "🧊 Cold"}.get(p.get("mood"), "📡 Market")
+    bits = [f"{p['runners_100k']} coins hit $100K"
+            + (f" (7-day avg {p['runners_avg_7d']:g})" if p.get("runners_avg_7d") is not None else ""),
+            f"{p['graduated']} graduated"]
+    if p.get("hold_rate") is not None:
+        bits.append(f"graduates hold {round(p['hold_rate'] * 100)}% of their peak")
+    line = f"{mood} · " + " · ".join(bits)
+    if p.get("launchpads"):
+        line += "\n🚀 " + ", ".join(f"{esc(k)} {v}" for k, v in p["launchpads"][:3])
+    if p.get("narratives"):
+        line += "\n🗣 Narratives: " + ", ".join(esc(n) for n in p["narratives"][:5])
+    return line
+
+
+def alerts_line(alerts: list[dict], chain: str, day: str) -> str:
+    todays = [a for a in alerts if a.get("chain") == chain and a.get("at", "").startswith(day)]
+    buys = [a for a in todays if a.get("type") == "buy"]
+    if not todays:
+        return ""
+    clusters = len({a["token"] for a in buys if a.get("cluster", 1) >= 2})
+    stars = sum(a.get("type") == "scorecard" for a in todays)
+    bits = [f"{len(buys)} tracked-wallet buy{'s' if len(buys) != 1 else ''}"]
+    if clusters:
+        bits.append(f"{clusters} cluster{'s' if clusters != 1 else ''}")
+    if stars:
+        bits.append(f"{stars} high-score coin{'s' if stars != 1 else ''}")
+    return "🔔 Alerts: " + " · ".join(bits)
+
+
+def chain_section(chain: str, r: dict | None, day: str, profiles: dict | None = None,
+                  pulse: dict | None = None, alerts: list[dict] | None = None) -> str:
     profiles = profiles or {}
     c = CHAINS[chain]
     head = f"{c['icon']} <b>{c['name']}</b>"
     if not r or not r["stats"].get("runs"):
         return f"{head}\n<i>No scans today.</i>"
     s = r["stats"]
-    lines = [f"{head}  ·  {s['runs']} scans · {s['analyzed']} coins analysed · {s['rejected']} unsafe removed"]
+    lines = [f"{head}  ·  {s['analyzed']} coins analysed · {s['rejected']} unsafe removed"]
+    for extra in (pulse_line(pulse), alerts_line(alerts or [], chain, day)):
+        if extra:
+            lines.append(extra)
     new = r.get("new_wallets") or []
     if new:
         tens = sum(1 for h in new if h["multiple"] >= 10)
@@ -120,17 +157,23 @@ def chain_section(chain: str, r: dict | None, day: str, profiles: dict | None = 
     return "\n".join(lines)
 
 
-def build_messages(day: str, reports: dict[str, dict | None], cfg: dict, profiles: dict | None = None) -> list[str]:
+def build_messages(day: str, reports: dict[str, dict | None], cfg: dict, profiles: dict | None = None,
+                   pulses: dict | None = None, alerts: list[dict] | None = None) -> list[str]:
+    """profiles: {chain: {wallet: profile}} (a flat {wallet: profile} is taken as Solana's)."""
+    profiles = profiles or {}
+    if profiles and not set(profiles) <= set(CHAINS):
+        profiles = {"solana": profiles}
+    pulses = pulses or {}
     w = cfg["wallets"]
     nice = date.fromisoformat(day).strftime("%a %d %b")
     total = sum(len((r or {}).get("new_wallets") or []) for r in reports.values())
     tens = sum(1 for r in reports.values() for h in (r or {}).get("new_wallets") or [] if h["multiple"] >= 10)
-    header = (f"📊 <b>Smart Wallet Daily — {nice}</b>\n"
+    header = (f"📊 <b>Memecoin Analyzer Daily — {nice}</b>\n"
               f"<b>{total}</b> new wallet{'s' if total != 1 else ''} today"
               + (f", <b>{tens}</b> at 10x+" if tens else "") + "\n"
               f"<i>Coins that peaked at {money(w['target_mcap_usd'])}+ · entry under {money(w['max_entry_mcap_usd'])}"
-              f" · {w['min_multiple']:g}x+ · WR = win rate across all coins traded recently</i>")
-    sections = [chain_section(k, reports.get(k), day, profiles if k == "solana" else None) for k in CHAINS]
+              f" · {w['min_multiple']:g}x+ · WR = 30-day win rate (coins traded)</i>")
+    sections = [chain_section(k, reports.get(k), day, profiles.get(k), pulses.get(k), alerts) for k in CHAINS]
     footer = "<i>Automated on-chain analysis. Not financial advice.</i>"
     messages, current = [], header
     for sec in sections:  # split between chains if the message gets too long
@@ -144,7 +187,7 @@ def build_messages(day: str, reports: dict[str, dict | None], cfg: dict, profile
     return messages
 
 
-def send(messages: list[str], dashboard: str | None) -> bool:
+def send(messages: list[str], dashboard: str | None, what: str = "report") -> bool:
     token, chat = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip(), (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     if not (token and chat):
         missing = [n for n, v in (("TELEGRAM_BOT_TOKEN", token), ("TELEGRAM_CHAT_ID", chat)) if not v]
@@ -164,13 +207,13 @@ def send(messages: list[str], dashboard: str | None) -> bool:
                 r = requests.post(url, json={"chat_id": chat, "text": html.unescape(plain),
                                              "link_preview_options": {"is_disabled": True}}, timeout=20)
             if not r.ok:
-                print(f"::error::Telegram did not deliver the report: {_tg_error(r)}")
+                print(f"::error::Telegram did not deliver the {what}: {_tg_error(r)}")
             ok &= r.ok
         except requests.RequestException as e:
             print(f"::error::Telegram could not be reached: {type(e).__name__}")
             ok = False
     if ok:
-        print(f"::notice::Telegram report delivered ({len(messages)} message{'s' if len(messages) != 1 else ''})")
+        print(f"::notice::Telegram {what} delivered ({len(messages)} message{'s' if len(messages) != 1 else ''})")
     return ok
 
 
@@ -195,8 +238,10 @@ def main(argv=None) -> int:
     if not any(r and r["stats"].get("runs") for r in reports.values()):
         print(f"::warning::No scans recorded on {day}; no Telegram report sent")
         return 0
-    profiles = read_json(data_dir("solana") / "wallet_profiles.json", {})
-    messages = build_messages(day, reports, cfg, profiles)
+    from .analyzer import ALERTS, pulse_summary
+    profiles = {k: read_json(data_dir(k) / "wallet_profiles.json", {}) for k in CHAINS}
+    pulses = {k: pulse_summary(read_json(data_dir(k) / "pulse.json", {}), day) for k in CHAINS}
+    messages = build_messages(day, reports, cfg, profiles, pulses, read_json(ALERTS, []))
     if args.dry_run:
         print("\n\n----- next message -----\n\n".join(messages))
         return 0

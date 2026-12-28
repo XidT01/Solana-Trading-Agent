@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smart Wallet Tracker</title>
-<meta name="description" content="Wallets on Solana, BSC, Base and Robinhood Chain that bought meme coins under $30K market cap that later peaked at $100K+, and made 5x or 10x.">
+<title>Memecoin Analyzer</title>
+<meta name="description" content="24/7 memecoin analyzer for Solana, BSC, Base and Robinhood Chain: coin scorecards, live smart-wallet buys, and wallets that bought under $30K market cap and made 5x or 10x.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c4dff'/%3E%3Cpath d='M8 21l6-6 4 4 6-8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root {
@@ -148,6 +148,18 @@
   .skeleton { height: 14px; border-radius: 6px; background: linear-gradient(90deg, var(--chip), var(--panel-2), var(--chip));
               background-size: 200% 100%; animation: sh 1.2s infinite; }
   @keyframes sh { to { background-position: -200% 0; } }
+  .score { display: inline-block; min-width: 34px; text-align: center; padding: 1px 7px; border-radius: 6px; font-weight: 650;
+           font-size: 12.5px; background: var(--chip); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .score.A { background: var(--good-soft); color: var(--good); } .score.B { background: var(--accent-soft); color: var(--accent); }
+  .score.C { background: var(--warn-soft); color: var(--warn); } .score.D { background: #fde8e7; color: var(--bad); }
+  :root[data-theme="dark"] .score.D { background: #2e1513; }
+  .flags { color: var(--muted); font-size: 13px; white-space: normal; min-width: 180px; }
+  .pulse { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin: 16px 0 0;
+           font-size: 14px; color: var(--muted); line-height: 1.6; box-shadow: var(--shadow); }
+  .pulse strong { color: var(--text); }
+  .mood { display: inline-block; padding: 1px 9px; border-radius: 999px; font-weight: 650; font-size: 13px; margin-right: 6px; }
+  .mood.Hot { background: #fde8e7; color: var(--bad); } .mood.Warm { background: var(--warn-soft); color: var(--warn); }
+  .mood.Cold { background: var(--accent-soft); color: var(--accent); }
   [hidden] { display: none !important; }
   @media (max-width: 640px) {
     h1 { font-size: 20px; }
@@ -162,8 +174,8 @@
 <main>
   <header class="top">
     <div>
-      <h1>Smart Wallet Tracker</h1>
-      <p class="sub">Wallets that got in early on meme coins that ran to $100K+, and actually made money.</p>
+      <h1>Memecoin Analyzer</h1>
+      <p class="sub">Running 24/7 on GMGN data: coin scorecards, live smart-wallet buys, and the wallets that got in early on runners.</p>
     </div>
     <div class="top-actions">
       <span class="pill" id="status"><span class="dot"></span>Loading…</span>
@@ -182,6 +194,7 @@
   </ul>
   <div class="progress" id="progress" hidden><div class="bar"><span></span></div><span class="label"></span></div>
 
+  <div class="pulse" id="pulse" hidden></div>
   <section class="tiles" id="tiles" aria-label="Summary">
     <div class="tile"><div class="skeleton" style="width:60%"></div><div class="skeleton" style="width:40%;height:24px;margin-top:8px"></div></div>
     <div class="tile"><div class="skeleton" style="width:60%"></div><div class="skeleton" style="width:40%;height:24px;margin-top:8px"></div></div>
@@ -191,6 +204,8 @@
 
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button class="tab" role="tab" data-tab="wallets" aria-selected="true">Wallets <span class="count" id="c-wallets">0</span></button>
+    <button class="tab" role="tab" data-tab="live" aria-selected="false">Live coins <span class="count" id="c-live">0</span></button>
+    <button class="tab" role="tab" data-tab="alerts" aria-selected="false">Alerts <span class="count" id="c-alerts">0</span></button>
     <button class="tab" role="tab" data-tab="reports" aria-selected="false">Daily reports <span class="count" id="c-reports">0</span></button>
     <button class="tab" role="tab" data-tab="coins" aria-selected="false">Coins <span class="count" id="c-coins">0</span></button>
   </nav>
@@ -208,6 +223,27 @@
       </div>
     </div>
     <div class="scroll"><table id="w-table"></table></div>
+  </section>
+
+  <!-- Live coins -->
+  <section class="panel" data-panel="live" hidden>
+    <div class="panel-head">
+      <h2>Live coin scorecards</h2>
+      <label class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="l-search" type="search" placeholder="Search coin" aria-label="Search coin"></label>
+      <div class="seg" role="group" aria-label="Filter coins by score">
+        <button data-lf="all" aria-pressed="true">All</button>
+        <button data-lf="good" aria-pressed="false">Score 65+</button>
+        <button data-lf="smart" aria-pressed="false">Smart money in</button>
+      </div>
+    </div>
+    <div class="scroll"><table id="l-table"></table></div>
+  </section>
+
+  <!-- Alerts -->
+  <section class="panel" data-panel="alerts" hidden>
+    <div class="panel-head"><h2>Alerts sent to Telegram</h2></div>
+    <div class="scroll"><table id="a-table"></table></div>
   </section>
 
   <!-- Reports -->
@@ -236,9 +272,9 @@
   </section>
 
   <footer>
-    Pick a chain at the top. Tap a wallet row to see every coin it hit. Coin names and wallet addresses open on GMGN
-    (Robinhood Chain: DexScreener and Blockscout, since GMGN doesn't list it).
-    Data refreshes automatically. Automated on-chain analysis: past results don't predict future ones, and this is not financial advice.
+    Pick a chain at the top. Tap a wallet row to see every coin it hit. Coin names and wallet addresses open on GMGN.
+    Scores (0–100) are an automated read of GMGN's risk data (rug risk, insiders, bundlers, top holders, dev holdings, taxes):
+    a high score is not a safe coin. Data refreshes automatically. Past results don't predict future ones; not financial advice.
   </footer>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -272,15 +308,15 @@ const ago = (iso) => {
 };
 // Each chain: where its data lives, how PnL is measured, and where coins / wallets / txs open.
 const CHAINS = {
-  solana:    {name: "Solana", color: "#9945ff", data: "data/", unit: "SOL", gmgn: "sol", explorer: "https://solscan.io",
-              explorerName: "Solscan", dex: "solana", launchpads: "Pump.fun · Raydium · Meteora · stonk.fun"},
+  solana:    {name: "Solana", color: "#9945ff", data: "data/", unit: "USD", gmgn: "sol", explorer: "https://solscan.io",
+              explorerName: "Solscan", dex: "solana", launchpads: "Pump.fun · Raydium LaunchLab · Meteora · stonk.fun"},
   bsc:       {name: "BSC", color: "#f0b90b", data: "data/chains/bsc/", unit: "USD", gmgn: "bsc", explorer: "https://bscscan.com",
               explorerName: "BscScan", dex: "bsc", launchpads: "four.meme · Flap"},
   base:      {name: "Base", color: "#0052ff", data: "data/chains/base/", unit: "USD", gmgn: "base", explorer: "https://basescan.org",
               explorerName: "BaseScan", dex: "base", launchpads: "Clanker · Zora · Bankr · o1"},
-  robinhood: {name: "Robinhood", color: "#b8e600", data: "data/chains/robinhood/", unit: "USD", gmgn: null,
+  robinhood: {name: "Robinhood", color: "#b8e600", data: "data/chains/robinhood/", unit: "USD", gmgn: "robinhood",
               explorer: "https://robinhoodchain.blockscout.com", explorerName: "Blockscout", dex: "robinhood",
-              launchpads: "Pons · Pools.trade · Long.xyz · launchpad.meme · o1"},
+              launchpads: "Pons · Pools.trade · Long.xyz · o1 · Flap · Clanker · Bankr"},
 };
 const C = () => CHAINS[state.chain];
 const gmgnToken = (mint) => C().gmgn ? `https://gmgn.ai/${C().gmgn}/token/${encodeURIComponent(mint)}`
@@ -289,26 +325,30 @@ const gmgnWallet = (a) => C().gmgn ? `https://gmgn.ai/${C().gmgn}/address/${enco
                                     : `${C().explorer}/address/${encodeURIComponent(a)}`;
 const coinLink = (mint, symbol, cls = "coin") =>
   `<a class="${cls}" href="${gmgnToken(mint)}" target="_blank" rel="noopener" title="Open ${esc(symbol)} on ${C().gmgn ? "GMGN" : "DexScreener"}">${esc(symbol || short(mint))}</a>`;
-const pnlOf = (h) => h.pnl_sol ?? h.pnl_usd;
-// Win rate across every coin the wallet traded recently (Solana): the credibility signal.
+const usdOf = (h, usdKey, solKey) => h[usdKey] ?? (h[solKey] != null ? h[solKey] * state.solUsd : null);
+const pnlOf = (h) => usdOf(h, "pnl_usd", "pnl_sol");
+// Win rate across every coin the wallet traded in the last 30 days (GMGN): the credibility signal.
 const winRate = (w) => {
-  if (state.chain !== "solana") return `<span class="faint" title="Not available on EVM chains yet: open the wallet on GMGN">n/a</span>`;
   const p = w.prof;
+  if (p && p.bot) return `<span class="faint" title="Trades thousands of coins a month: likely a bot">bot</span>`;
   if (!p) return `<span class="faint" title="Profiled within a day of being tracked">pending</span>`;
   if (!p.coins_traded) return `<span class="faint">no trades</span>`;
   const pct = Math.round(p.win_rate * 100), cls = pct >= 50 ? "good" : pct < 35 ? "bad" : "";
-  return `<span class="${cls}" title="${p.wins} of ${p.coins_traded} coins traded at a profit (last ${p.days_covered} days of activity)"><strong>${pct}%</strong></span> <span class="faint">${p.wins}/${p.coins_traded}</span>`;
+  return `<span class="${cls}" title="${p.wins} of ${p.coins_traded} coins traded at a profit (${p.source === "gmgn" ? "last 30 days" : `last ${p.days_covered} days of activity`})"><strong>${pct}%</strong></span> <span class="faint">${p.wins}/${p.coins_traded}</span>`;
 };
 const credibility = (w) => {
   const p = w.prof;
-  if (state.chain !== "solana" || !p || !p.coins_traded) return "";
+  if (!p || !p.coins_traded) return "";
+  if (p.source === "gmgn") return `<div class="cred">Last 30 days (GMGN): <strong>${p.coins_traded}</strong> coins traded,
+    <strong>${p.wins}</strong> in profit (${Math.round(p.win_rate * 100)}%), ${p.big_wins} at 5x+, realised ${pnl(p.realised_pnl_usd)}${p.bot ? " · <strong>likely a bot</strong>" : ""}.</div>`;
   return `<div class="cred">Track record (last ${num(p.days_covered, 1)} days of trading): <strong>${p.coins_traded}</strong> coins traded,
     <strong>${p.wins}</strong> won (${Math.round(p.win_rate * 100)}%), ${p.big_wins} at 2x+, median return ${num(p.median_roi, 2)}x,
-    overall ${pnl(p.pnl_sol)}.</div>`;
+    overall ${pnl(p.pnl_sol * state.solUsd)}.</div>`;
 };
+const scoreBadge = (t) => t.score == null ? `<span class="score" title="Too new to score">–</span>`
+  : `<span class="score ${t.grade}" title="Score ${t.score}/100, grade ${t.grade}">${t.score}</span>`;
 const tier = (x) => x >= 10 ? `<span class="tier ten">10x+</span>` : `<span class="tier">5x+</span>`;
-const pnl = (v) => v == null ? "–" : `<span class="${v >= 0 ? "good" : "bad"}">${v >= 0 ? "+" : "−"}${
-  C().unit === "USD" ? money(Math.abs(v)) : num(Math.abs(v)) + " SOL"}</span>`;
+const pnl = (v) => v == null || isNaN(v) ? "–" : `<span class="${v >= 0 ? "good" : "bad"}">${v >= 0 ? "+" : "−"}${money(Math.abs(v))}</span>`;
 const copyIcon = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>`;
 const wallet = (a) => `<span class="addr"><a href="${gmgnWallet(a)}" target="_blank" rel="noopener" title="Open wallet on GMGN"><code>${esc(short(a))}</code></a>
   <button class="copy" data-copy="${esc(a)}" title="Copy address" aria-label="Copy wallet address">${copyIcon}</button>
@@ -348,7 +388,8 @@ $$(".tab").forEach(t => t.onclick = () => showTab(t.dataset.tab));
 
 // ---------- data
 const state = { chain: "solana", tab: "wallets", wallets: [], tokens: [], index: [], runs: [], cfg: null, counts: {},
-                wf: "all", wq: "", sort: {key: "hits", dir: -1}, open: new Set(), cf: "analyzed", cq: "" };
+                wf: "all", wq: "", sort: {key: "hits", dir: -1}, open: new Set(), cf: "analyzed", cq: "",
+                lf: "all", lq: "", alerts: [], pulse: {}, solUsd: 150 };
 
 async function getJSON(path, fallback) {
   try { const r = await fetch(path + "?t=" + Date.now(), {cache: "no-store"}); return r.ok ? await r.json() : fallback; }
@@ -401,7 +442,7 @@ function renderWallets() {
       ${c.sort ? `data-sort="${c.key}" tabindex="0"` : ""}${aria}>${c.h}${arrow}</th>`;
   }).join("")}</tr></thead>`;
   if (!rows.length) {
-    const msg = state.wallets.length ? "No wallets match this filter." : `No ${C().name} wallets yet. The agent adds them as coins it watches reach $100K.`;
+    const msg = state.wallets.length ? "No wallets match this filter." : `No ${C().name} wallets yet. The analyzer adds them as coins reach $100K.`;
     $("#w-table").innerHTML = head + `<tbody><tr><td colspan="${W_COLS.length}"><div class="empty"><strong>Nothing here yet</strong>${msg}</div></td></tr></tbody>`;
     return bindSort();
   }
@@ -421,10 +462,10 @@ function renderWallets() {
       <td class="muted hide-sm">${ago(w.last)}</td></tr>`;
     if (!open) return main;
     const detail = `<tr class="detail"><td colspan="${W_COLS.length}">${credibility(w)}<div class="scroll"><table>
-      <thead><tr><th>Coin</th><th class="num">Avg entry mcap</th><th class="num">Multiple</th><th class="num">${C().unit === "SOL" ? "SOL in" : "Cost"}</th>
+      <thead><tr><th>Coin</th><th class="num">Avg entry mcap</th><th class="num">Multiple</th><th class="num">Cost</th>
       <th class="num">PnL</th><th class="num">Still holding</th><th>First buy</th></tr></thead><tbody>
       ${w.hits.map(h => `<tr><td>${coinLink(h.mint, h.symbol)}</td><td class="num">${money(h.avg_entry_mcap)}</td>
-        <td class="num">${tier(h.multiple)} ${num(h.multiple, 1)}x</td><td class="num">${C().unit === "SOL" ? num(h.sol_in, 2) : money(h.usd_in)}</td>
+        <td class="num">${tier(h.multiple)} ${num(h.multiple, 1)}x</td><td class="num">${money(usdOf(h, "usd_in", "sol_in"))}</td>
         <td class="num">${pnl(pnlOf(h))}</td><td class="num">${num(h.still_holding_pct, 0)}%</td>
         <td>${h.first_buy_sig ? `<a href="${C().explorer}/tx/${esc(h.first_buy_sig)}" target="_blank" rel="noopener">${ago(h.first_buy_time)}</a>` : ago(h.first_buy_time)}</td></tr>`).join("")}
       </tbody></table></div></td></tr>`;
@@ -466,17 +507,18 @@ function renderCoins() {
     (!q || (clean(t.symbol) + " " + clean(t.name) + " " + t.mint).toLowerCase().includes(q)))
     .sort((a, b) => (b.checked_at || "").localeCompare(a.checked_at || "")).slice(0, 200);
   const analysed = state.cf === "analyzed";
-  const head = `<thead><tr><th class="sticky">Coin</th><th>Launch</th><th class="num">Peak mcap</th><th class="num">Mcap now</th>
+  const head = `<thead><tr><th class="sticky">Coin</th><th class="num">Score</th><th>Launch</th><th class="num">Peak mcap</th><th class="num">Mcap now</th>
     <th class="num">Liquidity</th>${analysed ? `<th class="num">Early buyers</th><th class="num">Wallets found</th>` : `<th>Why removed</th>`}
     <th class="hide-sm">Checked</th></tr></thead>`;
   if (!rows.length) {
-    $("#c-table").innerHTML = head + `<tbody><tr><td colspan="8"><div class="empty"><strong>Nothing here yet</strong>
+    $("#c-table").innerHTML = head + `<tbody><tr><td colspan="9"><div class="empty"><strong>Nothing here yet</strong>
       ${state.tokens.length ? "No coins match." : "Coins appear here once they peak at $100K+."}</div></td></tr></tbody>`;
     return;
   }
   $("#c-table").innerHTML = head + `<tbody>${rows.map(t => `<tr>
     <td class="sticky">${coinLink(t.mint, t.symbol)}
       <a class="ext" href="https://dexscreener.com/${C().dex}/${esc(t.mint)}" target="_blank" rel="noopener" title="Chart on DexScreener">chart</a></td>
+    <td class="num">${scoreBadge(t)}</td>
     <td><span class="badge">${esc(t.origin)}</span></td>
     <td class="num">${money(t.peak_mcap_usd ?? t.mcap_usd)}</td>
     <td class="num">${money(t.mcap_usd)}</td>
@@ -490,6 +532,77 @@ $("#c-search").oninput = (e) => { state.cq = e.target.value; renderCoins(); };
 $$("[data-cf]").forEach(b => b.onclick = () => {
   state.cf = b.dataset.cf; $$("[data-cf]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); renderCoins();
 });
+
+// ---------- live coin scorecards
+function renderLive() {
+  const q = state.lq.trim().toLowerCase();
+  const day = Date.now() - 24 * 3600 * 1000;
+  const rows = state.tokens.filter(t => t.score !== undefined && t.seen_at && new Date(t.seen_at) > day &&
+      (state.lf === "all" || (state.lf === "good" && t.score >= 65) || (state.lf === "smart" && t.smart_degen_count >= 3 && !(t.reject || []).length)) &&
+      (!q || (clean(t.symbol) + " " + clean(t.name) + " " + t.mint).toLowerCase().includes(q)))
+    .sort((a, b) => (b.created_at || "").localeCompare(a.created_at || "")).slice(0, 250);
+  const head = `<thead><tr><th class="sticky">Coin</th><th class="num">Score</th><th>Flags</th><th class="num">Mcap</th>
+    <th class="num">Peak</th><th class="num">Age</th><th class="num" title="GMGN smart-money wallets holding">Smart</th>
+    <th class="num hide-sm">Holders</th><th class="hide-sm">Launch</th></tr></thead>`;
+  if (!rows.length) {
+    $("#l-table").innerHTML = head + `<tbody><tr><td colspan="9"><div class="empty"><strong>Nothing here yet</strong>
+      Coins that pass $40K market cap appear here with a score within 15 minutes.</div></td></tr></tbody>`;
+    return;
+  }
+  $("#l-table").innerHTML = head + `<tbody>${rows.map(t => {
+    const bad = (t.reject || []).map(r => "⛔ " + r.replace(/_/g, " ")), warn = (t.flags || []).map(f => "⚠️ " + f);
+    const age = t.age_hours == null ? "–" : t.age_hours < 1 ? Math.round(t.age_hours * 60) + "m" : num(t.age_hours, t.age_hours < 10 ? 1 : 0) + "h";
+    return `<tr><td class="sticky">${coinLink(t.mint, t.symbol)}</td><td class="num">${scoreBadge(t)}</td>
+      <td class="flags">${esc([...bad, ...warn].join(" · ")) || `<span class="good">no red flags</span>`}</td>
+      <td class="num">${money(t.mcap_usd)}</td><td class="num">${money(t.peak_mcap_usd)}</td><td class="num">${age}</td>
+      <td class="num">${t.smart_degen_count || `<span class="faint">0</span>`}</td><td class="num hide-sm">${num(t.holders, 0)}</td>
+      <td class="hide-sm"><span class="badge">${esc(t.origin)}</span></td></tr>`;
+  }).join("")}</tbody>`;
+}
+$("#l-search").oninput = (e) => { state.lq = e.target.value; renderLive(); };
+$$("[data-lf]").forEach(b => b.onclick = () => {
+  state.lf = b.dataset.lf; $$("[data-lf]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); renderLive();
+});
+
+// ---------- alerts
+function renderAlerts() {
+  const rows = state.alerts.filter(a => a.chain === state.chain).slice().reverse().slice(0, 200);
+  const head = `<thead><tr><th class="sticky">When</th><th>Alert</th><th>Coin</th><th class="num">Mcap</th>
+    <th class="num">Buy</th><th class="num">Score</th><th class="hide-sm">Flags</th></tr></thead>`;
+  if (!rows.length) {
+    $("#a-table").innerHTML = head + `<tbody><tr><td colspan="7"><div class="empty"><strong>No alerts yet</strong>
+      Alerts fire when a tracked wallet buys a small-cap coin, when 2+ buy the same one, or when a new coin scores high with smart money in.</div></td></tr></tbody>`;
+    return;
+  }
+  $("#a-table").innerHTML = head + `<tbody>${rows.map(a => {
+    const what = a.type === "scorecard" ? `⭐ High-score coin · ${a.smart} smart wallets`
+      : a.cluster >= 2 ? `🚨 ${a.cluster} tracked wallets · ${wallet(a.wallet)}` : `🔔 ${wallet(a.wallet)}`;
+    const flags = [...(a.reject || []).map(r => "⛔ " + r.replace(/_/g, " ")), ...(a.flags || []).map(f => "⚠️ " + f)].join(" · ");
+    return `<tr><td class="sticky muted">${ago(a.at)}</td><td>${what}</td><td>${coinLink(a.token, a.symbol)}</td>
+      <td class="num">${money(a.mcap)}</td><td class="num">${a.usd ? money(a.usd) : "–"}</td><td class="num">${scoreBadge(a)}</td>
+      <td class="flags hide-sm">${esc(flags)}</td></tr>`;
+  }).join("")}</tbody>`;
+}
+
+// ---------- market pulse (same logic as pulse_summary in agent/analyzer.py)
+function renderPulse() {
+  const days = Object.keys(state.pulse).sort(), today = days[days.length - 1], d = today && state.pulse[today];
+  if (!d || !d.samples) { $("#pulse").hidden = true; return; }
+  const n = Object.keys(d.runners || {}).length;
+  const prev = days.slice(0, -1).slice(-7).map(k => Object.keys(state.pulse[k].runners || {}).length);
+  const avg = prev.length ? prev.reduce((a, b) => a + b, 0) / prev.length : null;
+  const mood = avg ? (n >= 1.3 * avg ? "Hot" : n <= 0.7 * avg ? "Cold" : "Warm") : null;
+  const lps = Object.entries(d.launchpads || {}).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(", ");
+  const words = Object.entries(d.words || {}).filter(([, v]) => v >= 2).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k]) => esc(k)).join(", ");
+  const hold = d.hold_n ? Math.round(100 * d.hold_sum / d.hold_n) : null;
+  const top = Object.entries(d.runners || {}).sort((a, b) => b[1].peak - a[1].peak).slice(0, 3)
+    .map(([addr, r]) => `${coinLink(addr, r.symbol)} ${money(r.peak)}`).join(", ");
+  $("#pulse").hidden = false;
+  $("#pulse").innerHTML = `${mood ? `<span class="mood ${mood}">${mood}</span>` : ""}<strong>${C().name} today:</strong>
+    <strong>${n}</strong> coins hit $100K${avg != null ? ` (7-day avg ${num(avg, 1)})` : ""} ·
+    <strong>${(d.graduated || []).length}</strong> graduated${hold != null ? ` · graduates hold ${hold}% of their peak` : ""}
+    ${top ? `<br>Top runners: ${top}` : ""}${lps ? `<br>Launchpads: ${lps}` : ""}${words ? ` · Narratives: ${words}` : ""}`;
+}
 
 // ---------- reports
 function md(text) {  // small, safe Markdown subset for the AI summary
@@ -538,10 +651,13 @@ function renderHeader() {
   const mins = last ? (Date.now() - new Date(last.at)) / 60000 : Infinity;
   const dot = mins < 50 ? "live" : mins < 180 ? "late" : "";
   $("#status").innerHTML = `<span class="dot ${dot}"></span>${last
-    ? `${mins < 50 ? "Live" : "Delayed"} · ${C().name} scanned ${ago(last.at)}${last.sol_usd ? ` · SOL $${num(last.sol_usd, 0)}` : ""}`
+    ? `${mins < 50 ? "Live" : "Delayed"} · ${C().name} analysed ${ago(last.at)}`
     : "Waiting for the first scan"}`;
   const camp = state.cfg && state.cfg.campaign;
-  if (camp) {
+  if (camp && !camp.end) {
+    $("#progress").hidden = false; $("#progress .bar").hidden = true;
+    $("#progress .label").textContent = `Running 24/7 · day ${Math.max(1, Math.ceil((Date.now() - new Date(camp.start + "T00:00:00Z")) / 86400000))}`;
+  } else if (camp) {
     const start = new Date(camp.start + "T00:00:00Z"), end = new Date(camp.end + "T23:59:59Z");
     const total = Math.round((end - start) / 86400000), day = Math.min(total, Math.max(1, Math.ceil((Date.now() - start) / 86400000)));
     $("#progress").hidden = false;
@@ -552,15 +668,18 @@ function renderHeader() {
   const removed = state.tokens.filter(t => t.verdict === "rejected").length;
   const tiles = [
     ["Wallets tracked", state.wallets.length, "5x+ from an early entry"],
+    ["Alerts today", state.alerts.filter(a => a.chain === state.chain && (a.at || "").startsWith(new Date().toISOString().slice(0, 10))).length, "tracked-wallet buys"],
     ["10x+ wallets", state.wallets.filter(w => w.tenx).length, "at least one 10x"],
     ["Repeat winners", state.wallets.filter(w => w.n > 1).length, "hit on 2+ coins"],
     ["Coins analysed", analysed, "peaked at $100K+"],
-    ["Removed as unsafe", removed, "honeypot, liquidity, scam"],
+    ["Removed as unsafe", removed, "rugs, insiders, bundles, honeypots"],
   ];
   $("#tiles").innerHTML = tiles.map(([k, v, h]) =>
     `<div class="tile"><div class="k">${k}</div><div class="v">${Number(v).toLocaleString()}</div><div class="h">${h}</div></div>`).join("");
   $("#c-wallets").textContent = state.wallets.length;
   $("#c-reports").textContent = state.index.length;
+  $("#c-live").textContent = state.tokens.filter(t => t.score !== undefined && t.seen_at && Date.now() - new Date(t.seen_at) < 864e5).length;
+  $("#c-alerts").textContent = state.alerts.filter(a => a.chain === state.chain).length;
   $("#c-coins").textContent = analysed;
 }
 
@@ -588,15 +707,20 @@ function switchChain(k) {
 
 async function load(first) {
   const base = C().data, chain = state.chain;
-  const [index, wallets, tokens, runs, meta, profiles] = await Promise.all([
+  const [index, wallets, tokens, runs, meta, profiles, alerts, pulse, solRuns] = await Promise.all([
     getJSON(base + "reports/index.json", []), getJSON(base + "wallets.json", {}), getJSON(base + "tokens.json", {}),
-    getJSON(base + "runs.json", []), getJSON("data/meta.json", null),
-    chain === "solana" ? getJSON(base + "wallet_profiles.json", {}) : Promise.resolve({}),
+    getJSON(base + "runs.json", []), getJSON("data/meta.json", null), getJSON(base + "wallet_profiles.json", {}),
+    getJSON("data/alerts.json", []), getJSON(base + "pulse.json", {}),
+    chain === "solana" ? Promise.resolve(null) : getJSON("data/runs.json", []),
   ]);
   if (chain !== state.chain) return;  // the user switched chains while this was loading
-  state.index = index; state.wallets = buildWallets(wallets, profiles); state.tokens = Object.values(tokens); state.runs = runs;
-  state.cfg = meta;
-  renderHeader(); renderWallets(); renderCoins();
+  // SOL price for converting hits from the old Solana scanner (PnL in SOL) to USD: median of its runs
+  const prices = (solRuns || runs).map(r => r.sol_usd).filter(Boolean).sort((a, b) => a - b);
+  if (prices.length) state.solUsd = prices[Math.floor(prices.length / 2)];
+  state.index = index; state.tokens = Object.values(tokens); state.runs = runs;
+  state.alerts = alerts; state.pulse = pulse; state.cfg = meta;
+  state.wallets = buildWallets(wallets, profiles);
+  renderHeader(); renderPulse(); renderWallets(); renderCoins(); renderLive(); renderAlerts();
   $$("#r-prev, #r-next, #r-day").forEach(el => el.disabled = false);
   if (index.length) {
     const opts = index.map(e => `<option value="${esc(e.date)}">${esc(e.date)} · ${e.wallets_found} wallets</option>`).join("");
@@ -615,10 +739,10 @@ const hashChain = CHAINS[h1] ? h1 : null;
 state.chain = hashChain || (CHAINS[store.get("chain")] ? store.get("chain") : "solana");
 const initialTab = (hashChain ? h2 : h1) || store.get("tab") || "wallets";
 renderChains();
-showTab(["wallets", "reports", "coins"].includes(initialTab) ? initialTab : "wallets");
+showTab(["wallets", "live", "alerts", "reports", "coins"].includes(initialTab) ? initialTab : "wallets");
 load(true);
 loadCounts();
-setInterval(() => { if (!document.hidden) { load(false); loadCounts(); } }, 5 * 60 * 1000);
+setInterval(() => { if (!document.hidden) { load(false); loadCounts(); } }, 3 * 60 * 1000);
 </script>
 </body>
 </html>

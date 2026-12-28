@@ -1,8 +1,10 @@
-# Solana meme-coin "smart wallet" agent — all filters live here.
+# 24/7 memecoin analyzer (Solana, BSC, Base, Robinhood Chain) — all filters live here.
+# Data source: the GMGN API (section `gmgn` below). The older on-chain scanner settings further down are kept
+# for reference and for `python -m agent.scan` / `agent.evm_scan`, which the workflows no longer run.
 
 campaign:
-  start_date: "2026-11-11"      # first day of the 30-day run (UTC)
-  end_date: "2026-12-10"        # last day (inclusive)
+  start_date: "2026-11-11"      # first day with data (UTC). The analyzer now runs with no end date.
+  end_date: null                # set a date (e.g. "2027-03-31") to stop it; null = keep running
   # Coins can hit $100K at any hour, so scans run around the clock.
   # To limit to peak hours instead, use e.g. [13, 23] (8am–6pm New York) and match the cron in scan.yml.
   scan_hours_utc: [0, 24]       # [start, end)
@@ -98,9 +100,57 @@ report:
 
 # Anti-manipulation (all chains): a coin is rejected as a bundled launch when this many would-be winners all
 # bought within this many seconds of launch.
+gmgn:
+  plan: free                       # your GMGN API plan (free / plus / pro): sets how fast requests are sent
+  chains: [solana, bsc, base, robinhood]
+  discovery_minutes: 15            # trenches + trending lists, per chain
+  rank_intervals: [1h, 24h]        # GMGN trending lists read on each discovery (100 coins each)
+  track_min_peak_usd: 40000        # coins that peaked above this get a scorecard on the dashboard
+  max_coin_age_days: 7             # older coins are ignored
+  keep_unanalysed_days: 3          # scorecards of coins that never reached $100K are dropped after this
+  max_coins_per_cycle: 6           # coins sent to the wallet tracker per chain per discovery
+  recheck_hours: [6, 24, 72]       # re-read a coin's traders later: wallets that sell afterwards then count
+  min_buy_usd: 15                  # ignore dust buys
+  max_profiles_per_cycle: 12       # wallet win rates fetched per chain per discovery (refreshed daily)
+  profile_refresh_hours: 24
+  # Wallets GMGN labels as bots, and wallets GMGN flags for this coin, are never counted as "smart".
+  exclude_wallet_tags: [sandwich_bot, wash_trader, snipe_bot]
+  exclude_token_tags: [bundler, sniper, rat_trader, dev_team, creator]
+  # Allowed launchpads, by GMGN's launchpad name (a name also matches if it starts with one of these).
+  launchpads:
+    solana: [pump.fun, pump, pump_mayhem, meteora_virtual_curve, ray_launchpad, stonkfun]
+    bsc: [fourmeme, bn_fourmeme, four_xmode_agent, openfour, flap]
+    base: [clanker, zora, bankr, o1]
+    robinhood: [pons, pools_trade, longxyz, launchpad_meme, o1, flap, clanker, bankr]
+  scorecard:                       # coin score 0-100 (see agent/analyzer.py); these cause outright rejection
+    reject_rug_ratio: 0.5          # GMGN's rug-pull likelihood
+    reject_dev_team_hold: 0.3
+    reject_bundler_rate: 0.4
+    reject_insider_rate: 0.4       # "rat trader" (insider) share of volume: controlled charts
+    reject_sell_tax: 0.15
+    min_liquidity_to_mcap: 0.01    # coins at $100K+ with liquidity under 1% of market cap: the price can't be sold into
+  alerts:                          # live Telegram alerts when a tracked wallet buys
+    enabled: true
+    max_wallets_per_chain: 25      # best tracked wallets watched, polled every ~5 minutes
+    min_win_rate: 0.3              # skip wallets with a 30-day win rate below this (once they traded 10+ coins)
+    min_buy_usd: 100
+    max_mcap_usd: 1000000          # only small caps
+    cluster_minutes: 60            # 2+ tracked wallets buying the same coin within this = cluster alert
+    max_per_cycle: 12
+    ignore_tokens: [So11111111111111111111111111111111111111112, EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v]
+  scorecard_alerts:                # alert on brand-new coins that score well and smart wallets already hold
+    enabled: true
+    min_score: 80
+    min_smart_wallets: 5
+    min_mcap_usd: 20000
+    max_mcap_usd: 300000
+    max_age_hours: 3
+    max_per_day_per_chain: 5
+
 integrity:
   bundle_window_seconds: 20
   bundle_min_wallets: 5
+  shared_funder_min_wallets: 3     # 3+ "winners" first funded by the same (non-exchange) wallet = insider farm
 
 # ---------------------------------------------------------------- EVM chains
 # Same coin and wallet rules as Solana (the `wallets:` section above). Trades are read from each token's

@@ -1,164 +1,107 @@
-# Solana Smart Wallet Agent
+# Memecoin Analyzer
 
-Finds Solana meme-coin wallets that got in early on coins that ran to $100K+ and made 5x or 10x.
-It runs around the clock for 30 days, publishes a daily report, and serves a dashboard on your website.
+A 24/7 memecoin analyzer for **Solana, BSC, Base and Robinhood Chain**, built on the [GMGN API](https://github.com/GMGNAI/gmgn-skills).
+It scores new coins, tracks the wallets that got in early on runners, sends live Telegram alerts when those
+wallets buy, and publishes a dashboard and a daily report.
 
 ## What it does
 
-Every 30 minutes, day and night, from **2026-11-11 to 2026-12-10**:
+All four chains run in one GitHub Actions job (`Analyzer`), around the clock with no end date:
 
-1. **Discover** fresh launches from GeckoTerminal's new pools and DexScreener's latest tokens. Young coins go on
-   a watchlist and are re-checked every run for up to 48 hours. Coins still under $8K after 3 hours are dropped.
-2. **Peak $100K+.** Only coins whose market cap **peaked** at $100K or more move on. The peak comes from 15-minute
-   price candles, so a coin that hit $100K and then dumped still counts.
-3. **Launch platform.** Keeps only Pump.fun, Raydium, Meteora and stonk.fun launches. The platform
-   is read from each token's creation transaction on-chain (see [stonk.fun](#stonkfun) below).
-4. **Safety.** Rejects a token if any of these apply:
-   - Liquidity under $15K, or under 5% of market cap.
-   - Mint authority still enabled.
-   - Freeze authority enabled (the classic Solana honeypot).
-   - Risky Token-2022 extensions: transfer hooks, transfer fees, permanent delegate, and similar.
-   - Buys but zero sells.
-   - RugCheck score above 50 or any "danger" risk.
-   - Top 10 holders own more than 35%.
-5. **Wallets.** For each coin that passed, the agent reads its first transactions straight from the Solana chain.
-   It finds wallets that:
-   - Bought below **$30K** market cap on average (excluding the dev wallet and same-block snipers).
-   - Made at least **5x**: SOL from sells plus the current value of what they still hold, divided by SOL spent.
+| Every | What |
+|---|---|
+| 5 min | **Live buy alerts.** Polls the activity of the best tracked wallets (25 per chain). When one buys a small-cap coin, Telegram gets an alert with the wallet's track record and the coin's score. When 2+ tracked wallets buy the same coin within an hour, it is sent as a 🚨 **cluster** alert. |
+| 15 min | **Discovery and scorecards.** Reads GMGN's trenches (new, about to graduate, graduated) and trending lists. Every coin that passes $40K gets a **score from 0 to 100**. Brand-new coins that score 80+ with 5+ smart-money wallets holding get a ⭐ alert (max 5 a day per chain). |
+| 15 min | **Wallet tracker.** Coins that **peaked at $100K+** from an allowed launchpad are checked: GMGN's top traders by realised profit are kept if they entered **below $30K** market cap and **realised 5x+** (10x+ highlighted). Coins are re-checked 6h, 24h and 72h later, so wallets that sell afterwards are added. |
+| 15 min | **Win rates.** Each tracked wallet's 30-day win rate, from GMGN wallet stats (refreshed daily). Wallets trading thousands of coins a month are marked as bots and never alerted on. |
+| 15 min | **Market pulse.** Coins hitting $100K today versus the 7-day average (🔥 Hot / 🌤 Warm / 🧊 Cold), graduations, whether graduates hold their peak, top launchpads and narratives. |
+| 23:50 UTC | **Daily report** on Telegram and the dashboard: pulse, alerts, new wallets, repeat winners. |
 
-   Wallets under 5x are not tracked. Wallets at **10x+** are tagged and called out separately.
-   To also require holding to $100K, set `min_hold_fraction_at_target` in `config.yaml`.
-6. **Daily report at 23:50 UTC.** Covers the day's stats, the new qualifying wallets, a campaign-to-date
-   leaderboard (wallets that win on several different coins rank first), and a written summary by Claude.
-   It can optionally be sent to Telegram.
+Launchpads tracked (GMGN names, `gmgn.launchpads` in `config.yaml`):
 
-Every number in `config.yaml` can be changed.
+| Chain | Launchpads |
+|---|---|
+| Solana | Pump.fun (incl. Mayhem), Meteora DBC, Raydium LaunchLab, stonk.fun |
+| BSC | four.meme, Flap |
+| Base | Clanker, Zora, Bankr, o1 |
+| Robinhood | Pons, Pools.trade, Long.xyz, o1, Flap, Clanker, Bankr |
 
-## Setup (about 15 minutes)
+## The score and the anti-manipulation rules
 
-1. **Create a GitHub repo** (public is recommended: Actions minutes are free and unlimited) and push this folder to it.
-2. **Get a Solana RPC URL.** Use [Helius](https://helius.dev) (the free tier is enough at the default budget) or any
-   other provider. It looks like `https://mainnet.helius-rpc.com/?api-key=...`.
-3. **Add repository secrets** under Settings → Secrets and variables → Actions:
+The score starts at 100 and loses points for GMGN's risk signals: rug-pull risk, top-10 holders, dev-team holdings,
+bundlers, insider ("rat trader") volume, sniper holdings, wash trading, sell tax, mint/freeze authority (Solana),
+no socials, and X accounts reused by several coins or used to launch many. Smart-money and KOL holders add a few
+points. A coin with any hard fail below is always grade D (40 or less) and its wallets are never tracked:
+
+| Hard fail | Catches | Setting |
+|---|---|---|
+| Honeypot, sell tax 15%+, mint or freeze authority (Solana) | coins you can't sell | `gmgn.scorecard.reject_sell_tax` |
+| Rug-pull risk 50%+ (GMGN) | rugs | `reject_rug_ratio` |
+| Insider volume 40%+, bundlers 40%+, dev team holding 30%+ | controlled charts | `reject_insider_rate`, `reject_bundler_rate`, `reject_dev_team_hold` |
+| Wash trading | fake volume | (always) |
+| Liquidity above 60% of mcap | coins that never pumped (Zora-style launch price) | `safety.max_liquidity_to_mcap` |
+| Liquidity under 1% of mcap (at $100K+) | a price nobody can sell into (e.g. "$900M" on $2M) | `min_liquidity_to_mcap` |
+| 5+ winners buying within 20 seconds | bundled launches | `integrity.bundle_*` |
+| 3+ winners funded by the same (non-exchange) wallet | insider wallet farms | `integrity.shared_funder_min_wallets` |
+| Peak only from one candle wick | dust-trade spikes, not real $100K | (15-min candles: a close at $100K, or two highs) |
+
+Wallets are also skipped if GMGN tags them as bundler, sniper, insider, dev or creator for that coin, or as a
+sandwich/snipe/wash-trading bot; if they received tokens by transfer (unknown cost basis) or passed tokens on to
+other wallets; or if they bought less than $15. Only **sold** profits count toward 5x.
+
+**A high score is not a safe coin.** It is an automated read of risk data, and most new coins still go to zero.
+
+## Setup
+
+1. **GMGN API key.** Apply at [gmgn.ai/ai](https://gmgn.ai/ai); the free plan is enough.
+2. **Add repository secrets** under Settings → Secrets and variables → Actions:
    | Secret | Required | Purpose |
    |---|---|---|
-   | `SOLANA_RPC_URL` | yes | chain data for wallet analysis |
+   | `GMGN_API_KEY` | yes | all market, coin and wallet data |
+   | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | for alerts | live alerts and the daily report |
    | `ANTHROPIC_API_KEY` | optional | AI-written summary in the daily report |
-   | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | optional | daily report pushed to Telegram |
-4. **Turn on the website** under Settings → Pages → Source: **GitHub Actions**.
-5. **Test it once.** Go to Actions → "Scan" → Run workflow, and tick *force*.
-   Then run "Daily report" the same way.
+3. **Website:** Settings → Pages → Source: **GitHub Actions**.
+4. **Start it:** Actions → "Analyzer" → Run workflow. It then keeps itself running (each run lasts ~5 hours and
+   starts the next; a backup schedule restarts it every 2 hours if it ever stops).
 
-From then on it runs by itself and stops automatically after 2026-12-10.
-
-## Anti-manipulation rules (all chains)
-
-Added after a review of coins that turned out to be controlled charts and rugs (BULLHARIS, mihao, ape hao, VEYL):
-
-| Rule | Catches | Setting |
-|---|---|---|
-| Only **sold** profits count toward 5x / 10x | wallets that never sold and looked like 10–30x winners until the rug | `wallets.pnl_mode: realised` |
-| Wallets that **pass tokens on** to other wallets are excluded | bundle wallets spreading supply out | `wallets.exclude_transfer_out` |
-| **Bundled launch:** 5+ winners all buying within 20s of launch → coin rejected | coordinated launch bundles | `integrity.bundle_*` |
-| RugCheck **insider network** of 20+ linked wallets → coin rejected (Solana) | insider wallet farms | `safety.max_insider_network` |
-| Real launch time from the coin's **first on-chain transaction** | old coins revived with a new pool | `discovery.max_token_age_hours` |
-
-A coin's wallet hits always follow its latest verdict: if a re-check rejects it, its wallets are removed.
-
-## BSC, Base and Robinhood Chain
-
-The same rules run on three EVM chains, in a separate workflow (`Scan EVM`) that runs alongside the
-Solana scan. The website has a chain switcher at the top.
-
-| Chain | Launchpads tracked | How the launchpad is recognised |
-|---|---|---|
-| BSC | four.meme, Flap | GeckoTerminal's `four-meme` label, the four.meme / Flap contracts, `…4444` / `…7777` / `…8888` addresses |
-| Base | Clanker, Zora, Bankr, o1 | the Clanker, Zora and o1 factory contracts, GeckoTerminal's `bankr` / `o1-launchpad` labels |
-| Robinhood | Pons, Pools.trade, Long.xyz, launchpad.meme, o1 | GeckoTerminal's launchpad labels, the Pons contract |
-
-How it works on EVM:
-- **Trades** come from each coin's `Transfer` logs on a free public RPC (publicnode for BSC and Base,
-  Robinhood's official RPC). Wallets that gain tokens from a market contract (bonding curve, pool, or the
-  Uniswap v4 PoolManager) are buyers; routers and fee wallets are filtered out.
-- **Prices** come from GeckoTerminal's 1-minute candles, so PnL and multiples are in **USD**.
-- **Safety:** GoPlus (honeypot, taxes over 10%, mintable, blacklist, hidden owner, holder concentration) on
-  all three chains, plus a honeypot.is buy/sell simulation on BSC and Base. Robinhood Chain has no
-  honeypot scanner yet, so there it relies on GoPlus where available plus the liquidity and sells checks.
-- Coins from launchpads the agent can't identify are skipped and counted; each run records the most common
-  unknown factory contracts (`data/chains/<chain>/runs.json`) so they can be named in `config.yaml`.
-
-Optional secrets for faster, more reliable RPCs: `EVM_RPC_BSC`, `EVM_RPC_BASE`, `EVM_RPC_ROBINHOOD`.
-Without them the free public RPCs are used.
-
-## stonk.fun
-
-stonk.fun runs on Raydium LaunchLab, and its tokens have no address suffix (unlike pump.fun's `...pump`).
-The agent therefore identifies each launch by the LaunchLab platform-config account in its creation transaction.
-Other LaunchLab platforms such as letsbonk.fun have their own config account, so they can be told apart and
-filtered out.
-
-stonk.fun's platform config is `6BwHHDg3u1854jC8PDLXvR4spTcLNaoBxLJNGC4nTESt` (already set in `config.yaml`).
-It was verified on-chain: the account belongs to LaunchLab and is named "StonkFun". To check how any other
-token is classified, run:
-
-```bash
-SOLANA_RPC_URL=... python -m agent.identify <token address>
-```
-
-stonk.fun launches can also be paired against tokenized stocks instead of SOL. The agent converts those
-trades to SOL value using each quote asset's current price, so entries and PnL stay comparable.
-stonk.fun tokens are also Token-2022 tokens. They're rejected only if a dangerous setting is actually armed:
-a non-zero or changeable transfer fee, a transfer hook, a permanent delegate, frozen-by-default accounts,
-or a pause switch.
+To stop it, set `campaign.end_date` in `config.yaml`, or disable the Analyzer workflow in the Actions tab.
+On a paid GMGN plan, set `gmgn.plan` (`plus` / `pro`) so requests go out faster.
 
 ## Putting it on your personal website
 
-The dashboard is published at `https://<you>.github.io/<repo>/`. You can:
-- link to it,
-- point a subdomain at it (for example `wallets.yoursite.com`) under Settings → Pages → Custom domain, or
-- embed it on any page:
-  ```html
-  <iframe src="https://<you>.github.io/<repo>/" style="width:100%;height:1400px;border:0"></iframe>
-  ```
-
-You can also host it anywhere else: copy `site/index.html` together with the `data/` folder to any static host.
+The dashboard is published at `https://<you>.github.io/<repo>/`. You can link to it, point a subdomain at it
+(Settings → Pages → Custom domain), or embed it:
+```html
+<iframe src="https://<you>.github.io/<repo>/" style="width:100%;height:1400px;border:0"></iframe>
+```
 
 ## Run locally
 
 ```bash
 pip install -r requirements.txt
-python -m pytest tests          # offline tests on a simulated launch
-SOLANA_RPC_URL=... python -m agent.scan --force
-python -m agent.report --force
+python -m pytest tests                                  # offline tests
+GMGN_API_KEY=... python -m agent.analyzer --discover --dry-run   # one cycle, alerts printed instead of sent
+python -m agent.report --chain bsc && python -m agent.digest --dry-run
 ```
 
 ## Files
 
 | Path | What |
 |---|---|
-| `config.yaml` | all filters, the schedule window and budgets |
-| `agent/scan.py` | one scan cycle (discovery → filters → wallet analysis) |
-| `agent/safety.py` | launchpad + honeypot / liquidity / scam checks |
-| `agent/wallets.py` | on-chain entry, hold and PnL analysis |
-| `agent/report.py` | daily report, AI summary, Telegram |
-| `agent/identify.py` | shows which launch platform a token is detected as |
-| `agent/evm_scan.py` | one scan cycle on BSC, Base and Robinhood Chain |
-| `agent/evm.py` | EVM transfer history, market detection, USD pricing, wallet analysis |
-| `agent/evm_safety.py` | GoPlus + honeypot.is checks |
-| `site/index.html` | the dashboard |
-| `data/` | results, written back by GitHub Actions |
+| `config.yaml` | every filter, threshold and schedule (section `gmgn`) |
+| `agent/gmgn.py` | GMGN API client with rate-limit pacing |
+| `agent/analyzer.py` | the 24/7 cycle: alerts, discovery, scorecards, wallet tracker, win rates, pulse |
+| `agent/report.py`, `agent/digest.py` | daily reports and the Telegram digest |
+| `site/index.html` | the dashboard (Wallets, Live coins, Alerts, Daily reports, Coins) |
+| `data/` | results, written back by GitHub Actions (`data/chains/<chain>/` for EVM chains) |
+| `agent/scan.py`, `agent/evm_scan.py`, … | the original on-chain scanners (Helius / public RPCs), no longer scheduled |
 
 ## Limits to know
 
-- **Fresh tokens only.** Coins older than 48 hours, or with more than 200,000 transactions, are skipped.
-  This keeps RPC usage down.
-- **Entry market cap is estimated from each trade's SOL in/out.** Fees and priority tips make entries look
-  slightly *worse*, so the estimate is conservative. It uses the current SOL price.
-- **Transfers.** Tokens a wallet sends to another wallet count as zero value, and the wallet is flagged
-  `transferred_out`.
-- **Snipers and bundles.** Wallets this early are often bots, snipers or insiders. The agent drops the dev
-  wallet and same-block buys. The AI summary flags other suspicious patterns. Wallets that win on 2 or more
-  coins are the meaningful signal.
-- **RPC budget.** Analysis is capped at 20 coins a day, spread across the day, at roughly 1–2K RPC credits each.
-  Raise `max_tokens_per_day` if your RPC plan allows.
+- **GMGN free plan rate limits** (a bucket of 5 units per second; one call costs 2–5 units) cap how much each
+  cycle can do. The defaults fit the free plan; raise `alerts.max_wallets_per_chain` or `max_coins_per_cycle` on a paid plan.
+- **GitHub Actions timing.** Alerts usually arrive within ~5 minutes of the buy. Between runs (every ~5 hours)
+  there is a gap of a minute or two, and GitHub occasionally starts runs late.
+- **Old data.** Wallets found from Nov 11 to Dec 10 by the on-chain scanner stay on the dashboard. Their Solana
+  PnL was measured in SOL and is shown in USD at that period's median SOL price.
 - **Not financial advice.** Past wallet performance doesn't predict future results.

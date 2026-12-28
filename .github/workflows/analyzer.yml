@@ -1,0 +1,80 @@
+name: Analyzer
+
+# 24/7 memecoin analyzer on the GMGN API (all four chains in one job).
+# Each run loops for ~5 hours: live wallet alerts every 5 minutes, coin discovery every 15, and a data
+# commit + website refresh every 30. Then it starts the next run itself. GitHub's cron is unreliable,
+# so the schedule below is only a backup that restarts the loop if it ever stops.
+# Stop it by setting campaign.end_date in config.yaml, or by disabling this workflow in the Actions tab.
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+  push:   # editing .github/run-analyzer starts it right away
+    branches: [main]
+    paths: [".github/run-analyzer"]
+
+permissions:
+  contents: write
+  actions: write   # to start the website deploy and the next run
+
+concurrency:
+  group: agent-analyzer
+  cancel-in-progress: false
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GMGN_API_KEY: ${{ secrets.GMGN_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check the API key and end date
+        id: active
+        run: |
+          if [ -z "$GMGN_API_KEY" ]; then
+            echo "::error::Add the GMGN_API_KEY secret (Settings → Secrets and variables → Actions), then run this workflow."
+            exit 0
+          fi
+          python -c "import sys; from agent.common import load_config, utcnow; e = load_config()['campaign'].get('end_date'); sys.exit(1 if e and utcnow().date().isoformat() > e else 0)" \
+            && echo "on=true" >> "$GITHUB_OUTPUT" || echo "::notice::campaign.end_date has passed; not running."
+      - name: Analyze for ~5 hours
+        if: steps.active.outputs.on == 'true'
+        run: |
+          git config user.name "wallet-agent"
+          git config user.email "wallet-agent@users.noreply.github.com"
+          stop_at=$(( $(date +%s) + 5*3600 ))
+          last_push=0
+          push_data() {
+            git add data
+            git diff --cached --quiet && return 0
+            git commit -q -m "analyzer $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git pull -q --rebase -X theirs origin "$GITHUB_REF_NAME" && git push -q; then
+              gh workflow run deploy.yml --ref "$GITHUB_REF_NAME" || echo "::warning::could not start deploy"
+            else
+              git rebase --abort 2>/dev/null || true
+              echo "::warning::push failed; retrying next time"
+            fi
+          }
+          while :; do
+            started=$(date +%s)
+            timeout 1500 python -m agent.analyzer || echo "::warning::analyzer cycle failed"
+            if [ $(( started - last_push )) -ge 1740 ]; then push_data; last_push=$started; fi
+            next=$(( started + 300 ))
+            [ "$next" -ge "$stop_at" ] && break
+            wait=$(( next - $(date +%s) ))
+            [ "$wait" -gt 0 ] && sleep "$wait"
+          done
+          push_data
+      - name: Start the next run
+        if: always() && steps.active.outputs.on == 'true'
+        run: gh workflow run analyzer.yml --ref "$GITHUB_REF_NAME"
