@@ -1166,5 +1166,23 @@
   "usd": 148,
   "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
   "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-28T20:45:40+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4560,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ELVR",
+  "token": "0x9813558fe9958517028b437b9936ded28ebccccc",
+  "type": "buy",
+  "usd": 151,
+  "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
+  "who": " (1 win, best 11.1x \u00b7 WR 42%)"
  }
 ]
