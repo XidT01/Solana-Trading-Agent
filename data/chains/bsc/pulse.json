@@ -78,8 +78,8 @@
    "flap": 68,
    "fourmeme": 2
   },
-  "near_sum": 720,
-  "new_sum": 720,
+  "near_sum": 840,
+  "new_sum": 840,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -166,6 +166,11 @@
     "peak": 233471,
     "symbol": "CStock"
    },
+   "0xca5200000000000000000086742a7547e4727777": {
+    "launchpad": "flap_pve",
+    "peak": 136517,
+    "symbol": "AI\u961f\u957f"
+   },
    "0xca520000000000000000009509d1a698ef957777": {
     "launchpad": "flap_pve",
     "peak": 408693,
@@ -197,13 +202,15 @@
     "symbol": "\u7a7a\u6c14\u5e01"
    }
   },
-  "samples": 12,
+  "samples": 14,
   "words": {
+   "agent": 2,
    "asset": 1,
    "auspicious": 2,
    "ave": 3,
    "awesome": 2,
    "bottle": 1,
+   "captain": 2,
    "cas": 3,
    "cas20": 2,
    "chain": 2,
@@ -236,8 +243,6 @@
    "ter": 2,
    "world": 1,
    "xiv": 1,
-   "yume": 1,
-   "zgl": 1,
    "zkore": 2
   }
  }

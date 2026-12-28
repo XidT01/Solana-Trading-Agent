@@ -537,5 +537,92 @@
   "usd": 148,
   "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
   "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-28T15:32:13+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 37%"
+  ],
+  "grade": null,
+  "mcap": 38565,
+  "reject": [],
+  "score": null,
+  "symbol": "FGOAT",
+  "token": "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP",
+  "type": "buy",
+  "usd": 498,
+  "wallet": "DCB4N1nw54gAQXxuadzLEN3j4QKGGJ24ZhdFmDdGunW",
+  "who": " (1 win, best 9.1x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-28T15:33:47+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4932,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "NIGHT",
+  "token": "0x5979072cda0cbd59cf06cc3eae2bd7dd6097cccc",
+  "type": "buy",
+  "usd": 150,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-28T15:41:34+00:00",
+  "chain": "base",
+  "cluster": 3,
+  "flags": [],
+  "grade": null,
+  "mcap": 14748,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ORMIC",
+  "token": "0x65df867dac81a093780fa3a8564920f279bccccc",
+  "type": "buy",
+  "usd": 224,
+  "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
+  "who": " (1 win, best 11.1x \u00b7 WR 42%)"
+ },
+ {
+  "at": "2026-12-28T15:42:11+00:00",
+  "chain": "base",
+  "cluster": 3,
+  "flags": [],
+  "grade": null,
+  "mcap": 28284,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ORMIC",
+  "token": "0x65df867dac81a093780fa3a8564920f279bccccc",
+  "type": "buy",
+  "usd": 149,
+  "wallet": "0x8e507d9d796b5533d732d07f9e84e5203473276b",
+  "who": " (1 win, best 7.8x \u00b7 WR 56%)"
+ },
+ {
+  "at": "2026-12-28T15:53:48.831470+00:00",
+  "chain": "robinhood",
+  "flags": [
+   "X account reused by 19 coins",
+   "X account launched 19 coins"
+  ],
+  "grade": "A",
+  "mcap": 52184,
+  "score": 98,
+  "smart": 5,
+  "symbol": "HEYROBIN",
+  "token": "0x8accf7fc603585775b6703be1077ccdc8aa645a9",
+  "type": "scorecard"
  }
 ]

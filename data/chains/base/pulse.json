@@ -123,15 +123,24 @@
    "0xcd6f3eb9f74bd8ca3f0a6ddb351664d71e2f93e1",
    "0xc7f62985fd5267cdd842c5c05a7123fbdd8d1d3d",
    "0x5b130b5016ee765d41ad488fb131aade19089cc7",
-   "0x34b93600193f21b3c4d93af37aee9a2202dc6886"
+   "0x34b93600193f21b3c4d93af37aee9a2202dc6886",
+   "0x33d577a2458226b1b0504790d8bece43c0b5c289",
+   "0x2e5ef9d667fa372c12a7dd2de57597eb56e68cef",
+   "0xd0615e5ad03b389872f190fe39765e00b1357eb0",
+   "0x01705530960fad170dc88fdd4052c14ff57a7ca8",
+   "0x7da990575d01f8a3f18139654e853fee8b027e1e",
+   "0x7c35d03bef11ec4df417a90064e38668cb2a14f2",
+   "0x621d60ed55d94d261a8fd5b27326222b103d80ce",
+   "0x48cd3e9b1288fc1e4b487a607a5680b866095457",
+   "0xccca8493979115b1313cc163eb8255333c0f3495"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 123
+   "zora": 132
   },
-  "near_sum": 718,
-  "new_sum": 720,
+  "near_sum": 837,
+  "new_sum": 840,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -154,7 +163,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 12,
+  "samples": 14,
   "words": {
    "castro": 3,
    "cat": 2,
@@ -189,7 +198,7 @@
    "staffa": 2,
    "states": 3,
    "test": 4,
-   "trump": 17,
+   "trump": 19,
    "trumpler": 17,
    "united": 3,
    "until": 6,
