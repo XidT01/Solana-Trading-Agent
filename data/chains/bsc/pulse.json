@@ -80,8 +80,8 @@
    "flap": 70,
    "fourmeme": 2
   },
-  "near_sum": 1260,
-  "new_sum": 1260,
+  "near_sum": 1380,
+  "new_sum": 1380,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -158,6 +158,11 @@
     "peak": 104805,
     "symbol": "Kuzuzangpo"
    },
+   "0xba93d4edb16c703be08ad85b80fd4bb583407777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 416702,
+    "symbol": "FOX"
+   },
    "0xc3fe544ffeab552d926e13c34a5083e5964d7777": {
     "launchpad": "flap",
     "peak": 2386463,
@@ -198,6 +203,11 @@
     "peak": 342285,
     "symbol": "520"
    },
+   "0xca52000000000000000000d42f6971bcb0007777": {
+    "launchpad": "flap_pve",
+    "peak": 126746,
+    "symbol": "USDX"
+   },
    "0xdbef02ee0459439a3fddd113ea997b34ce0a7777": {
     "launchpad": "flap",
     "peak": 2540015,
@@ -214,7 +224,7 @@
     "symbol": "\u7a7a\u6c14\u5e01"
    }
   },
-  "samples": 21,
+  "samples": 23,
   "words": {
    "agent": 2,
    "asset": 1,
@@ -233,6 +243,7 @@
    "cuba": 1,
    "daughter": 2,
    "dog": 1,
+   "dollar": 2,
    "donor": 2,
    "endlessknot": 1,
    "gmc": 2,
@@ -253,8 +264,7 @@
    "sheep": 6,
    "souper": 1,
    "ter": 2,
-   "world": 1,
-   "xiv": 1,
+   "usdx": 2,
    "zkore": 2
   }
  }

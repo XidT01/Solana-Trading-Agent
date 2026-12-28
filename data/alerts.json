@@ -990,5 +990,35 @@
   "usd": 221,
   "wallet": "0xf5faeb06f4737fdfd2a3557b25b6ff9d7b7a0e6a",
   "who": " (2 wins, best 27.7x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-28T18:10:49.350023+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 16%"
+  ],
+  "grade": "A",
+  "mcap": 108639,
+  "score": 98,
+  "smart": 7,
+  "symbol": "USDX",
+  "token": "0xca52000000000000000000d42f6971bcb0007777",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-28T18:14:46+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 27350,
+  "reject": [],
+  "score": null,
+  "symbol": "Hero",
+  "token": "Cm5BQL7hv12e7mkpHjbfgvL8Xh4CBbFP4C4BFHncageZ",
+  "type": "buy",
+  "usd": 298,
+  "wallet": "7zyowp3jJHuVTm5VBkht21EgZHmbFTZR3edTAeqcy8Da",
+  "who": " (1 win, best 12.2x \u00b7 WR 40%)"
  }
 ]

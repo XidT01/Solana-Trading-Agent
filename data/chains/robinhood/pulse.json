@@ -36,8 +36,8 @@
    "o1": 7,
    "pons": 1
   },
-  "near_sum": 949,
-  "new_sum": 1260,
+  "near_sum": 1030,
+  "new_sum": 1380,
   "runners": {
    "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1": {
     "launchpad": "pons_v3",
@@ -64,13 +64,18 @@
     "peak": 376151,
     "symbol": "OLWEN"
    },
+   "0xcfe0d676e908e949d8a1a2af32789a02adc673d6": {
+    "launchpad": "pons_v3",
+    "peak": 133621,
+    "symbol": "FOMO"
+   },
    "0xfbc4537d702809d89b4aa82dca1775c22442febe": {
     "launchpad": "pons_v3",
     "peak": 157294,
     "symbol": "LANDWOLF"
    }
   },
-  "samples": 21,
+  "samples": 23,
   "words": {
    "antu": 1,
    "bhutan": 1,
@@ -78,6 +83,8 @@
    "bstr": 1,
    "cat": 1,
    "curl": 1,
+   "fomo": 1,
+   "fomo6900": 1,
    "heyrobin": 2,
    "landwolf": 1,
    "lear": 1,

@@ -168,15 +168,27 @@
    "0xac613d7cb5ffbbf8fd7d4d3bd42215a999db79e7",
    "0x8bede07dc28220f8cad7694710a87045cf9aa4bd",
    "0xaf2fc15c421ec6cdbaa31f8843526e43384e71ed",
-   "0x913d8221be9d45d189d554326ed202fb7d7edd96"
+   "0x913d8221be9d45d189d554326ed202fb7d7edd96",
+   "0xb3da4d03bb3d76338d0266ae6e33fecdc14f9ca9",
+   "0x77e744aa3fe9e64b0ec7bb642ea1f4f01b832a6c",
+   "0x080884479bf6df619ce9923a1879a6c7bafce637",
+   "0x533fd3c0a73610187fd2d12da87434342cbc4d20",
+   "0x9cfaafbfa1717ab8c3b7487c00ec8e6eb463c1d9",
+   "0xce049ad5be4dc92752e0b9643497f99f05bc687a",
+   "0x4c44d0b065170e7fb4d183684d5227e424b71779",
+   "0x41ae82e06cb27d07ca75a3231270d84d6322080a",
+   "0x9258843ccfb69c37b9bf62318fb042e647c0085f",
+   "0x1e274fd94aaacd98e0b89ca27846b64c5a49a534",
+   "0x8e7e2cfdb69b5d1bfb30d9ffa25689597cc23e1d",
+   "0x4f9ebbd3bd1c8cbe94a5b4641cd532822c3cc5e7"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 168
+   "zora": 180
   },
-  "near_sum": 1256,
-  "new_sum": 1260,
+  "near_sum": 1376,
+  "new_sum": 1380,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -199,7 +211,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 21,
+  "samples": 23,
   "words": {
    "castro": 3,
    "cat": 2,
@@ -210,11 +222,12 @@
    "diamond": 2,
    "dictator": 17,
    "fallout": 2,
+   "faucat": 3,
    "ffun": 7,
    "final": 3,
    "flapfun": 7,
    "from": 3,
-   "frontier": 4,
+   "frontier": 5,
    "future": 3,
    "goge": 3,
    "gogecoin": 3,
@@ -231,7 +244,6 @@
    "peace": 5,
    "protocol": 3,
    "rattle": 2,
-   "solangeles": 2,
    "states": 3,
    "test": 4,
    "trump": 22,
