@@ -79,15 +79,24 @@
    "0xdb859d7e173f5065d124ca407e5f03735e602dc1",
    "0x5cec4774fa550989a2daa4c4f28c573e9b41ed83",
    "0x9b9fb590a6e4aeb762ab0e0612f877f0cb68c2ec",
-   "0xac890e6875ef767016e0dbb75a7843000fcb12f7"
+   "0xac890e6875ef767016e0dbb75a7843000fcb12f7",
+   "0x530bd9fb93318e4833ceace79d6bef90cf58c308",
+   "0x9e0e40b24d6322f2c05283751ae3489d3b7799bb",
+   "0xd42cbed477be5945d4727e997d75b5aa6e9f01d3",
+   "0x01e7fd644a57d32fa6296d070026bebe4134e54d",
+   "0xeea94e3396693e37f61263f3e9c4e3ea051848ba",
+   "0x9b4096df7bb217c832654eb684c1fce575cd4f8b",
+   "0xddd2cbe81f64624db02e227cefa20879996c00f3",
+   "0xb29dc88d149c12ec42ea7936161076593eaf058f",
+   "0x55b24d95ef4bde1ef0ccd6e1ebb95f20e970724f"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 79
+   "zora": 88
   },
-  "near_sum": 239,
-  "new_sum": 240,
+  "near_sum": 358,
+  "new_sum": 360,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -105,9 +114,10 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 4,
+  "samples": 6,
   "words": {
    "bank": 1,
+   "castro": 3,
    "cat": 2,
    "cobalt": 6,
    "comcat": 2,
@@ -118,7 +128,9 @@
    "ffun": 7,
    "final": 3,
    "flapfun": 7,
+   "from": 3,
    "frontier": 2,
+   "future": 3,
    "goge": 3,
    "gogecoin": 3,
    "gov": 1,
@@ -129,16 +141,13 @@
    "live": 6,
    "lorenzo": 1,
    "making": 1,
-   "market": 1,
+   "man": 3,
+   "metadex": 3,
    "nora": 7,
    "oil": 2,
-   "oisho": 1,
    "openrattle": 2,
-   "parallax": 1,
    "peace": 2,
-   "plx": 1,
    "protocol": 2,
-   "pump": 1,
    "rattle": 2,
    "solangeles": 2,
    "staffa": 2,

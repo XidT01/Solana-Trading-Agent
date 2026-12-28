@@ -238,5 +238,49 @@
   "usd": 100,
   "wallet": "0x79c9554a5f8952e67ea4f988b5dd3b93428d1425",
   "who": " (2 wins, best 34.0x)"
+ },
+ {
+  "at": "2026-12-28T13:37:16+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 8179,
+  "reject": [],
+  "score": null,
+  "symbol": "\u6a58\u4ed4",
+  "token": "0xca5200000000000000000076e040fc09d0457777",
+  "type": "buy",
+  "usd": 147,
+  "wallet": "0x59af944cc2fe2be0a466f7cf463e10dc1e6ee371",
+  "who": " (1 win, best 5.5x \u00b7 WR 42%)"
+ },
+ {
+  "at": "2026-12-28T13:53:48+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 20595,
+  "reject": [],
+  "score": null,
+  "symbol": "\u7f8a\u7fa4\u6548\u5e94",
+  "token": "0x28cdc26c24f9ddecd7bfc45aae975fb445a37777",
+  "type": "buy",
+  "usd": 221,
+  "wallet": "0x52c2289c49fcc43357458c463bca3cbf68f1ee01",
+  "who": " (1 win, best 5.7x \u00b7 WR 36%)"
+ },
+ {
+  "at": "2026-12-28T13:53:49.136749+00:00",
+  "chain": "bsc",
+  "flags": [],
+  "grade": "A",
+  "mcap": 48118,
+  "score": 100,
+  "smart": 6,
+  "symbol": "\u5e01\u5b89\u751f\u6d3b",
+  "token": "0xca52000000000000000000a7a91a125849a47777",
+  "type": "scorecard"
  }
 ]
