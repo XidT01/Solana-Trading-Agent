@@ -315,16 +315,39 @@
    "0x7aebce0556e1e04e6aa1261535d2ad7c294275ed",
    "0xf41ebb83da279d77d148843f63c8bdd6ed3645c9",
    "0x529fa3afcdd0aff1ad94d5f9ba59f7ebdfd5f7aa",
-   "0xe6bc483c3ea0a6a769421f5eea1b9ab34b860d2a"
+   "0xe6bc483c3ea0a6a769421f5eea1b9ab34b860d2a",
+   "0xaff225b6e566c2af9a7bd697615e151aa0dd6d41",
+   "0xcd88f24ddbeb87df9763c1b36303e54a3f015aa6",
+   "0x1cb34eda826d9f73d4d85dc23058b3cf5147a25b",
+   "0xbbe6462e862e157832ba5688f77d5df051e0dd0f",
+   "0x145fc4a0127034fca1e23c6faac53c4243230ea9",
+   "0x27fa5682b83a0da7ff729e0372ee761cfa6a5b57",
+   "0xb63cb2a57aae1eb3f3fceb95b4385069cdfa00f2",
+   "0x8150526c51fceaa2b27ab31a47e2ef4dbd1a0a6a",
+   "0x7ccd87e90c162ce493f8091b1299c8d6a49d3b62",
+   "0x5bb1df8097f5b8e734e79af8e9de8d3090e027dd",
+   "0x2c1f040e9b878faebfb40ee5c762b9a11cec1092",
+   "0x409039db116864ddb6be4a2aacbdd76cf2041643",
+   "0x6991537cdf85e51981b726e16ad269301d902457",
+   "0x2e98c639f38ff0e983d2508f4a4a50bb36d21fba",
+   "0x3954e63ebf10b971087837f3230ef9699b8023a4",
+   "0x998aad980b022be2fd7ad14686de910c36403a8a",
+   "0x2c8308670531b58eda5a034fa27236f1031266b9",
+   "0x9d72640c5fcb6cf902a3b49e29a7e445a716fe90",
+   "0xc75c5d69ddc2114f24b3ecaa7fa953b997134016",
+   "0x481b9b3dfeb09d67e4d8329008806976d258e9ea",
+   "0x5de0d4384ab57305b665e5bc543b6a7ba8e78a54",
+   "0xda253f52aa6289ce15182e00784f4ea78efc4918",
+   "0xc247f01dfd7bb6bd53c97094d9d69ef9830e9d2a"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "bankr": 1,
-   "zora": 314
+   "zora": 337
   },
-  "near_sum": 2336,
-  "new_sum": 2340,
+  "near_sum": 2453,
+  "new_sum": 2460,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -347,7 +370,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 39,
+  "samples": 41,
   "words": {
    "butthole": 6,
    "castro": 3,
@@ -371,7 +394,7 @@
    "hacktron": 6,
    "independent": 3,
    "launchpad": 4,
-   "live": 15,
+   "live": 17,
    "near": 37,
    "nife": 37,
    "nora": 7,
@@ -386,7 +409,7 @@
    "trump": 22,
    "trumpler": 17,
    "united": 5,
-   "until": 15,
+   "until": 17,
    "vera": 4,
    "vtest2": 4
   }
