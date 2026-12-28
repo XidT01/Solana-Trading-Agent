@@ -12550,36 +12550,6 @@
    }
   ]
  },
- "Ej7nKCBqFfp8q6Bay66vQvnh3XZEPQRC5vkSa255544F": {
-  "hits": [
-   {
-    "avg_entry_mcap": 15481,
-    "first_buy_time": 1797859451,
-    "first_entry_mcap": 15481,
-    "found_at": "2026-12-28T13:23:48.459932+00:00",
-    "funder": "EgQPMGVEDv4q9qzW6tDfeZSWZseGecoAmfWC1sCupyVi",
-    "funder_name": null,
-    "mint": "9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump",
-    "multiple": 9.19,
-    "n_trades": 73,
-    "origin": "Pump.fun",
-    "pnl_usd": 407.96,
-    "qualified": true,
-    "realised_multiple": 9.19,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "YOKAI",
-    "tier": "5x+",
-    "total_multiple": 9.19,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 49.83,
-    "usd_out": 457.95,
-    "wallet": "Ej7nKCBqFfp8q6Bay66vQvnh3XZEPQRC5vkSa255544F",
-    "wallet_tags": []
-   }
-  ]
- },
  "Ekzeu68uMstaYDT6CWnr5zDoskDbdv7qeGzW4fj4z3XJ": {
   "hits": [
    {
@@ -16195,38 +16165,6 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "J74PhBUYCHjrcJjrRYQao91s1mWT2tRt432ri6u3DBBX"
-   }
-  ]
- },
- "J7RezxBxz4c2Q5VnsXwzncqowiufNpx31JwnVJ57dBRh": {
-  "hits": [
-   {
-    "avg_entry_mcap": 20949,
-    "first_buy_time": 1798387822,
-    "first_entry_mcap": 20949,
-    "found_at": "2026-12-28T13:23:48.459932+00:00",
-    "funder": "A38B6APHHFDkkXaxiwG6CEdboVQr8ejXZRgibhs8i2oQ",
-    "funder_name": null,
-    "mint": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4",
-    "multiple": 7.81,
-    "n_trades": 22,
-    "origin": "stonkfun",
-    "pnl_usd": 1603.34,
-    "qualified": true,
-    "realised_multiple": 7.81,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "minecat",
-    "tier": "5x+",
-    "total_multiple": 7.81,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 238.94,
-    "usd_out": 1865.23,
-    "wallet": "J7RezxBxz4c2Q5VnsXwzncqowiufNpx31JwnVJ57dBRh",
-    "wallet_tags": [
-     "axiom"
-    ]
    }
   ]
  },

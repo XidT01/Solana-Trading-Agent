@@ -111,15 +111,27 @@
    "0x5ce94f3ee86886e4f97d37255d60b62b3368e384",
    "0xbfe7e506420c9fed1b19a3b58631e67ea41a9db2",
    "0x3a27bcd7f6c66aec8ac9308d9df314f8dc8ec9eb",
-   "0x6989f7971e091546646e2ecd0d6fe4932c786ed7"
+   "0x6989f7971e091546646e2ecd0d6fe4932c786ed7",
+   "0xcf1a30e64911ed44d9d2a2a63b8f681bafac7d7d",
+   "0x3d2aced35b9cb3a399a9f62da8304d340523f8d9",
+   "0x0ae086347a27cfe09af142fd38c66b8ff45abc99",
+   "0x36875c2a0afad53486852f76844b513cce2e1de7",
+   "0x9d9362003f18fc01fd591ed668fe6433b0af086a",
+   "0x2e709745440935116b049f5944ef2eba98674383",
+   "0x6eef574354f18f7c55a42d516ba1efe5e56cf7aa",
+   "0x9549db9dc0fefea24b74ed6393f2d4d5ff017ae9",
+   "0xcd6f3eb9f74bd8ca3f0a6ddb351664d71e2f93e1",
+   "0xc7f62985fd5267cdd842c5c05a7123fbdd8d1d3d",
+   "0x5b130b5016ee765d41ad488fb131aade19089cc7",
+   "0x34b93600193f21b3c4d93af37aee9a2202dc6886"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 111
+   "zora": 123
   },
-  "near_sum": 598,
-  "new_sum": 600,
+  "near_sum": 718,
+  "new_sum": 720,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -142,7 +154,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 10,
+  "samples": 12,
   "words": {
    "castro": 3,
    "cat": 2,
@@ -151,7 +163,7 @@
    "communist": 2,
    "cord": 4,
    "diamond": 2,
-   "dictator": 14,
+   "dictator": 17,
    "fallout": 2,
    "ffun": 7,
    "final": 3,
@@ -170,15 +182,15 @@
    "nora": 7,
    "oil": 2,
    "openrattle": 2,
-   "peace": 2,
+   "peace": 5,
    "protocol": 2,
    "rattle": 2,
    "solangeles": 2,
    "staffa": 2,
    "states": 3,
    "test": 4,
-   "trump": 14,
-   "trumpler": 14,
+   "trump": 17,
+   "trumpler": 17,
    "united": 3,
    "until": 6,
    "vera": 4,

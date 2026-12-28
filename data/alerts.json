@@ -398,5 +398,144 @@
   "usd": 159,
   "wallet": "0xcd3f0cbd9475f1f2c201b68070c7cea00ab394b6",
   "who": " (1 win, best 10.0x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-28T14:54:24+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 34531,
+  "reject": [],
+  "score": null,
+  "symbol": "hello",
+  "token": "2Lw9FQA1iAwg5Wo1NTh8GTs3zmVQc7XHGBbexqZgqtWJ",
+  "type": "buy",
+  "usd": 498,
+  "wallet": "7zyowp3jJHuVTm5VBkht21EgZHmbFTZR3edTAeqcy8Da",
+  "who": " (1 win, best 12.2x \u00b7 WR 40%)"
+ },
+ {
+  "at": "2026-12-28T15:03:12+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 38%"
+  ],
+  "grade": null,
+  "mcap": 11610,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "JOBLESS",
+  "token": "0x0bfc6c03e2da8a94a2232d530c4b579be2eecccc",
+  "type": "buy",
+  "usd": 148,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-28T15:06:09+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 16217,
+  "reject": [],
+  "score": null,
+  "symbol": "TOGI",
+  "token": "5gHZDbjAFDx2qmumFkMJvYQ2NjgG7nDKp9d5FBk5AbEr",
+  "type": "buy",
+  "usd": 174,
+  "wallet": "4xWwgcjfnK4CspxSTdiXszd5JcorWFj95v2y6QtkPurB",
+  "who": " (1 win, best 11.0x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-28T15:06:09+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 239501,
+  "reject": [],
+  "score": null,
+  "symbol": "GPRO",
+  "token": "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH",
+  "type": "buy",
+  "usd": 172,
+  "wallet": "4xWwgcjfnK4CspxSTdiXszd5JcorWFj95v2y6QtkPurB",
+  "who": " (1 win, best 11.0x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-28T15:12:47+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 12178,
+  "reject": [],
+  "score": null,
+  "symbol": "\u65b0\u85e4\u52a0\u83dc",
+  "token": "0x640b6807d5371494e92a6e735304bcd64ad57777",
+  "type": "buy",
+  "usd": 111,
+  "wallet": "0x66e7d1fc6e7ee7ef3aeae9413f6dee0bbb14c843",
+  "who": " (1 win, best 10.2x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-28T15:12:47+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 66%"
+  ],
+  "grade": null,
+  "mcap": 855547,
+  "reject": [],
+  "score": null,
+  "symbol": "EWJB",
+  "token": "0x26e32dab9f844d7256db4195b3a43750272a51e9",
+  "type": "buy",
+  "usd": 113,
+  "wallet": "0x66e7d1fc6e7ee7ef3aeae9413f6dee0bbb14c843",
+  "who": " (1 win, best 10.2x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-28T15:15:38+00:00",
+  "chain": "robinhood",
+  "cluster": 1,
+  "flags": [
+   "X account reused by 19 coins",
+   "X account launched 19 coins"
+  ],
+  "grade": "A",
+  "mcap": 51134,
+  "reject": [],
+  "score": 93,
+  "symbol": "HEYROBIN",
+  "token": "0x8accf7fc603585775b6703be1077ccdc8aa645a9",
+  "type": "buy",
+  "usd": 268,
+  "wallet": "0x38c9889975e0694b0edd77003a2baec6cd90504d",
+  "who": " (1 win, best 7.6x \u00b7 WR 36%)"
+ },
+ {
+  "at": "2026-12-28T15:16:59+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 10687,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ORMIC",
+  "token": "0x65df867dac81a093780fa3a8564920f279bccccc",
+  "type": "buy",
+  "usd": 148,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
  }
 ]
