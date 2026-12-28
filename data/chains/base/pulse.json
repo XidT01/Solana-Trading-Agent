@@ -338,16 +338,31 @@
    "0x481b9b3dfeb09d67e4d8329008806976d258e9ea",
    "0x5de0d4384ab57305b665e5bc543b6a7ba8e78a54",
    "0xda253f52aa6289ce15182e00784f4ea78efc4918",
-   "0xc247f01dfd7bb6bd53c97094d9d69ef9830e9d2a"
+   "0xc247f01dfd7bb6bd53c97094d9d69ef9830e9d2a",
+   "0x3261559c232e1909945f06ee95a6fd9ac472abd7",
+   "0x7f948c79d6ce41c4e5fb7934b998fb689a1b461b",
+   "0xc9127b3852746a0efe309e93cc2f8d4ceb0a891d",
+   "0xf0c80185a97e87a10f82e7358f17c0c91bd78a09",
+   "0xbd3b1b92252ce809523a4095b7adeaadcf34b0c2",
+   "0x4332d194f9dfa043a21b46332a5f9df796f9b66e",
+   "0x1a639520fe02b39c35c5ac4c4075ceb59de34446",
+   "0x084de5b8976a57c0dc8e3b29e0691d4510275d8d",
+   "0xd5c5ce8ae9296cb0fad68a58e05c0dbe9035c5c4",
+   "0x76d61fe27177742ecce39cf8778649bddcac4de6",
+   "0x5148edb2e600591246ae664522647adb6df643f6",
+   "0x4a4c196254f9aba87212406865820fed17879cdd",
+   "0x0fa5bddb60970f87145fdc5c0bf32563116a0dc7",
+   "0x2f7a3810e6cc4f70ea531f152af44a5145b9de25",
+   "0x15c1f84f5d9da46167abab9ecadbd9822334ba18"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "bankr": 1,
-   "zora": 337
+   "zora": 352
   },
-  "near_sum": 2453,
-  "new_sum": 2460,
+  "near_sum": 2573,
+  "new_sum": 2580,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -370,7 +385,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 41,
+  "samples": 43,
   "words": {
    "butthole": 6,
    "castro": 3,
@@ -394,7 +409,7 @@
    "hacktron": 6,
    "independent": 3,
    "launchpad": 4,
-   "live": 17,
+   "live": 18,
    "near": 37,
    "nife": 37,
    "nora": 7,
@@ -409,7 +424,7 @@
    "trump": 22,
    "trumpler": 17,
    "united": 5,
-   "until": 17,
+   "until": 18,
    "vera": 4,
    "vtest2": 4
   }

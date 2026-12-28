@@ -1357,5 +1357,37 @@
   "symbol": "UNRESTRICTED",
   "token": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-28T23:07:28+00:00",
+  "chain": "robinhood",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 8778,
+  "reject": [],
+  "score": null,
+  "symbol": "SUPERCYCLE",
+  "token": "0x3aa58b29a97ca0537b112c325b651da9df4fb1b4",
+  "type": "buy",
+  "usd": 229,
+  "wallet": "0x38c9889975e0694b0edd77003a2baec6cd90504d",
+  "who": " (1 win, best 7.6x \u00b7 WR 36%)"
+ },
+ {
+  "at": "2026-12-28T23:09:59+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 10034,
+  "reject": [],
+  "score": null,
+  "symbol": "\u65b0\u85e4\u52a0\u83dc",
+  "token": "E7B9tegDSw7UZmH9xkYYhqpYbXYmY4VBTZCEisikpump",
+  "type": "buy",
+  "usd": 193,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
  }
 ]
