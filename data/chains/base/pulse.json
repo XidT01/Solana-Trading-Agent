@@ -228,15 +228,34 @@
    "0x7bc208918a5cb90d48b7d23340e723a5188ee471",
    "0xa6eaa79fa491ac838c0e46dc21b3712b62adb7c1",
    "0x90be03f24865380ff4709ae68bf30daa2fe99698",
-   "0x7be034a225051794c604c1bd675c07e2b7f21f63"
+   "0x7be034a225051794c604c1bd675c07e2b7f21f63",
+   "0x9646c0f399f12a08c4cd0e2da2044cad89256a76",
+   "0x1a5ba4d4d4fa219bb4639ffb6c9ca79cf4cd9e1d",
+   "0x5cd787c31fe06d5e8c6c478b6ca2db173c3aac5f",
+   "0x08e6efe2cf41e3e02ecf8043bf9fe1341f623554",
+   "0x3da78f1e927363794bd0a99a1c20482f53b7b9d7",
+   "0x6bfd4383f3aedce9169d601325cc6bbd53acf96d",
+   "0x7ba953c907c0d861196f4f2d2b3282dd1b600949",
+   "0xa8a8f12099b8b3429edb595a66bdfadadc97e9f3",
+   "0x97426c22a5a33f35017b4230c09f24a9bcfae46a",
+   "0x879810254d14c6f23924d71b26e111773c2340a9",
+   "0x06a261eb1d89320afdaa96ebf31da47d48810088",
+   "0x28873fdb9b6bd83ddf1018e2fdb8bcbefd6b7d9b",
+   "0xe863dc5b116b0777bb70c44f42142e0297aa81ec",
+   "0xa9a558a6d20faa28c5c09aad277f71c0191417be",
+   "0xd9ae1a196b602c4b4b785bdd3bcbfddefe49642a",
+   "0x9969b7d573d7884ef80ba4ad918ba156a1439bc0",
+   "0x17ccd262fc47b2ebc60ce20f3ed63684b9ab1c7a",
+   "0xf48bd6650e43a081c4aecb333ee6f1d91a92b5db",
+   "0x4eee298d2e9763746a24de02e0c2fad020f6b480"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 228
+   "zora": 247
   },
-  "near_sum": 1736,
-  "new_sum": 1740,
+  "near_sum": 1856,
+  "new_sum": 1860,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -259,7 +278,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 29,
+  "samples": 31,
   "words": {
    "castro": 3,
    "cobalt": 6,
@@ -267,13 +286,13 @@
    "court": 3,
    "courtroom": 3,
    "dictator": 17,
-   "everyone": 18,
+   "everyone": 26,
    "faucat": 3,
    "ffun": 7,
    "final": 3,
    "flapfun": 7,
    "from": 3,
-   "frontier": 5,
+   "frontier": 6,
    "future": 3,
    "goge": 3,
    "gogecoin": 3,
@@ -284,23 +303,23 @@
    "live": 6,
    "man": 3,
    "metadex": 3,
-   "near": 18,
-   "nife": 18,
+   "near": 26,
+   "nife": 26,
    "nora": 7,
    "peace": 5,
-   "protocol": 3,
+   "protocol": 4,
    "publisher": 3,
    "quantum": 4,
    "reserve": 3,
    "states": 5,
+   "tequila": 4,
    "test": 4,
    "trump": 22,
    "trumpler": 17,
    "united": 5,
    "until": 6,
    "vera": 4,
-   "vtest2": 4,
-   "world": 3
+   "vtest2": 4
   }
  }
 }
