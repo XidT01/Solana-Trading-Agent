@@ -22705,5 +22705,19 @@
   "unknown_factories": {},
   "wallets_found": 0,
   "watchlist": 1863
+ },
+ {
+  "analyzed": 3,
+  "api_calls": 23,
+  "at": "2026-12-28T12:21:45.293257+00:00",
+  "below_target_peak": 145,
+  "discovered": 264,
+  "integrity_rejected": 1,
+  "launchpad_rejected": 0,
+  "profiled": 12,
+  "safety_rejected": 3,
+  "skipped": 0,
+  "source": "gmgn",
+  "wallets_found": 14
  }
 ]

@@ -1,0 +1,209 @@
+{
+ "2026-12-28": {
+  "graduated": [
+   "0x3cc29703e45557b1467965fd158e38367ed57777",
+   "0x61934c419fdfb2cbc89433bee9a4300cc3b47777",
+   "0x21ecfa0530cf188a5c72a0799e74144aaeeb7777",
+   "0x5a7c66f694d16186e4aad124c758776deb9f7777",
+   "0xbe36b0f28f0667f98c0e35c31fb9683486747777",
+   "0x40f4c1e7b9cd08e96d5a5d1667eb008a1d257777",
+   "0xad8b4033fed9c5c0bfa01e1d48abda372a0d7777",
+   "0xacceaecde7dfde4778f231d966038465eefd7777",
+   "0x1945c3e96c512ddcebccfb83b2f19ca7a4c17777",
+   "0x35a662d462bcc86d09dfc05dde93b6f4862d7777",
+   "0x850f634a3174fe5f698ff9fa9d0e20cb599d7777",
+   "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+   "0xb3dfab721be9e0f046b4daa89893549b05517777",
+   "0x1ce7e0c603034acb52f757cebbbc33e073797777",
+   "0xa52cc612f1bb6c00d6676162da8a2f2f19e77777",
+   "0x3ad5edf271a787536eea258e3d82b1f0c8d47777",
+   "0x58d5e81ad2a7d3b68b5a454232fb7be7e8137777",
+   "0x12dd6e000f7a01b2fa4dc9fdb219b9e5f7f37777",
+   "0xca041866739b45f4063c805a516a9757dcd87777",
+   "0x53afba4c862238c68c5bfc7938c086fc92fd7777",
+   "0x36ddd2089ad7bd438dd8755adeddc901797d7777",
+   "0xb2d3e96a8868d622a5c9fae9940370d7bf5c7777",
+   "0x3b84c09f9eac1134c5af313e6e372ec219a87777",
+   "0xbdaf8fe4a84a13780d4750a0b2eab94245687777",
+   "0xe00535f0d015570fe02f8ff3fd7f714b7efa7777",
+   "0x157b85906c54942b5b54f2ae6a97cb01338b7777",
+   "0x64fecbd5f426256335b23789b896079d2fa17777",
+   "0xd0923f6b860405f857d1b72e69ac6bc9ce477777",
+   "0xdddc6fa2a954dbaf7256b953dad094a320f07777",
+   "0xefdfa96fe9e7aba28e0cf92bce2a3eb713f87777",
+   "0xfe7d22d711b9f22cf04708489b41530df9607777",
+   "0xff19980ca731b20ee65ef43549d39cf280537777",
+   "0xf7e46e69c46cdd91f58996768d1e79aa5f747777",
+   "0xc0dfa0d3289ffa9a45e24d92908eb82e59277777",
+   "0x04809e1b52d081ce8dacd8e3df4a31cf1f0a7777",
+   "0x68eaac8d169f2d1558becd1f405e65ff90d97777",
+   "0xe1595c45b4f5d35be7ae6382972a64b7e00f7777",
+   "0x6c5b7d0755cbf5738c113054c969d478a61b7777",
+   "0xfb6e8006fffc30732f397999c6ccbdf905987777",
+   "0x8284aaa13e55bf960e991e6bd9d2767da3997777",
+   "0x9e7122694d2d8c21165c5e0a0ce1dd95cac87777",
+   "0x28984c3c9e5ca09594fa35974c96923729e77777",
+   "0x3db5b651e58207c68ee7dcf39c74a21de12f7777",
+   "0xdfcc241ac6fb31c04187137558c7ac1eabd67777",
+   "0xe8f667124c82bbb6497f24c1209552bd8c237777",
+   "0x24370adf0326a4261c92a3d2c173fa9062d8ffff",
+   "0xb67795e09ab9a2e25ce8d31459ebaa2db1a07777",
+   "0x0691dd1efa1994ff5af56ad11f6092ba798d7777",
+   "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777",
+   "0xb648a3fd8467644d6572d38671d8b253545a7777",
+   "0xaa03c05fc485acbc72880d8f480e6f0b58387777",
+   "0xb50ff784e2b203f4a6f8975d2f569cee03b97777",
+   "0x9f12310c1e8455eef0cfef199c333693ed1b7777",
+   "0x793d2051dd1fa3399ae07e949e72cd0814bb4444",
+   "0x5c20a08283df2be89991a13e9b9f0e51111e7777",
+   "0xc994859dbc99f6b33fbfc52403e1388a4eb27777",
+   "0x9c23a1850ae763d0f5fb80f1e2a846eaec5b7777",
+   "0x519be6a387fa478e7e24fb33c4da103deb767777",
+   "0xe2bd35d41ba7a63ca1dedac94f77f043870b7777",
+   "0xc2449a2a4a1c53a6e1a29b6ad3b4eb68dbf97777"
+  ],
+  "hold_n": 0,
+  "hold_sum": 0.0,
+  "launchpads": {
+   "flap": 58,
+   "fourmeme": 2
+  },
+  "near_sum": 60,
+  "new_sum": 60,
+  "runners": {
+   "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
+    "launchpad": "flap",
+    "peak": 343848,
+    "symbol": "PQA"
+   },
+   "0x19fe6ad4389ec7053fce35d12cd2573148b07777": {
+    "launchpad": "flap",
+    "peak": 805418,
+    "symbol": "\u91cf\u5b50\u72d7"
+   },
+   "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
+    "launchpad": "flap",
+    "peak": 398486,
+    "symbol": "POPCZ"
+   },
+   "0x354a7de2fd26513749d454264bf5cea636f37777": {
+    "launchpad": "flap",
+    "peak": 847190,
+    "symbol": "\u5973\u5152"
+   },
+   "0x55026dfd5dff3c786493b4adb24fff0c3a677777": {
+    "launchpad": "flap",
+    "peak": 588133,
+    "symbol": "space"
+   },
+   "0x70e07d1f3b4b88c991d8a5825e99a9d17cac7777": {
+    "launchpad": "flap",
+    "peak": 575026,
+    "symbol": "DONOR"
+   },
+   "0x7d5d7a624e5ee8e7d6fdd91510ee77ac9e077777": {
+    "launchpad": "flap",
+    "peak": 131691,
+    "symbol": "\u5934\u9876\u4e00\u5757\u5e03"
+   },
+   "0x8f62231967e84fffb7025fda779c4f85b202ffff": {
+    "launchpad": "openfour",
+    "peak": 483501,
+    "symbol": "4ZKORE"
+   },
+   "0xb18eec788999b7399f1d0b2621e43c5e59dd7777": {
+    "launchpad": "flap",
+    "peak": 104805,
+    "symbol": "Kuzuzangpo"
+   },
+   "0xc3fe544ffeab552d926e13c34a5083e5964d7777": {
+    "launchpad": "flap",
+    "peak": 2386463,
+    "symbol": "\u5168\u7403\u6211\u6700\u5bcc"
+   },
+   "0xca520000000000000000001775a95899ec007777": {
+    "launchpad": "flap_pve",
+    "peak": 479391,
+    "symbol": "CAS"
+   },
+   "0xca520000000000000000002369a2fb014f367777": {
+    "launchpad": "flap_pve",
+    "peak": 618860,
+    "symbol": "CAS20"
+   },
+   "0xca5200000000000000000026fa5717eb5d5a7777": {
+    "launchpad": "flap_pve",
+    "peak": 233471,
+    "symbol": "CStock"
+   },
+   "0xca520000000000000000009509d1a698ef957777": {
+    "launchpad": "flap_pve",
+    "peak": 408693,
+    "symbol": "Jenner"
+   },
+   "0xca52000000000000000000c4d7c7737f70797777": {
+    "launchpad": "flap_pve",
+    "peak": 299407,
+    "symbol": "520"
+   },
+   "0xdbef02ee0459439a3fddd113ea997b34ce0a7777": {
+    "launchpad": "flap",
+    "peak": 2540015,
+    "symbol": "GMC"
+   },
+   "0xe57f7c9021f7fd20df148755f3ee61a732217777": {
+    "launchpad": "flap",
+    "peak": 581599,
+    "symbol": "Ave\u4eba\u751f"
+   },
+   "0xf743d5f2389cbdaea06f6f36f5c0b4eb208f7777": {
+    "launchpad": "flap",
+    "peak": 200413,
+    "symbol": "\u7a7a\u6c14\u5e01"
+   }
+  },
+  "samples": 1,
+  "words": {
+   "asset": 1,
+   "auspicious": 2,
+   "ave": 3,
+   "awesome": 2,
+   "bottle": 1,
+   "cas": 3,
+   "cas20": 2,
+   "chain": 2,
+   "china": 2,
+   "chinese": 2,
+   "clark": 2,
+   "cstock": 2,
+   "cuba": 1,
+   "daughter": 2,
+   "dog": 1,
+   "donor": 2,
+   "endlessknot": 1,
+   "gmc": 2,
+   "goat": 1,
+   "jenner": 2,
+   "kuzuzangpo": 2,
+   "leo": 1,
+   "lucky": 1,
+   "max": 1,
+   "mindfulness": 1,
+   "nora": 1,
+   "popcz": 2,
+   "pope": 1,
+   "pqa": 2,
+   "pqagents": 2,
+   "qtswap": 1,
+   "quantum": 2,
+   "sheep": 6,
+   "souper": 1,
+   "ter": 2,
+   "world": 1,
+   "xiv": 1,
+   "yume": 1,
+   "zgl": 1,
+   "zkore": 2
+  }
+ }
+}

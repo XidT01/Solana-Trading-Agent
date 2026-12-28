@@ -1,4 +1,34 @@
 {
+ "0x019aed2eeca21828dc3e61de2662b0830017639c": {
+  "hits": [
+   {
+    "avg_entry_mcap": 28417,
+    "first_buy_time": 1797958670,
+    "first_entry_mcap": 28417,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0xba05af3791393c23f35431e68a52eaffd4dbf984",
+    "funder_name": null,
+    "mint": "0xcc63147c67e2d7e1831422bd0ea399a786250d9b",
+    "multiple": 6.1,
+    "n_trades": 3,
+    "origin": "pons_v2",
+    "pnl_usd": 310.71,
+    "qualified": true,
+    "realised_multiple": 6.1,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "OLWEN",
+    "tier": "5x+",
+    "total_multiple": 6.1,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 63.55,
+    "usd_out": 387.89,
+    "wallet": "0x019aed2eeca21828dc3e61de2662b0830017639c",
+    "wallet_tags": []
+   }
+  ]
+ },
  "0x1220c623d6aaabe58f41e9376308d613781ea0d1": {
   "hits": [
    {
@@ -139,6 +169,38 @@
    }
   ]
  },
+ "0x3f8f26f0100bae7c4fb907a1366d65a8d4bc894d": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3433,
+    "first_buy_time": 1797913942,
+    "first_entry_mcap": 3433,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x53065b6676c16cd6b33d3e44eb4a7ec55ad1b871",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 35.59,
+    "n_trades": 7,
+    "origin": "pons_v3",
+    "pnl_usd": 2057.03,
+    "qualified": true,
+    "realised_multiple": 35.59,
+    "source": "gmgn",
+    "still_holding_pct": 57.8,
+    "symbol": "SHAREHOLDER",
+    "tier": "10x+",
+    "total_multiple": 46.89,
+    "transferred_out": false,
+    "unrealised_usd": 667.67,
+    "usd_in": 59.1,
+    "usd_out": 2103.23,
+    "wallet": "0x3f8f26f0100bae7c4fb907a1366d65a8d4bc894d",
+    "wallet_tags": [
+     "fomo"
+    ]
+   }
+  ]
+ },
  "0x4cae41c6199219617dfa73343360d6bf4ebf9981": {
   "hits": [
    {
@@ -195,6 +257,69 @@
    }
   ]
  },
+ "0x680576f96778d27c062707f6dd8d120833d1224c": {
+  "hits": [
+   {
+    "avg_entry_mcap": 29182,
+    "first_buy_time": 1797958670,
+    "first_entry_mcap": 29182,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61",
+    "funder_name": null,
+    "mint": "0xcc63147c67e2d7e1831422bd0ea399a786250d9b",
+    "multiple": 5.66,
+    "n_trades": 3,
+    "origin": "pons_v2",
+    "pnl_usd": 283.08,
+    "qualified": true,
+    "realised_multiple": 5.66,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "OLWEN",
+    "tier": "5x+",
+    "total_multiple": 5.66,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 63.55,
+    "usd_out": 359.41,
+    "wallet": "0x680576f96778d27c062707f6dd8d120833d1224c",
+    "wallet_tags": []
+   }
+  ]
+ },
+ "0x697bd2c75e9c966a51de81b4f10d3e40ee23d03f": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3695,
+    "first_buy_time": 1797913979,
+    "first_entry_mcap": 3695,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x4ef8f9034d649ce1ce4aac329d43e86997ffe08d",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 12.17,
+    "n_trades": 8,
+    "origin": "pons_v3",
+    "pnl_usd": 545.05,
+    "qualified": true,
+    "realised_multiple": 12.17,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "10x+",
+    "total_multiple": 12.17,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 49.97,
+    "usd_out": 608.23,
+    "wallet": "0x697bd2c75e9c966a51de81b4f10d3e40ee23d03f",
+    "wallet_tags": [
+     "axiom",
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x6f27659bbe3577607f9690031a6a571eeabc84bc": {
   "hits": [
    {
@@ -220,6 +345,36 @@
     "usd_in": 23.14,
     "usd_out": 140.95,
     "wallet": "0x6f27659bbe3577607f9690031a6a571eeabc84bc"
+   }
+  ]
+ },
+ "0x734ceefdb6f3a7768ab79d8b3580be10549b6d02": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5291,
+    "first_buy_time": 1797914086,
+    "first_entry_mcap": 5291,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x1d4708510d5ca837956e580eca286f6e03f3b5ce",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 14.31,
+    "n_trades": 7,
+    "origin": "pons_v3",
+    "pnl_usd": 1153.62,
+    "qualified": true,
+    "realised_multiple": 14.31,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "10x+",
+    "total_multiple": 14.31,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 88.1,
+    "usd_out": 1260.65,
+    "wallet": "0x734ceefdb6f3a7768ab79d8b3580be10549b6d02",
+    "wallet_tags": []
    }
   ]
  },
@@ -384,6 +539,38 @@
     "usd_in": 19.11,
     "usd_out": 158.45,
     "wallet": "0x8b12f1448c5503ea1fc246374d103a675e5a0905"
+   }
+  ]
+ },
+ "0x8e69e4c976e0d6ddae9256bcd835b2ef54298b6f": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4024,
+    "first_buy_time": 1797914018,
+    "first_entry_mcap": 4024,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x687699b403e679a1d86ca81a8a2270c8482a9bbf",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 7.51,
+    "n_trades": 11,
+    "origin": "pons_v3",
+    "pnl_usd": 460.22,
+    "qualified": true,
+    "realised_multiple": 7.51,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "5x+",
+    "total_multiple": 7.51,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 72.63,
+    "usd_out": 545.35,
+    "wallet": "0x8e69e4c976e0d6ddae9256bcd835b2ef54298b6f",
+    "wallet_tags": [
+     "axiom"
+    ]
    }
   ]
  },
@@ -555,6 +742,38 @@
    }
   ]
  },
+ "0xbc5425d3e37df9f3bd7fc17ecf7fba7209b7f864": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5529,
+    "first_buy_time": 1797914115,
+    "first_entry_mcap": 5529,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x8f727ea5981aad84eb76c6be8e5e33fb356b74f3",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 7.74,
+    "n_trades": 12,
+    "origin": "pons_v3",
+    "pnl_usd": 481.56,
+    "qualified": true,
+    "realised_multiple": 7.74,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "5x+",
+    "total_multiple": 7.74,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 73.43,
+    "usd_out": 568.02,
+    "wallet": "0xbc5425d3e37df9f3bd7fc17ecf7fba7209b7f864",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ]
+ },
  "0xbdd23a21e05f6b408ba4ff8485e8a66edd4f1164": {
   "hits": [
    {
@@ -580,6 +799,70 @@
     "usd_in": 171.48,
     "usd_out": 1152.98,
     "wallet": "0xbdd23a21e05f6b408ba4ff8485e8a66edd4f1164"
+   }
+  ]
+ },
+ "0xc86896c22c0eeadc1900f6a2e4f9f207d68fb8be": {
+  "hits": [
+   {
+    "avg_entry_mcap": 15912,
+    "first_buy_time": 1798240989,
+    "first_entry_mcap": 15912,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x41922f8a7b6d4257c4cd993af6c9cafb7661c7a3",
+    "funder_name": null,
+    "mint": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
+    "multiple": 5.66,
+    "n_trades": 18,
+    "origin": "pons_v2",
+    "pnl_usd": 1522.52,
+    "qualified": true,
+    "realised_multiple": 5.66,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "PYTHIA",
+    "tier": "5x+",
+    "total_multiple": 5.66,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 338.16,
+    "usd_out": 1915.33,
+    "wallet": "0xc86896c22c0eeadc1900f6a2e4f9f207d68fb8be",
+    "wallet_tags": [
+     "fomo"
+    ]
+   }
+  ]
+ },
+ "0xc9650c9a1da749cdc83b3c802d88227d426d9641": {
+  "hits": [
+   {
+    "avg_entry_mcap": 25600,
+    "first_buy_time": 1797958658,
+    "first_entry_mcap": 25600,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x19d9d2bf8baae7350e9988eb64cd497086f599b6",
+    "funder_name": null,
+    "mint": "0xcc63147c67e2d7e1831422bd0ea399a786250d9b",
+    "multiple": 5.72,
+    "n_trades": 10,
+    "origin": "pons_v2",
+    "pnl_usd": 1175.78,
+    "qualified": true,
+    "realised_multiple": 5.72,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "OLWEN",
+    "tier": "5x+",
+    "total_multiple": 5.72,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 264.79,
+    "usd_out": 1514.07,
+    "wallet": "0xc9650c9a1da749cdc83b3c802d88227d426d9641",
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ]
  },
@@ -664,6 +947,38 @@
     "usd_in": 66.53,
     "usd_out": 436.37,
     "wallet": "0xd481cebeec9e947b47ea5dbe8585dfff58c1f497"
+   }
+  ]
+ },
+ "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61": {
+  "hits": [
+   {
+    "avg_entry_mcap": 27764,
+    "first_buy_time": 1797958670,
+    "first_entry_mcap": 27764,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x7619c3a33c303d3d9f7e66253bd5b5cee4f67c1c",
+    "funder_name": null,
+    "mint": "0xcc63147c67e2d7e1831422bd0ea399a786250d9b",
+    "multiple": 5.73,
+    "n_trades": 3,
+    "origin": "pons_v2",
+    "pnl_usd": 319.97,
+    "qualified": true,
+    "realised_multiple": 5.73,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "OLWEN",
+    "tier": "5x+",
+    "total_multiple": 5.73,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 70.61,
+    "usd_out": 404.94,
+    "wallet": "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61",
+    "wallet_tags": [
+     "fomo"
+    ]
    }
   ]
  },
@@ -807,6 +1122,39 @@
    }
   ]
  },
+ "0xe342ad48330a8bd9967be6c4a9ae4665f7b44673": {
+  "hits": [
+   {
+    "avg_entry_mcap": 29624,
+    "first_buy_time": 1797914152,
+    "first_entry_mcap": 29624,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x5a9b67a77e86fde5b508a2037f46daec0e7f8da6",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 7.41,
+    "n_trades": 8,
+    "origin": "pons_v3",
+    "pnl_usd": 9024.43,
+    "qualified": true,
+    "realised_multiple": 7.41,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "5x+",
+    "total_multiple": 7.41,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 1427.24,
+    "usd_out": 10571.8,
+    "wallet": "0xe342ad48330a8bd9967be6c4a9ae4665f7b44673",
+    "wallet_tags": [
+     "fomo",
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0xebc537d1eaf14d7a9d6c4618ff41ee6d98a6427d": {
   "hits": [
    {
@@ -832,6 +1180,98 @@
     "usd_in": 58.63,
     "usd_out": 405.82,
     "wallet": "0xebc537d1eaf14d7a9d6c4618ff41ee6d98a6427d"
+   }
+  ]
+ },
+ "0xed3b823ee7eca12141e5123d938dc9cdd200a307": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3841,
+    "first_buy_time": 1797914018,
+    "first_entry_mcap": 3841,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x668b25b57779c07ccea2eeade67e5f90f56c92fe",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 7.81,
+    "n_trades": 11,
+    "origin": "pons_v3",
+    "pnl_usd": 491.81,
+    "qualified": true,
+    "realised_multiple": 7.81,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "5x+",
+    "total_multiple": 7.81,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 74.13,
+    "usd_out": 579.13,
+    "wallet": "0xed3b823ee7eca12141e5123d938dc9cdd200a307",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ]
+ },
+ "0xfc1aa1edb6ab93deea164ca2af1aa6d60dbea1bb": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4420,
+    "first_buy_time": 1797914051,
+    "first_entry_mcap": 4420,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 15.92,
+    "n_trades": 7,
+    "origin": "pons_v3",
+    "pnl_usd": 1294.74,
+    "qualified": true,
+    "realised_multiple": 15.92,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "10x+",
+    "total_multiple": 15.92,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 88.04,
+    "usd_out": 1401.8,
+    "wallet": "0xfc1aa1edb6ab93deea164ca2af1aa6d60dbea1bb",
+    "wallet_tags": []
+   }
+  ]
+ },
+ "0xfe5d7ce5f5a206babb0266578604376b31ec8b2c": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4210,
+    "first_buy_time": 1797914018,
+    "first_entry_mcap": 4210,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x82777136d482e228cba8e3bcfc412ab67f964d67",
+    "funder_name": null,
+    "mint": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+    "multiple": 7.0,
+    "n_trades": 11,
+    "origin": "pons_v3",
+    "pnl_usd": 398.61,
+    "qualified": true,
+    "realised_multiple": 7.0,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SHAREHOLDER",
+    "tier": "5x+",
+    "total_multiple": 7.0,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 73.39,
+    "usd_out": 513.58,
+    "wallet": "0xfe5d7ce5f5a206babb0266578604376b31ec8b2c",
+    "wallet_tags": []
    }
   ]
  }

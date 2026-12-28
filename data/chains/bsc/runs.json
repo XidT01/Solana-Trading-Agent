@@ -22927,5 +22927,19 @@
   },
   "wallets_found": 0,
   "watchlist": 585
+ },
+ {
+  "analyzed": 6,
+  "api_calls": 27,
+  "at": "2026-12-28T12:21:45.293257+00:00",
+  "below_target_peak": 206,
+  "discovered": 263,
+  "integrity_rejected": 0,
+  "launchpad_rejected": 0,
+  "profiled": 12,
+  "safety_rejected": 18,
+  "skipped": 0,
+  "source": "gmgn",
+  "wallets_found": 24
  }
 ]
