@@ -13033,38 +13033,6 @@
    }
   ]
  },
- "F3MNDNDw1DvAGQyydYuzM28JK4ARQP4eY6UqWLay9dmC": {
-  "hits": [
-   {
-    "avg_entry_mcap": 11097,
-    "first_buy_time": 1798216468,
-    "first_entry_mcap": 11097,
-    "found_at": "2026-12-28T12:46:14.999654+00:00",
-    "funder": "2wJV5ZAsnYGJQHJRfRXvQHJfyoYCF1iPwcorPKm8REnY",
-    "funder_name": null,
-    "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-    "multiple": 17.99,
-    "n_trades": 38,
-    "origin": "Pump.fun",
-    "pnl_usd": 3812.27,
-    "qualified": true,
-    "realised_multiple": 17.99,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "TAPP",
-    "tier": "10x+",
-    "total_multiple": 17.99,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 224.52,
-    "usd_out": 4039.14,
-    "wallet": "F3MNDNDw1DvAGQyydYuzM28JK4ARQP4eY6UqWLay9dmC",
-    "wallet_tags": [
-     "padre"
-    ]
-   }
-  ]
- },
  "F4diJV8F6kb9uMsKYg6D3XfqMrhSZYCFrGuTkPNkYby4": {
   "hits": [
    {
@@ -13557,65 +13525,6 @@
     "wallet": "FWyJ2CvnfH9BB2xJZbJw1ysAWZRj9i2SFpzWmwYXTyKW",
     "wallet_tags": [
      "fresh_wallet"
-    ]
-   }
-  ]
- },
- "FZU56d9iPqohXM5XBrYYBZLi2UoUnZT4V5Qf2631tEzb": {
-  "hits": [
-   {
-    "avg_entry_mcap": 3607,
-    "first_buy_sig": "2wHa9NkwxKrBeQjNZ9hSuh3zJmsL5nyJWatadR7sx6pAc1xpnVj8mP99s8v621p2yHKbUNNiCSPX87XAQQVCPSjd",
-    "first_buy_time": 1794643860,
-    "first_entry_mcap": 3607,
-    "found_at": "2026-11-14T09:44:13.222212+00:00",
-    "hold_fraction_at_target": 0.005,
-    "mint": "Aq38XaBAkzAtwbpvFKEzKg9hp1eZrEFV5W9H6XJjFUND",
-    "multiple": 6.0,
-    "n_trades": 16,
-    "origin": "pumpfun",
-    "pnl_sol": 6.7936,
-    "qualified": true,
-    "realised_multiple": 6.0,
-    "sol_in": 1.3015,
-    "sol_out": 7.806,
-    "still_holding_pct": 0.5,
-    "symbol": "FUND",
-    "tier": "5x+",
-    "total_multiple": 6.22,
-    "transferred_out": false,
-    "unrealised_sol": 0.2891,
-    "wallet": "FZU56d9iPqohXM5XBrYYBZLi2UoUnZT4V5Qf2631tEzb"
-   },
-   {
-    "avg_entry_mcap": 13404,
-    "first_buy_time": 1798216579,
-    "first_entry_mcap": 13404,
-    "found_at": "2026-12-28T12:46:14.999654+00:00",
-    "funder": "6WDQr8tnSjkB5TkD3jrszvnodALs4ytTBnPsv5Z45TuB",
-    "funder_name": null,
-    "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-    "multiple": 19.08,
-    "n_trades": 49,
-    "origin": "Pump.fun",
-    "pnl_usd": 1424.71,
-    "qualified": true,
-    "realised_multiple": 19.08,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "TAPP",
-    "tier": "10x+",
-    "total_multiple": 19.08,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 81.25,
-    "usd_out": 1549.93,
-    "wallet": "FZU56d9iPqohXM5XBrYYBZLi2UoUnZT4V5Qf2631tEzb",
-    "wallet_tags": [
-     "axiom",
-     "bullx",
-     "gmgn",
-     "padre"
     ]
    }
   ]

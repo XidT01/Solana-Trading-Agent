@@ -624,5 +624,52 @@
   "symbol": "HEYROBIN",
   "token": "0x8accf7fc603585775b6703be1077ccdc8aa645a9",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-28T16:06:30+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 20508,
+  "reject": [],
+  "score": null,
+  "symbol": "YM",
+  "token": "0xca520000000000000000008df207a1b688da7777",
+  "type": "buy",
+  "usd": 197,
+  "wallet": "0x90a5cfb0cad6cff6d4529beaecff2a0e16ac063b",
+  "who": " (1 win, best 12.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-28T16:08:49.124598+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 22%",
+   "X account launched 14 coins"
+  ],
+  "grade": "A",
+  "mcap": 89197,
+  "score": 90,
+  "smart": 6,
+  "symbol": "Trumpler",
+  "token": "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-28T16:22:14+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 27475,
+  "reject": [],
+  "score": null,
+  "symbol": "ECASH2",
+  "token": "CMNSJXFs6KuTJUazSBG8tgVUo4Yba1uDvQkScMpHhigh",
+  "type": "buy",
+  "usd": 199,
+  "wallet": "DCB4N1nw54gAQXxuadzLEN3j4QKGGJ24ZhdFmDdGunW",
+  "who": " (1 win, best 9.1x \u00b7 WR 33%)"
  }
 ]
