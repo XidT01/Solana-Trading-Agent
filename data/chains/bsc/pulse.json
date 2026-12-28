@@ -80,8 +80,8 @@
    "flap": 70,
    "fourmeme": 2
   },
-  "near_sum": 1500,
-  "new_sum": 1500,
+  "near_sum": 1620,
+  "new_sum": 1620,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -218,6 +218,11 @@
     "peak": 2540015,
     "symbol": "GMC"
    },
+   "0xe02e2610de178f482ed3feaacdbf6d193f787777": {
+    "launchpad": "flap",
+    "peak": 170556,
+    "symbol": "\u5c71\u6d77\u7ecf"
+   },
    "0xe57f7c9021f7fd20df148755f3ee61a732217777": {
     "launchpad": "flap",
     "peak": 581599,
@@ -229,7 +234,7 @@
     "symbol": "\u7a7a\u6c14\u5e01"
    }
   },
-  "samples": 25,
+  "samples": 27,
   "words": {
    "agent": 2,
    "asset": 1,
