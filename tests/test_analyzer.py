@@ -167,7 +167,8 @@ def test_cycle_tracks_wallets_and_alerts(cfg, data):
                for i, p in enumerate([5e3, 30e3, 150e3, 400e3, 200e3])]
     traders = [trader("WIN1", cost=100, sold=1200), trader("WIN2", entry_mcap=20_000, cost=200, sold=1100),
                trader("LATE", entry_mcap=80_000), trader("BUNDLE", maker_token_tags=["bundler"])]
-    stats = {"WIN1": {"buy": 50, "sell": 40, "pnl_stat": {"token_num": 30, "winrate": 0.5}}}
+    stats = {"WIN1": {"buy": 50, "sell": 40, "pnl_stat": {"token_num": 30, "winrate": 0.5}},
+             "WIN2": {"buy": 80, "sell": 70, "pnl_stat": {"token_num": 45, "winrate": 0.4}}}
     gm = FakeGmgn([coin_row(), coin_row("RUGpump", rat_trader_amount_rate=0.6)], traders, candles, stats)
     summary = an.Analyzer(cfg, gm, NOW, dry_run=True).run_cycle(True)
     assert summary["solana"]["wallets_found"] == 2 and summary["solana"]["safety_rejected"] == 1
@@ -217,3 +218,27 @@ def test_pulse_summary_mood():
                            "hold_sum": 3.0, "hold_n": 6, "runners": {str(i): {"peak": 1e5 + i} for i in range(16)}}
     s = an.pulse_summary(pulse, "2026-12-27")
     assert s["mood"] == "Hot" and s["runners_100k"] == 16 and s["hold_rate"] == 0.5 and s["narratives"] == ["dog"]
+
+
+def test_bots_are_dropped_and_never_alerted(cfg, data):
+    """A sandwich bot (like 0x79c9...1425 on BSC: 56K swaps, 2,000 coins in 30 days) can land a lucky 34x."""
+    cfg["gmgn"]["chains"] = ["solana"]
+    stats = {"BOT": {"buy": 28130, "sell": 28101, "common": {"tags": ["sandwich_bot"]},
+                     "pnl_stat": {"token_num": 2000, "winrate": 0.38}},
+             "HUMAN": {"buy": 60, "sell": 50, "pnl_stat": {"token_num": 40, "winrate": 0.45}}}
+    gm = FakeGmgn([coin_row()], [trader("BOT", cost=100, sold=3400), trader("HUMAN", cost=100, sold=900)], stats=stats)
+    a = an.Analyzer(cfg, gm, NOW, dry_run=True)
+    a.run_cycle(True)
+    assert set(read_json(data / "solana" / "wallets.json", {})) == {"HUMAN"}
+    tok = read_json(data / "solana" / "tokens.json", {})["MINT1pump"]
+    assert [h["wallet"] for h in tok["wallets"]] == ["HUMAN"] and tok["bots_removed"] == 1
+    assert read_json(data / "solana" / "wallet_profiles.json", {})["BOT"]["bot_tagged"]
+    assert a.watched("solana") == ["HUMAN"]
+    # a recheck doesn't bring the bot back
+    an.Analyzer(cfg, gm, NOW + timedelta(hours=7), dry_run=True).run_cycle(True)
+    assert set(read_json(data / "solana" / "wallets.json", {})) == {"HUMAN"}
+
+
+def test_unprofiled_wallets_are_not_watched(cfg, data):
+    write_json(data / "solana" / "wallets.json", {"NEW": {"hits": [{"multiple": 9, "found_at": NOW.isoformat()}]}})
+    assert an.Analyzer(cfg, FakeGmgn(), NOW).watched("solana") == []

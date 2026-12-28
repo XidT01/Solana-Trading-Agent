@@ -255,18 +255,22 @@ def integrity(hits: list[dict], cfg: dict) -> list[str]:
     return reasons
 
 
-def profile_from_stats(stats: dict, now: datetime) -> dict | None:
+def profile_from_stats(stats: dict, now: datetime, bot_tags=("sandwich_bot", "wash_trader", "snipe_bot")) -> dict | None:
+    """30-day profile. `bot` = GMGN tags it as a bot, or it trades far more than a person could
+    (1,500+ coins or 6,000+ swaps in 30 days; GMGN stops counting coins at 2,000)."""
     p = stats.get("pnl_stat") or {}
     if not stats:
         return None
     traded = int(num(p.get("token_num")))
     wins = int(num(p.get("pnl_0x_2x_num")) + num(p.get("pnl_2x_5x_num")) + num(p.get("pnl_gt_5x_num")))
     swaps = int(num(stats.get("buy")) + num(stats.get("sell")))
-    return {
+    tags = sorted((stats.get("common") or {}).get("tags") or [])
+    return {"tags": tags, "bot_tagged": bool(set(tags) & set(bot_tags)),
         "win_rate": round(num(p.get("winrate")), 3), "coins_traded": traded, "wins": wins,
         "losses": int(num(p.get("pnl_lt_nd5_num")) + num(p.get("pnl_nd5_0x_num"))),
         "big_wins": int(num(p.get("pnl_gt_5x_num"))), "realised_pnl_usd": round(num(stats.get("realized_profit")), 2),
-        "swaps": swaps, "bot": traded >= 1500 or swaps >= 6000, "period": "30d", "source": "gmgn",
+        "swaps": swaps, "bot": bool(set(tags) & set(bot_tags)) or traded >= 1500 or swaps >= 6000,
+        "period": "30d", "source": "gmgn",
         "profiled_at": now.isoformat(),
     }
 
@@ -416,6 +420,7 @@ class Analyzer:
         cid, now = CHAIN_IDS[chain], self.now
         tokens = self.load(chain, "tokens.json", {})
         wallets = self.load(chain, "wallets.json", {})
+        known_bots = {a for a, p in self.load(chain, "wallet_profiles.json", {}).items() if p.get("bot")}
         queue = sorted((t for t in tokens.values() if self.due(t)),
                        key=lambda t: (t.get("verdict") != "queued", -(t.get("peak_mcap_usd") or 0)))
         for t in queue[: self.g["max_coins_per_cycle"]]:
@@ -434,6 +439,8 @@ class Analyzer:
             hits, why = [], Counter()
             for row in traders:
                 hit, reason = qualify(row, t, self.cfg)
+                if hit and hit["wallet"] in known_bots:
+                    hit, reason = None, "bot"
                 if hit:
                     hits.append(hit)
                 else:
@@ -453,7 +460,7 @@ class Analyzer:
                 prev = old.pop(h["wallet"], None)
                 h["found_at"] = prev["found_at"] if prev else now.isoformat()
                 merged.append(h)
-            merged += list(old.values())  # a wallet that qualified earlier stays qualified
+            merged += [h for h in old.values() if h["wallet"] not in known_bots]  # earlier winners stay
             merged.sort(key=lambda h: -h["multiple"])
             new = [h for h in merged if h["found_at"] == now.isoformat()]
             t.update(verdict="analyzed", reasons=[], wallets=merged)
@@ -480,15 +487,33 @@ class Analyzer:
         # never-profiled wallets first, then the most recent winners
         stale.sort(key=lambda a: max(h["found_at"] for h in wallets[a]["hits"]), reverse=True)
         stale.sort(key=lambda a: (profiles.get(a) or {}).get("source") == "gmgn")
-        done = 0
+        done, bots = 0, set()
         for a in stale[: self.g["max_profiles_per_cycle"]]:
-            p = profile_from_stats(self.gm.wallet_stats(cid, a, "30d"), self.now)
+            p = profile_from_stats(self.gm.wallet_stats(cid, a, "30d"), self.now, self.g["exclude_wallet_tags"])
             if p:
                 profiles[a] = p
                 done += 1
+                if p["bot"]:
+                    bots.add(a)
         if done:
             self.save(chain, "wallet_profiles.json", profiles)
+        if bots:
+            self.drop_wallets(chain, bots)
         return done
+
+    def drop_wallets(self, chain: str, bots: set[str]) -> None:
+        """A bot's lucky trades are not a smart wallet: remove it from the tracker and from its coins."""
+        wallets = self.load(chain, "wallets.json", {})
+        for a in bots:
+            wallets.pop(a, None)
+        tokens = self.load(chain, "tokens.json", {})
+        for t in tokens.values():
+            if any(h["wallet"] in bots for h in t.get("wallets") or []):
+                t["wallets"] = [h for h in t["wallets"] if h["wallet"] not in bots]
+                t["bots_removed"] = (t.get("bots_removed") or 0) + 1
+        self.save(chain, "wallets.json", wallets)
+        self.save(chain, "tokens.json", tokens)
+        log.info("%s: removed %d bot wallet(s) from the tracker", chain, len(bots))
 
     # -- 4. live buy alerts
     def watched(self, chain: str) -> list[str]:
@@ -499,7 +524,9 @@ class Analyzer:
         rows = []
         for addr, w in wallets.items():
             p = profiles.get(addr) or {}
-            wr = p.get("win_rate")  # None for wallets the old profiler couldn't rate
+            if p.get("source") != "gmgn":
+                continue  # not checked for bots yet (wallets are profiled within ~15 minutes of being found)
+            wr = p.get("win_rate")
             if p.get("bot") or ((p.get("coins_traded") or 0) >= 10 and wr is not None and wr < a["min_win_rate"]):
                 continue
             best = max(h["multiple"] for h in w["hits"])
