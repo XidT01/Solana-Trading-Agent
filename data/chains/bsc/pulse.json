@@ -72,16 +72,17 @@
    "0x7a1f4c816ec479181b3319be7dc2133044797777",
    "0xdb7a1135bb413c739cd8e9fa91a137b76b727777",
    "0x1d10bdc0cc93e3f1b548c38ff17cfcea764d7777",
-   "0xaf1d91a10c359edfbded3dfe5041d3309b697777"
+   "0xaf1d91a10c359edfbded3dfe5041d3309b697777",
+   "0x408410da7d937a50c97a8c1dfa200dee76f17777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 70,
+   "flap": 71,
    "fourmeme": 2
   },
-  "near_sum": 1980,
-  "new_sum": 1980,
+  "near_sum": 2100,
+  "new_sum": 2100,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -233,13 +234,18 @@
     "peak": 581599,
     "symbol": "Ave\u4eba\u751f"
    },
+   "0xe62275ad47988e20c6c0f4edc7cbfbbbc58e7777": {
+    "launchpad": "flap",
+    "peak": 819551,
+    "symbol": "\u96ea\u7403\u5b9d\u8d1d"
+   },
    "0xf743d5f2389cbdaea06f6f36f5c0b4eb208f7777": {
     "launchpad": "flap",
     "peak": 200413,
     "symbol": "\u7a7a\u6c14\u5e01"
    }
   },
-  "samples": 33,
+  "samples": 35,
   "words": {
    "agent": 2,
    "asset": 1,
@@ -250,7 +256,7 @@
    "bottle": 1,
    "captain": 2,
    "cas": 3,
-   "cas20": 2,
+   "cas20": 3,
    "chain": 2,
    "china": 2,
    "chinese": 2,

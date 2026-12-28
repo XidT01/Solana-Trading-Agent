@@ -1184,5 +1184,74 @@
   "usd": 151,
   "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
   "who": " (1 win, best 11.1x \u00b7 WR 42%)"
+ },
+ {
+  "at": "2026-12-28T20:55:49.979836+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 31%",
+   "X account launched 192 coins"
+  ],
+  "grade": "A",
+  "mcap": 62057,
+  "score": 83,
+  "smart": 5,
+  "symbol": "PBD",
+  "token": "4XwWHmzfS9CgC2hYexmdLwLDaFKDToBDyLPhPt7spump",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-28T21:07:50+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 9763,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "GOD",
+  "token": "0x294afaae5f9d506accd4886bb657c854bcc1de01",
+  "type": "buy",
+  "usd": 152,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-28T21:17:23+00:00",
+  "chain": "base",
+  "cluster": 3,
+  "flags": [],
+  "grade": null,
+  "mcap": 7619,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "GOD",
+  "token": "0x294afaae5f9d506accd4886bb657c854bcc1de01",
+  "type": "buy",
+  "usd": 153,
+  "wallet": "0xadeb48351d22b9a2e01bb977ceb04c797cce48c0",
+  "who": " (1 win, best 17.0x \u00b7 WR 65%)"
+ },
+ {
+  "at": "2026-12-28T21:17:23+00:00",
+  "chain": "base",
+  "cluster": 3,
+  "flags": [],
+  "grade": null,
+  "mcap": 7204,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "GOD",
+  "token": "0x294afaae5f9d506accd4886bb657c854bcc1de01",
+  "type": "buy",
+  "usd": 153,
+  "wallet": "0x6185fc6eae9fa9b6df07b75f792f5431206e396d",
+  "who": " (1 win, best 7.6x \u00b7 WR 40%)"
  }
 ]

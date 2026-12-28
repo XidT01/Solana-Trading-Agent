@@ -2920,6 +2920,36 @@
    }
   ]
  },
+ "0x76d62d8464e9e4294cc8cde937c34a0bc1b40a00": {
+  "hits": [
+   {
+    "avg_entry_mcap": 27341,
+    "first_buy_time": 1798014899,
+    "first_entry_mcap": 27341,
+    "found_at": "2026-12-28T21:10:49.664478+00:00",
+    "funder": "0x73f5ebe90f27b46ea12e5795d16c4b408b19cc6f",
+    "funder_name": "Binance: Hot Wallet 18",
+    "mint": "0xe62275ad47988e20c6c0f4edc7cbfbbbc58e7777",
+    "multiple": 5.82,
+    "n_trades": 3,
+    "origin": "flap",
+    "pnl_usd": 132.02,
+    "qualified": true,
+    "realised_multiple": 5.82,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u96ea\u7403\u5b9d\u8d1d",
+    "tier": "5x+",
+    "total_multiple": 5.82,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 28.89,
+    "usd_out": 168.22,
+    "wallet": "0x76d62d8464e9e4294cc8cde937c34a0bc1b40a00",
+    "wallet_tags": []
+   }
+  ]
+ },
  "0x77acf662bee27cc850ea1a2b759332fbcc91c2da": {
   "hits": [
    {

@@ -1664,6 +1664,21 @@
   "win_rate": 0.37,
   "wins": 189
  },
+ "0x76d62d8464e9e4294cc8cde937c34a0bc1b40a00": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 69,
+  "losses": 15,
+  "period": "30d",
+  "profiled_at": "2026-12-28T21:10:49.664478+00:00",
+  "realised_pnl_usd": 307.27,
+  "source": "gmgn",
+  "swaps": 108,
+  "tags": [],
+  "win_rate": 0.4,
+  "wins": 54
+ },
  "0x77acf662bee27cc850ea1a2b759332fbcc91c2da": {
   "big_wins": 1,
   "bot": false,
