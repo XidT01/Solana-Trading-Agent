@@ -144,15 +144,24 @@
    "0xacf8045e8ae997924f362aa224aad75167b46c4c",
    "0x501d96d9ce5155f4bf80ec321d33de5f993ebf83",
    "0x0f229f92b219cf1f1484f23530a8bc24af0dd036",
-   "0x17de97ce556c3940002a9cc1993683d413b0da34"
+   "0x17de97ce556c3940002a9cc1993683d413b0da34",
+   "0xa9db05190393965cbaaf91e9965c764e8d6b2b7c",
+   "0x2700b03834f3bf8e550b00ffa30ec6e3cf82b868",
+   "0xf4901acdd14645d2a99ad1e8d7063eeba6b625bc",
+   "0x74bd05541ff19bee1b4b7d164c322c25421f6a3a",
+   "0x7986ce61ea25dae86c278a66d57acff90fbcac03",
+   "0x0bec3d224e62376d9da4aafda201c462f9c85569",
+   "0xd19a6796a73779d71e88022e479eb5b227119a30",
+   "0x9854f04c3b4e17585cf62bf1a99e098bed95ef42",
+   "0x971206c2dae955d3d8c3c8664b252f2bf43653ef"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 144
+   "zora": 153
   },
-  "near_sum": 956,
-  "new_sum": 960,
+  "near_sum": 1076,
+  "new_sum": 1080,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -175,7 +184,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 16,
+  "samples": 18,
   "words": {
    "castro": 3,
    "cat": 2,
