@@ -68,15 +68,26 @@
    "0x8b2a6ae6fabcddf75c961550f5154698235d4357",
    "0x639ce220c6d7567f42afcceaa53e961ba3fe6e45",
    "0xf88abc5c02d2f429e12c895013d7cf799c6d3f0d",
-   "0xdc582c7c49bc6e5a44dc40d95e604dc887bf9df8"
+   "0xdc582c7c49bc6e5a44dc40d95e604dc887bf9df8",
+   "0x0292a3b484be3ddb19a5ea7202e40d1d0241b2fb",
+   "0xcb55774c75ede174f0d5b022e8e24f79bae605ac",
+   "0xfec07aa9f1c8e6d712eef2f6841ffea94a9a4443",
+   "0x0fee5f18f2f444dbca160caf0dab431ca7698f98",
+   "0x19a3520dc85ef5eec68ba7a54ebc6222ef5aeeca",
+   "0x2f6a4ff865b8e17892ef3206204c63f234e02209",
+   "0xa90bd26e6c862799f831ad6d97fbc9732a3f809f",
+   "0xdb859d7e173f5065d124ca407e5f03735e602dc1",
+   "0x5cec4774fa550989a2daa4c4f28c573e9b41ed83",
+   "0x9b9fb590a6e4aeb762ab0e0612f877f0cb68c2ec",
+   "0xac890e6875ef767016e0dbb75a7843000fcb12f7"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 68
+   "zora": 79
   },
-  "near_sum": 120,
-  "new_sum": 120,
+  "near_sum": 239,
+  "new_sum": 240,
   "runners": {
    "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc": {
     "launchpad": "clanker",
@@ -94,7 +105,7 @@
     "symbol": "RATTLE"
    }
   },
-  "samples": 2,
+  "samples": 4,
   "words": {
    "bank": 1,
    "cat": 2,
@@ -119,7 +130,7 @@
    "lorenzo": 1,
    "making": 1,
    "market": 1,
-   "nora": 2,
+   "nora": 7,
    "oil": 2,
    "oisho": 1,
    "openrattle": 2,
@@ -129,7 +140,7 @@
    "protocol": 2,
    "pump": 1,
    "rattle": 2,
-   "somebody": 1,
+   "solangeles": 2,
    "staffa": 2,
    "test": 4,
    "until": 6,
