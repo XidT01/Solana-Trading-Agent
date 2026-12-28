@@ -3512,34 +3512,6 @@
    }
   ]
  },
- "5ZtzVYRuF7sEhot31S68xHRCKDMkDdFtTp1iujTRjowV": {
-  "hits": [
-   {
-    "avg_entry_mcap": 3773,
-    "first_buy_sig": "5EfmRrScENr1p9SMcYmvGF5BaREi2kwEfyeojPZVsxDrwDp1KFVp9a6Q4BQs9ywj8CH4DwetppH3ue9VF5BgQNkG",
-    "first_buy_time": 1796575580,
-    "first_entry_mcap": 4254,
-    "found_at": "2026-12-06T18:49:02.721859+00:00",
-    "hold_fraction_at_target": 1.0,
-    "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
-    "multiple": 5.24,
-    "n_trades": 10,
-    "origin": "pumpfun",
-    "pnl_sol": 10.6287,
-    "qualified": true,
-    "realised_multiple": 5.24,
-    "sol_in": 2.5046,
-    "sol_out": 13.1333,
-    "still_holding_pct": 0.0,
-    "symbol": "QBTC",
-    "tier": "5x+",
-    "total_multiple": 5.24,
-    "transferred_out": false,
-    "unrealised_sol": 0.0,
-    "wallet": "5ZtzVYRuF7sEhot31S68xHRCKDMkDdFtTp1iujTRjowV"
-   }
-  ]
- },
  "5cDHTUDPQmQnzUu2qdTzTeEpDdReGEhmRGZvB7bH38Go": {
   "hits": [
    {
@@ -4133,34 +4105,6 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "6D4zjjbGgBEqDezxspf9kLWFscDVywbiQE2LWyZYkr3s"
-   }
-  ]
- },
- "6FWhUybWmnjsQ933v2r6o7bhEG5yH9g9XsV7NVWKj5EW": {
-  "hits": [
-   {
-    "avg_entry_mcap": 4028,
-    "first_buy_sig": "WG2jjynE1hjDrwLDHraJ5EpJWypVoy8w3WAX4VW3k9mv3M8PvNPyA6MMsTcVX2GbxX3zZC5RnwQmoKBsxBUsiSX",
-    "first_buy_time": 1796517948,
-    "first_entry_mcap": 3732,
-    "found_at": "2026-12-06T07:32:45.084220+00:00",
-    "hold_fraction_at_target": 0.0,
-    "mint": "gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump",
-    "multiple": 5.44,
-    "n_trades": 47,
-    "origin": "pumpfun",
-    "pnl_sol": 6.4762,
-    "qualified": true,
-    "realised_multiple": 5.44,
-    "sol_in": 1.4595,
-    "sol_out": 7.9358,
-    "still_holding_pct": 0.0,
-    "symbol": "guy",
-    "tier": "5x+",
-    "total_multiple": 5.44,
-    "transferred_out": false,
-    "unrealised_sol": 0.0,
-    "wallet": "6FWhUybWmnjsQ933v2r6o7bhEG5yH9g9XsV7NVWKj5EW"
    }
   ]
  },
@@ -6246,58 +6190,6 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "814g5NDkNMPcMFCugzG3jtqEn8cKBNc2VQLnavW4RzEL"
-   }
-  ]
- },
- "81BkfkRXTz9jC5T9FhroPFVzaXaUQyMhbd5Yif5pY3Cb": {
-  "hits": [
-   {
-    "avg_entry_mcap": 2453,
-    "first_buy_sig": "3E2h2n4pkaXzAjre69pmKm1YPsBhcVG8yYXEQ3qVSNbLiYt6Ux9DX51NLahU395nztNcWNyv6XdvhLkeBJDh1iJh",
-    "first_buy_time": 1795607715,
-    "first_entry_mcap": 2453,
-    "found_at": "2026-11-25T12:27:22.999525+00:00",
-    "hold_fraction_at_target": 0.342,
-    "mint": "38EDdUxnJvrnDsJyB45E2W3pK26qLEjmWTvsEmMuG9ZR",
-    "multiple": 7.24,
-    "n_trades": 9,
-    "origin": "raydium-launchlab",
-    "pnl_sol": 1.7832,
-    "qualified": true,
-    "realised_multiple": 7.24,
-    "sol_in": 0.2025,
-    "sol_out": 1.4655,
-    "still_holding_pct": 13.8,
-    "symbol": "OUROBOROS",
-    "tier": "5x+",
-    "total_multiple": 9.81,
-    "transferred_out": false,
-    "unrealised_sol": 0.5201,
-    "wallet": "81BkfkRXTz9jC5T9FhroPFVzaXaUQyMhbd5Yif5pY3Cb"
-   },
-   {
-    "avg_entry_mcap": 3638,
-    "first_buy_sig": "aawPu5DRFsgDedCwgnCdMFr4q1UN2kQmqEjr6fevbMyjkDRR1qJYMaRcbWxPoFQxoQyjBaGZKMD12WHWYnbEZJZ",
-    "first_buy_time": 1796490363,
-    "first_entry_mcap": 3874,
-    "found_at": "2026-12-06T21:58:23.245472+00:00",
-    "hold_fraction_at_target": 0.0,
-    "mint": "BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH",
-    "multiple": 9.11,
-    "n_trades": 6,
-    "origin": "pumpfun",
-    "pnl_sol": 7.3062,
-    "qualified": true,
-    "realised_multiple": 9.11,
-    "sol_in": 0.901,
-    "sol_out": 8.2072,
-    "still_holding_pct": 0.0,
-    "symbol": "LAURA",
-    "tier": "5x+",
-    "total_multiple": 9.11,
-    "transferred_out": false,
-    "unrealised_sol": 0.0,
-    "wallet": "81BkfkRXTz9jC5T9FhroPFVzaXaUQyMhbd5Yif5pY3Cb"
    }
   ]
  },
@@ -14573,34 +14465,6 @@
      "fomo",
      "gmgn"
     ]
-   }
-  ]
- },
- "GJA1HEbxGnqBhBifH9uQauzXSB53to5rhDrzmKxhSU65": {
-  "hits": [
-   {
-    "avg_entry_mcap": 6027,
-    "first_buy_sig": "4SMkSC5BSc1bo9fukHyg9MCWCCmhQtzRtGChFW8bdMJz9sQupEVJdg9xCsFj1tXGB9QmYzZmWq8qbSqGRG5T8ZMA",
-    "first_buy_time": 1796548204,
-    "first_entry_mcap": 6100,
-    "found_at": "2026-12-06T16:28:43.776593+00:00",
-    "hold_fraction_at_target": 0.0,
-    "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
-    "multiple": 5.53,
-    "n_trades": 10,
-    "origin": "raydium-launchlab",
-    "pnl_sol": 20.6376,
-    "qualified": true,
-    "realised_multiple": 5.53,
-    "sol_in": 4.5512,
-    "sol_out": 25.1888,
-    "still_holding_pct": 0.0,
-    "symbol": "MINT",
-    "tier": "5x+",
-    "total_multiple": 5.53,
-    "transferred_out": false,
-    "unrealised_sol": 0.0,
-    "wallet": "GJA1HEbxGnqBhBifH9uQauzXSB53to5rhDrzmKxhSU65"
    }
   ]
  },

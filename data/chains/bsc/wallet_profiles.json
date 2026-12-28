@@ -219,6 +219,23 @@
   "win_rate": 0.338,
   "wins": 529
  },
+ "0x11109e482cf37b8c062ea8caa84a5544bae3628a": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 200,
+  "losses": 33,
+  "period": "30d",
+  "profiled_at": "2026-12-28T17:40:49.762861+00:00",
+  "realised_pnl_usd": -186.08,
+  "source": "gmgn",
+  "swaps": 289,
+  "tags": [
+   "gmgn"
+  ],
+  "win_rate": 0.333,
+  "wins": 167
+ },
  "0x11e0290cf30c4a7aa4f041b2660470c9bf1fb7b4": {
   "big_wins": 5,
   "bot": false,
@@ -2326,6 +2343,23 @@
   "win_rate": 0.224,
   "wins": 110
  },
+ "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 128,
+  "losses": 63,
+  "period": "30d",
+  "profiled_at": "2026-12-28T17:40:49.762861+00:00",
+  "realised_pnl_usd": 6191.18,
+  "source": "gmgn",
+  "swaps": 999,
+  "tags": [
+   "pumpfun"
+  ],
+  "win_rate": 0.375,
+  "wins": 65
+ },
  "0xb1d171f3a4a240c1bfcee03378cd2694df7ee943": {
   "big_wins": 1,
   "bot": false,
@@ -2950,6 +2984,23 @@
   "win_rate": 0.272,
   "wins": 659
  },
+ "0xd9bc6ecb742e3bbb1c262f7780920ac7c0bc178a": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 30,
+  "losses": 18,
+  "period": "30d",
+  "profiled_at": "2026-12-28T17:40:49.762861+00:00",
+  "realised_pnl_usd": 811.17,
+  "source": "gmgn",
+  "swaps": 92,
+  "tags": [
+   "pumpfun"
+  ],
+  "win_rate": 0.182,
+  "wins": 12
+ },
  "0xd9f7622b9b3713547900106dc22f41fbb2fe954f": {
   "big_wins": 0,
   "bot": false,
@@ -3240,6 +3291,23 @@
   "tags": [],
   "win_rate": 0.266,
   "wins": 119
+ },
+ "0xecbb281fe75926d85c6c0a26d46679fd79db0311": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 49,
+  "losses": 19,
+  "period": "30d",
+  "profiled_at": "2026-12-28T17:40:49.762861+00:00",
+  "realised_pnl_usd": 4218.31,
+  "source": "gmgn",
+  "swaps": 110,
+  "tags": [
+   "gmgn"
+  ],
+  "win_rate": 0.091,
+  "wins": 30
  },
  "0xecee11e95562abe149c926bdaa44241d4a04ffeb": {
   "big_wins": 0,
