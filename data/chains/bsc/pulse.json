@@ -382,16 +382,18 @@
    "0x39a118d095d2742adda98439c80f4bdf2dfe7777",
    "0x96ca3316bf268029c38e96fd4011d0073cb77777",
    "0xede866fffde8734f8660f278ffe191bc0e777777",
-   "0xef91f68d4d004fa1d26d2cb3bb5fb27807027777"
+   "0xef91f68d4d004fa1d26d2cb3bb5fb27807027777",
+   "0xdcdada1fd4e55f191742428550a324fb3aec7777",
+   "0x0d86f0e6128c5f77cf985b464db0c861dd097777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 75,
+   "flap": 77,
    "fourmeme": 1
   },
-  "near_sum": 2397,
-  "new_sum": 2400,
+  "near_sum": 2517,
+  "new_sum": 2520,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -558,6 +560,11 @@
     "peak": 2540015,
     "symbol": "GMC"
    },
+   "0xdddc6fa2a954dbaf7256b953dad094a320f07777": {
+    "launchpad": "flap",
+    "peak": 204166,
+    "symbol": "NORA"
+   },
    "0xe02e2610de178f482ed3feaacdbf6d193f787777": {
     "launchpad": "flap",
     "peak": 170556,
@@ -584,7 +591,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 40,
+  "samples": 42,
   "words": {
    "agent": 2,
    "asset": 1,
@@ -614,6 +621,7 @@
    "lake": 2,
    "live": 1,
    "moon": 1,
+   "nora": 2,
    "packs": 1,
    "popcz": 2,
    "pqa": 2,
@@ -624,7 +632,6 @@
    "space": 2,
    "ter": 2,
    "usdx": 2,
-   "virus": 1,
    "zkore": 2
   }
  }

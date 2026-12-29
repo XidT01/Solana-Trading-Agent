@@ -2666,5 +2666,40 @@
   "usd": 201,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-29T10:16:07+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 18%",
+   "X account reused by 4 coins"
+  ],
+  "grade": "A",
+  "mcap": 35039,
+  "reject": [],
+  "score": 88,
+  "symbol": "Anthropig",
+  "token": "6nHFCFb6uRwhMvyFup5ifCxr1Kxi8YJ8f2gbdyf3HYya",
+  "type": "buy",
+  "usd": 256,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-29T10:32:39+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 21439,
+  "reject": [],
+  "score": null,
+  "symbol": "\u706b\u8774\u8776",
+  "token": "0x99931b77e9379a9ee4766b95af3bca2538ce7777",
+  "type": "buy",
+  "usd": 266,
+  "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
+  "who": " (1 win, best 13.1x \u00b7 WR 55%)"
  }
 ]
