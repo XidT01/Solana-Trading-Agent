@@ -2046,6 +2046,36 @@
    }
   ]
  },
+ "3v5qp7qq12L5jFQs8HSHhUck9YLicdBcEnHWvoA5wAVC": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7397,
+    "first_buy_time": 1798513120,
+    "first_entry_mcap": 7397,
+    "found_at": "2026-12-29T09:47:23.022628+00:00",
+    "funder": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+    "funder_name": "Binance",
+    "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r",
+    "multiple": 6.36,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 520.33,
+    "qualified": true,
+    "realised_multiple": 6.36,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "NUKE",
+    "tier": "5x+",
+    "total_multiple": 6.36,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 97.11,
+    "usd_out": 617.9,
+    "wallet": "3v5qp7qq12L5jFQs8HSHhUck9YLicdBcEnHWvoA5wAVC",
+    "wallet_tags": []
+   }
+  ]
+ },
  "3voxjLmeTPaw5ysmTjtTY6KWm8CUWv1hhawh6qS5qTCm": {
   "hits": [
    {
@@ -10587,9 +10617,9 @@
     "still_holding_pct": 50.0,
     "symbol": "NUKE",
     "tier": "5x+",
-    "total_multiple": 10.37,
+    "total_multiple": 7.78,
     "transferred_out": false,
-    "unrealised_usd": 479.29,
+    "unrealised_usd": 125.81,
     "usd_in": 136.32,
     "usd_out": 934.57,
     "wallet": "BnnAUpqvxTFn5p1XYxnTrcFcRUXcxDezZzkEZkuE64FH",
