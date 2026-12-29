@@ -396,16 +396,17 @@
    "0xf4968ece9884e23c885413963ba8c989f30c7777",
    "0x349ebb49d2b14f763fde9710533a40fb776d7777",
    "0x2444688daf3ab61010a4cd330773cedf33117777",
-   "0xb4c256807bf567ed57d32d498e65e0c1e15a7777"
+   "0xb4c256807bf567ed57d32d498e65e0c1e15a7777",
+   "0x58eed21d733b81d639b773fc67e7a65571927777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 89,
+   "flap": 90,
    "fourmeme": 1
   },
-  "near_sum": 3237,
-  "new_sum": 3240,
+  "near_sum": 3356,
+  "new_sum": 3360,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -451,6 +452,11 @@
     "launchpad": "flap",
     "peak": 588133,
     "symbol": "space"
+   },
+   "0x55da5d3f6a7694198ee09ac12411437ceb9d7777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 836580,
+    "symbol": "\u6bd4\u7279\u7f8a"
    },
    "0x5c20a08283df2be89991a13e9b9f0e51111e7777": {
     "launchpad": "flap",
@@ -537,6 +543,11 @@
     "peak": 182668,
     "symbol": "BLOB"
    },
+   "0xca5200000000000000000072d6bfed53c0c07777": {
+    "launchpad": "flap_pve",
+    "peak": 181864,
+    "symbol": "\u9020\u6d6a"
+   },
    "0xca5200000000000000000086742a7547e4727777": {
     "launchpad": "flap_pve",
     "peak": 136517,
@@ -592,6 +603,11 @@
     "peak": 581599,
     "symbol": "Ave\u4eba\u751f"
    },
+   "0xe6013abc2afedfa1846af1efe3ee4dbe63047777": {
+    "launchpad": "flap",
+    "peak": 224283,
+    "symbol": "\u9886\u5934\u7f8a"
+   },
    "0xe62275ad47988e20c6c0f4edc7cbfbbbc58e7777": {
     "launchpad": "flap",
     "peak": 819551,
@@ -608,7 +624,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 54,
+  "samples": 56,
   "words": {
    "agent": 2,
    "asset": 1,
