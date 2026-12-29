@@ -3245,5 +3245,36 @@
   "usd": 112,
   "wallet": "0xf38fb3d1b852770747b61dbeb6f7e8ae6a7fb32d",
   "who": " (2 wins, best 17.8x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-29T20:50:57+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 10538,
+  "reject": [],
+  "score": null,
+  "symbol": "BEAR",
+  "token": "H8rwzmZNxcmtbEybwneZzjDQj7TmwZs4VsjgqcHfPKob",
+  "type": "buy",
+  "usd": 222,
+  "wallet": "FaPWKVMipHRYXAioUc979LypvTuwUan9UiQ7ytsc9rD8",
+  "who": " (1 win, best 35.5x \u00b7 WR 64%)"
+ },
+ {
+  "at": "2026-12-29T21:06:36.081179+00:00",
+  "chain": "solana",
+  "flags": [
+   "dev team holds 5%",
+   "bundlers 29%"
+  ],
+  "grade": "A",
+  "mcap": 52516,
+  "score": 90,
+  "smart": 11,
+  "symbol": "mimbo",
+  "token": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+  "type": "scorecard"
  }
 ]
