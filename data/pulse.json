@@ -1761,18 +1761,42 @@
    "59EKBeQN2pJwTyzwK8tfp4gZaErUmU4GgtPgyEmipump",
    "6jQzGKqpMkWehPDBUgH4E6L1HHniiwwMQFNyZuLbpump",
    "AFum6gBEcr4XvuFFAyaRvW2c9DT9xDYYayLFo5Y9pump",
-   "FeghUcHxBFa7FQTdHvu7jK4oMJhPsom1tUD9EYY8Ufao"
+   "FeghUcHxBFa7FQTdHvu7jK4oMJhPsom1tUD9EYY8Ufao",
+   "C7KQWoZTxWAJQysdWeBtX3N4upU7E3scAwt1FXu8XWAg",
+   "kN1bRUpKvsq28pfA4ahgSS7ohq4K1BjSJ52wFr4pump",
+   "DBtt7tR3353cQVXo59jREQYg62AUsjvqjwi1Fa9Apump",
+   "C6FHYjHrUkDCPtUnA5PDouavqW9BRv4AxPKP2bnGpump",
+   "QvePWu5bbpLn629Qdok5BTH1zjShY7MTGCMi8b8PxKF",
+   "4tsTeD1HzsHYdKLVb59Sb4jjNwP6u6AaCmL3xULtd999",
+   "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump",
+   "7uV4QQcqGfYnXGcqSc63Vq6PjGt3wvWdA5KX1vUUYd17",
+   "9oiHbc1Gir4bHgPAn2JFbBZup8pKjnsLHWW8szewVMyQ",
+   "CnKktzdJACHDHHvoz1RFJDHNczNi1MU57AWSa2wd33gu",
+   "7oYhXiftgS14Y4SUYq4yoQjnZdrVqtGgTNrE7BEW2wWD",
+   "5eNawdxs89ayw3d7GJqmgnAMdwmDdyr6upaUej5hynr3",
+   "G1cZkbswCW89x1i2Y67iqMKErDWwGELYTNs83YskUGDk",
+   "AVZoGwcR1qTCBnqdsULaEfF3NryjrVyFoeeoWWc2wZmx",
+   "9imKsF8D7vnbPTea8wY21zhC1QgivHH6MSzhWAZ1j4vC",
+   "9bz8tkmEMVFEhmefrWz9twMHYYrepwYwr6YVmGiw7F4R",
+   "J6sXH8VxRHDxTqAasUCmLY5TBckEaL2URMQLhBJZ5jMm",
+   "AvbUfw8xVdqasQUVQpjNq1WbC4NkXZ42SWeQ91wTsDpL",
+   "HxcPNmd3LNmD6mNHAk3BuDi73zNamojXCtoed5TEpump",
+   "EaoUTL54y4KjyR2yWJizetg9bXiHzX1YVZEDRwwzpump",
+   "BxLJ9DMG96qf5UgCZ9DVxpYtRaLgvkpuYzhbXVpqLRs3",
+   "5PiurMzjTHKHRQMm6VPosJospxUeTLwThUYvJVAopump",
+   "4yTdqpmp5XPBwGEAWJSHDYZqWGBefKp6N9A1GqH2bsVK",
+   "8mLHBsPXXEtcSy2kP7x9zmaF978hkAJ9thMNb9ds1m3t"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 341,
-   "meteora_virtual_curve": 1286,
-   "pump_mayhem": 127,
+   "Pump.fun": 346,
+   "meteora_virtual_curve": 1302,
+   "pump_mayhem": 130,
    "ray_launchpad": 7
   },
-  "near_sum": 2699,
-  "new_sum": 2700,
+  "near_sum": 2759,
+  "new_sum": 2760,
   "runners": {
    "14ewQbPx11xvtDAbc2MU2PfZUTEB2HDgrMgTJJP6adit": {
     "launchpad": "meteora_virtual_curve",
@@ -1848,6 +1872,11 @@
     "launchpad": "Pump.fun",
     "peak": 497037,
     "symbol": "Monkey"
+   },
+   "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": {
+    "launchpad": "Pump.fun",
+    "peak": 265706,
+    "symbol": "CI"
    },
    "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
     "launchpad": "meteora_virtual_curve",
@@ -2150,7 +2179,7 @@
     "symbol": "GOAT"
    }
   },
-  "samples": 45,
+  "samples": 46,
   "words": {
    "author": 22,
    "bot": 30,
@@ -2163,7 +2192,7 @@
    "cigarcoin": 21,
    "cobalt": 17,
    "cord": 33,
-   "cuba": 44,
+   "cuba": 47,
    "dictator": 39,
    "ember": 18,
    "everyone": 55,
@@ -2177,12 +2206,12 @@
    "live": 18,
    "manifest": 34,
    "metadex": 15,
-   "near": 59,
+   "near": 60,
    "nife": 59,
    "nora": 23,
    "pct": 11,
    "peace": 18,
-   "pilly": 37,
+   "pilly": 38,
    "plushie": 24,
    "publisher": 14,
    "ratchy": 11,
@@ -2192,6 +2221,324 @@
    "trump": 55,
    "trumpler": 39,
    "video": 10
+  }
+ },
+ "2026-12-29": {
+  "graduated": [
+   "9nu476w6Dt6fnxqMUpAT3kPE41QcKSR5gZiie77Zpump",
+   "HZpuj3kL9n7xmBKQoBnVskDAMqUtk1CB3EpKPiMwADnF",
+   "bdZyhshfM8Q9n9k356vh9xTpLab8yfKKQiJQ8Qicapx",
+   "Cdj7qGhZKACyyfxKNF6ocWJQTZf4V5TWVBa9WdrRpump",
+   "Aj4BvFGZofR7aLfdBoYMf7FvmPVgBeLjaXAU5BtQfvz7",
+   "4rmB9g8Ua8hzt1Evqsf5Av82XY8qz8eQqndQiiZfFmSw",
+   "5heT4Juici4HXUmT2yDUUL4fqNA9N4TQ4uFZ5dbDFoHa",
+   "957wYzrn4Hd5h48U3RRVwfEuY1VLXtNDGvp6LiYGpump",
+   "6y1pHQF3edBzUSbJwNuJQWhCt2oWDfDoTz6oTwaTNFc7",
+   "8gL836xCZMXuVqQC2dUNFJR8WUtcLSE1xg9GX2rxYEoT",
+   "DRVyPu1iexCLCdZcCRzv7iMBbMA6EQzix4jfTvnGHEbp",
+   "C64Mj71nx7aweLk4VZwJbKieSyWjrF6ESqF3xt3HZRvu",
+   "9Evodf8VyvLMvMovX9c9SLv61d3FVQPgGFCS5PHKPCk4",
+   "GCFumHz9hwTaqLGQ3mQdZ4bf3ng5G81FpYGizXYK7V8b",
+   "Gj82aVMXnJKhjVyXWQhQA9BzrpVmRq7DJYVbau3urJPx",
+   "EZ6tBFJiaamzA8MVYhs1JDHuV1CVKR8HBCdB4jC7Uyny",
+   "6NEfVP7BXVWTzNHyBzX96oPUWnzKKX6sb78xVS3rpump",
+   "FjeK3mDUKo1N32cDkgKPWnpsaRxht6oKYtketiAwJ999",
+   "E7B9tegDSw7UZmH9xkYYhqpYbXYmY4VBTZCEisikpump",
+   "Bwf47MeUG7HyYnvyvdTFqyQrJnMkpbWXLLryw28SNTQV",
+   "M7tkCCsjni5DobmaJfXGS4gfDwjHm2KM9fYQ7yxcapx",
+   "FVixVGQfQbHRUo8dLQ5V9s5PTYtft5jGkZvE6c6gQiE3",
+   "97QUh9CquDnkLotfZbrwZcUZHTc3j9RKqcsoiY8LrCZj",
+   "4iRMSR1Q6SY5uZHTP71VZujD8ZZK36f7VZ2YHYm5955n",
+   "9kEXtt6tovvpCFLEGRgMkcNvxUuPWL1sKN3LencKfyVT",
+   "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+   "9zJgKZbQLVM9Vc2rPfdXUQGP9erCricQHV8SmHoNvvyc",
+   "C7KQWoZTxWAJQysdWeBtX3N4upU7E3scAwt1FXu8XWAg",
+   "kN1bRUpKvsq28pfA4ahgSS7ohq4K1BjSJ52wFr4pump",
+   "DBtt7tR3353cQVXo59jREQYg62AUsjvqjwi1Fa9Apump",
+   "C6FHYjHrUkDCPtUnA5PDouavqW9BRv4AxPKP2bnGpump",
+   "QvePWu5bbpLn629Qdok5BTH1zjShY7MTGCMi8b8PxKF",
+   "4tsTeD1HzsHYdKLVb59Sb4jjNwP6u6AaCmL3xULtd999",
+   "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump",
+   "7uV4QQcqGfYnXGcqSc63Vq6PjGt3wvWdA5KX1vUUYd17",
+   "9oiHbc1Gir4bHgPAn2JFbBZup8pKjnsLHWW8szewVMyQ",
+   "CnKktzdJACHDHHvoz1RFJDHNczNi1MU57AWSa2wd33gu",
+   "7oYhXiftgS14Y4SUYq4yoQjnZdrVqtGgTNrE7BEW2wWD",
+   "5eNawdxs89ayw3d7GJqmgnAMdwmDdyr6upaUej5hynr3",
+   "G1cZkbswCW89x1i2Y67iqMKErDWwGELYTNs83YskUGDk",
+   "AVZoGwcR1qTCBnqdsULaEfF3NryjrVyFoeeoWWc2wZmx",
+   "9imKsF8D7vnbPTea8wY21zhC1QgivHH6MSzhWAZ1j4vC",
+   "9bz8tkmEMVFEhmefrWz9twMHYYrepwYwr6YVmGiw7F4R",
+   "J6sXH8VxRHDxTqAasUCmLY5TBckEaL2URMQLhBJZ5jMm",
+   "AvbUfw8xVdqasQUVQpjNq1WbC4NkXZ42SWeQ91wTsDpL",
+   "HxcPNmd3LNmD6mNHAk3BuDi73zNamojXCtoed5TEpump",
+   "EaoUTL54y4KjyR2yWJizetg9bXiHzX1YVZEDRwwzpump",
+   "BxLJ9DMG96qf5UgCZ9DVxpYtRaLgvkpuYzhbXVpqLRs3",
+   "5PiurMzjTHKHRQMm6VPosJospxUeTLwThUYvJVAopump",
+   "4yTdqpmp5XPBwGEAWJSHDYZqWGBefKp6N9A1GqH2bsVK",
+   "8mLHBsPXXEtcSy2kP7x9zmaF978hkAJ9thMNb9ds1m3t",
+   "HsPXRnenbWen2Q9sBVEbb7eL8wiqCg1wRYpjcBLevrPE",
+   "4owpiiynwUvYezJvnxjRgoBkBk13HtSESdo9Ndp311SX",
+   "5VMYSzrkX5QubA1V9V5JJtrrVJ1rJeDWFHGtyGwhpump",
+   "2LrDxUZEHat3b9t5H2xj5YS34TTJwDyi6VZxyLJBxy3Y",
+   "DG5BeaHdPtXHMhbvsN3ga3tasvADTpS9WMooHEdEbs1X",
+   "HyZkGPVDDY5KypMfuQijaqJu1R1K2rg3zuF8Fujcapx",
+   "Gq2Ljsc3FwKsVyk1g9JcjSgZyW9r8EQkrr4t5Kya1WxX",
+   "BCsZb3437A7oWZNSj1xZ6yao7cVR3CPt3i5tosQmpXKW",
+   "5DPfBfF1M9LWHwgxWaDn8QtPaJ33kycK8muMzdwBKWtR"
+  ],
+  "hold_n": 0,
+  "hold_sum": 0.0,
+  "launchpads": {
+   "Pump.fun": 14,
+   "meteora_virtual_curve": 42,
+   "pump_mayhem": 4
+  },
+  "near_sum": 60,
+  "new_sum": 60,
+  "runners": {
+   "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
+    "launchpad": "Pump.fun",
+    "peak": 1348910,
+    "symbol": "TAPP"
+   },
+   "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
+    "launchpad": "ray_launchpad",
+    "peak": 261177,
+    "symbol": "PERC"
+   },
+   "3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump": {
+    "launchpad": "Pump.fun",
+    "peak": 103138,
+    "symbol": "IF"
+   },
+   "4XwWHmzfS9CgC2hYexmdLwLDaFKDToBDyLPhPt7spump": {
+    "launchpad": "Pump.fun",
+    "peak": 102841,
+    "symbol": "PBD"
+   },
+   "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump": {
+    "launchpad": "Pump.fun",
+    "peak": 411307,
+    "symbol": "Freenet"
+   },
+   "4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump": {
+    "launchpad": "Pump.fun",
+    "peak": 198789,
+    "symbol": "eCash 2.0"
+   },
+   "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": {
+    "launchpad": "Pump.fun",
+    "peak": 1024582,
+    "symbol": "Snape"
+   },
+   "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": {
+    "launchpad": "Pump.fun",
+    "peak": 284489,
+    "symbol": "CI"
+   },
+   "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
+    "launchpad": "meteora_virtual_curve",
+    "peak": 1219179,
+    "symbol": "PLAY"
+   },
+   "5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": {
+    "launchpad": "Pump.fun",
+    "peak": 157381,
+    "symbol": "BULLY"
+   },
+   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
+    "launchpad": "Pump.fun",
+    "peak": 705517,
+    "symbol": "PCT"
+   },
+   "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": {
+    "launchpad": "Pump.fun",
+    "peak": 1980981,
+    "symbol": "warcoin"
+   },
+   "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": {
+    "launchpad": "Pump.fun",
+    "peak": 952216,
+    "symbol": "LEAR"
+   },
+   "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
+    "launchpad": "Pump.fun",
+    "peak": 490694,
+    "symbol": "Max"
+   },
+   "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": {
+    "launchpad": "Pump.fun",
+    "peak": 3201117,
+    "symbol": "MEOWZILLA"
+   },
+   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
+    "launchpad": "Pump.fun",
+    "peak": 1296697,
+    "symbol": "2027"
+   },
+   "8weaJZTsf5FnHMjc5Uvg97M3ppg8twhuxu2JWV2Mpump": {
+    "launchpad": "Pump.fun",
+    "peak": 246750,
+    "symbol": "EIM1"
+   },
+   "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump": {
+    "launchpad": "Pump.fun",
+    "peak": 222281,
+    "symbol": "SI"
+   },
+   "AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech": {
+    "launchpad": "meteora_virtual_curve",
+    "peak": 285801,
+    "symbol": "INFR"
+   },
+   "ALJkae914uHWkhYpNakWU9FUdxJGzEwVd2zGJyqk4iMS": {
+    "launchpad": "ray_launchpad",
+    "peak": 106150,
+    "symbol": "GEMBER"
+   },
+   "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd": {
+    "launchpad": "stonkfun",
+    "peak": 172828,
+    "symbol": "SI"
+   },
+   "AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump": {
+    "launchpad": "Pump.fun",
+    "peak": 218833,
+    "symbol": "bankrupt"
+   },
+   "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump": {
+    "launchpad": "Pump.fun",
+    "peak": 159626,
+    "symbol": "Trumpler"
+   },
+   "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ": {
+    "launchpad": "stonkfun",
+    "peak": 107172,
+    "symbol": "SQUEEZE"
+   },
+   "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": {
+    "launchpad": "Pump.fun",
+    "peak": 560154,
+    "symbol": "GPRO"
+   },
+   "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4": {
+    "launchpad": "stonkfun",
+    "peak": 311015,
+    "symbol": "minecat"
+   },
+   "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": {
+    "launchpad": "Pump.fun",
+    "peak": 280156,
+    "symbol": "TESTNET"
+   },
+   "EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump": {
+    "launchpad": "Pump.fun",
+    "peak": 232163,
+    "symbol": "PQC"
+   },
+   "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
+    "launchpad": "Pump.fun",
+    "peak": 1056895,
+    "symbol": "Qavvi"
+   },
+   "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE": {
+    "launchpad": "stonkfun",
+    "peak": 1018989,
+    "symbol": "RUSHPAD"
+   },
+   "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
+    "launchpad": "Pump.fun",
+    "peak": 1485972,
+    "symbol": "JELLYT"
+   },
+   "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe": {
+    "launchpad": "ray_launchpad",
+    "peak": 368919,
+    "symbol": "PEPAD"
+   },
+   "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump": {
+    "launchpad": "Pump.fun",
+    "peak": 156720,
+    "symbol": "LIBRE"
+   },
+   "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": {
+    "launchpad": "Pump.fun",
+    "peak": 348978,
+    "symbol": "DOUGH"
+   },
+   "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump": {
+    "launchpad": "Pump.fun",
+    "peak": 243084,
+    "symbol": "YE"
+   },
+   "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump": {
+    "launchpad": "Pump.fun",
+    "peak": 826543,
+    "symbol": "NIFE"
+   },
+   "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": {
+    "launchpad": "Pump.fun",
+    "peak": 951721,
+    "symbol": "Hedwig"
+   },
+   "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump": {
+    "launchpad": "Pump.fun",
+    "peak": 266786,
+    "symbol": "UNRESTRICTED"
+   },
+   "JCeg6MbyU5HxA86zg4Uc53BUTh6UKNyqeeoy98Popump": {
+    "launchpad": "Pump.fun",
+    "peak": 103904,
+    "symbol": "Tequila"
+   },
+   "L9B9aPcfJkFSa49iA2YmY4nNXvrTjQHgYXAwRJRpump": {
+    "launchpad": "Pump.fun",
+    "peak": 1215112574,
+    "symbol": "UGR"
+   }
+  },
+  "samples": 1,
+  "words": {
+   "agi": 4,
+   "agi2027": 2,
+   "artificial": 2,
+   "awe": 2,
+   "black": 2,
+   "butthole": 2,
+   "cashback": 4,
+   "cat": 2,
+   "cuba": 4,
+   "dog": 4,
+   "everyone": 2,
+   "giga": 2,
+   "gpro": 2,
+   "justice": 5,
+   "leo": 2,
+   "live": 2,
+   "max": 2,
+   "meowzilla": 2,
+   "near": 3,
+   "nife": 2,
+   "pbd": 2,
+   "pct": 2,
+   "pepperoni": 2,
+   "pope": 2,
+   "post": 2,
+   "pqc": 2,
+   "purps": 8,
+   "quba": 2,
+   "rushpad": 2,
+   "snape": 2,
+   "suchir": 5,
+   "tapp": 2,
+   "tequila": 2,
+   "terminal": 2,
+   "unrestricted": 3,
+   "until": 2,
+   "warcoin": 3,
+   "xiv": 2,
+   "yeezy": 3,
+   "yzy": 3
   }
  }
 }

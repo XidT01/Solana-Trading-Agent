@@ -36,8 +36,8 @@
    "o1": 7,
    "pons": 1
   },
-  "near_sum": 1967,
-  "new_sum": 2700,
+  "near_sum": 2021,
+  "new_sum": 2760,
   "runners": {
    "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1": {
     "launchpad": "pons_v3",
@@ -75,7 +75,7 @@
     "symbol": "LANDWOLF"
    }
   },
-  "samples": 45,
+  "samples": 46,
   "words": {
    "antu": 1,
    "bhutan": 1,
@@ -103,6 +103,87 @@
    "strategy": 1,
    "tdsu": 1,
    "triangle": 1,
+   "void": 1
+  }
+ },
+ "2026-12-29": {
+  "graduated": [
+   "0xf8ac2ccc8418315995ee4ef8e22cc7bbfc867495",
+   "0x7d53ea2b6ccd5ef89e734f289f3d35fa8520cb01",
+   "0x34bec2566284f1a9e1c8b7b68438b6b1eb2fe9b1",
+   "0x0978cc17d923a8ed11336599ff34b2c93fae8b01",
+   "0xf1510bc1a830a9f04594acb36dc959051c917001",
+   "0x6750c58573d6040a3460b0209125b45bf42f3946",
+   "0x1be29eef403cb7bc9a1de89441ebdcc9b97d8186",
+   "0x6a6b7fd24d2bba1dfeb53a9b5b1fd222b951cc69",
+   "0xe8b3fb02f40b403ae8a137df3d7a8b795133cc44",
+   "0x8d90729082e2a7790f0c05fa64133cc9bda8c643",
+   "0x429f97604e7a23b8d1bc23e8fe1493193cf41e18",
+   "0x782e4d11f1c06d078808846abf7a97a1d64d4d01",
+   "0xddb12bcd43771b34eb1a69f09a69d3010e0c7777",
+   "0xaaaa5ccec8fffaec574405571b2b182829e63f01",
+   "0xed7d7b16c4b635a7a7a885a8f24224033d8817f5",
+   "0xd64b3d00bfcce81a89160f4d86dbd7df9d3d2401",
+   "0x393ae0c11dd18eb55a1d98bddd947de6a80b2320",
+   "0xe78b578502999d5902fa1033efade95fdb776b22",
+   "0x376eaf5c7b7f32ad649a3f4881b902c0812a1e18",
+   "0x37535f0fc65f533ea5a56e8daa2cdedf6d641e18",
+   "0xd7c25d2c342e18ec47f264c12cfec87332739500"
+  ],
+  "hold_n": 0,
+  "hold_sum": 0.0,
+  "launchpads": {
+   "clanker": 10,
+   "flap": 1,
+   "longxyz": 3,
+   "o1": 6,
+   "pons": 1
+  },
+  "near_sum": 54,
+  "new_sum": 60,
+  "runners": {
+   "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1": {
+    "launchpad": "pons_v3",
+    "peak": 667179,
+    "symbol": "SHAREHOLDER"
+   },
+   "0x460915002b0f94dbeac1533858b36e6a202a8c5f": {
+    "launchpad": "pons_v3",
+    "peak": 236162,
+    "symbol": "CURL"
+   },
+   "0x8accf7fc603585775b6703be1077ccdc8aa645a9": {
+    "launchpad": "pons_v2",
+    "peak": 185956,
+    "symbol": "HEYROBIN"
+   },
+   "0xa1d07be84428d97fe4ba1b1827f6916368f340de": {
+    "launchpad": "pons_v2",
+    "peak": 116287,
+    "symbol": "PYTHIA"
+   }
+  },
+  "samples": 1,
+  "words": {
+   "antu": 1,
+   "bhutan": 1,
+   "bill": 1,
+   "bstr": 1,
+   "cat": 2,
+   "curl": 2,
+   "heyrobin": 2,
+   "lear": 1,
+   "lucky": 1,
+   "marscoin": 1,
+   "numyo": 1,
+   "penny": 1,
+   "pingo": 1,
+   "pons": 1,
+   "ponte": 1,
+   "pythia": 2,
+   "shareholder": 2,
+   "strategy": 1,
+   "tdsu": 1,
    "void": 1
   }
  }
