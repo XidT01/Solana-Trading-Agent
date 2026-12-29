@@ -2125,5 +2125,55 @@
   "usd": 101,
   "wallet": "0x7619c3a33c303d3d9f7e66253bd5b5cee4f67c1c",
   "who": " (1 win, best 6.7x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-29T04:17:24+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 12083,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "Venice",
+  "token": "0xfc3394656dcdaf6b4db77a17f93d4f87ef82dc01",
+  "type": "buy",
+  "usd": 177,
+  "wallet": "0xfae9e5a545bea1f90e715165b002150d04a28c41",
+  "who": " (1 win, best 10.5x \u00b7 WR 43%)"
+ },
+ {
+  "at": "2026-12-29T04:44:42+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 2349,
+  "reject": [],
+  "score": null,
+  "symbol": "FUDEL",
+  "token": "AZNBvLYK5ypgwgbxkUDBaQCfBsXvdjpxC5oxpoLFcEAe",
+  "type": "buy",
+  "usd": 714,
+  "wallet": "Hnw3fGdHGkbVwB8qhXiP9VDSEbSN7uPzgEyT61f1zWQV",
+  "who": " (1 win, best 20.1x \u00b7 WR 48%)"
+ },
+ {
+  "at": "2026-12-29T04:44:26+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 29178,
+  "reject": [],
+  "score": null,
+  "symbol": "b",
+  "token": "0xca52000000000000000000614898c287ea5a7777",
+  "type": "buy",
+  "usd": 114,
+  "wallet": "0x66e7d1fc6e7ee7ef3aeae9413f6dee0bbb14c843",
+  "who": " (1 win, best 10.2x \u00b7 WR 31%)"
  }
 ]
