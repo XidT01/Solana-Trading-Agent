@@ -930,16 +930,25 @@
    "0x88615a2d1203084f3d6bd3b15d4a7c7c16f61815",
    "0x9609e00776c507107f88a21a336cd00bf5b2eb61",
    "0x41b9716c1edc22d24e6a441208928f14a8e18024",
-   "0xa79ef190249c54e5402a7e886cefb3982574377d"
+   "0xa79ef190249c54e5402a7e886cefb3982574377d",
+   "0x956ba8de0ea1eb18f294d7b78b5820130af27253",
+   "0x0864838b8448e665e185585056b997030ad5d1e6",
+   "0x791bf3da24efa7dcce274eb33d09d52f4556f092",
+   "0x0c58afca44fccb0b44f0e8f6a9938f15ca973117",
+   "0xc51ca70a575818803aa2ab53b449e7e33a5782b4",
+   "0x54cfd6c401c102240f0778e9fc3f5d528da63dee",
+   "0x537d0422b9f59e51a7494cf3ef97eda6b84e406e",
+   "0xcd58026217936d7beed537478358650ba3059ec8",
+   "0xf895b77196688e3334db89c1638c099994294e58"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 468
+   "zora": 477
   },
-  "near_sum": 2878,
-  "new_sum": 2880,
+  "near_sum": 2998,
+  "new_sum": 3000,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -957,12 +966,12 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 48,
+  "samples": 50,
   "words": {
    "affirm": 8,
-   "anthropic": 9,
+   "anthropic": 10,
    "anthropig": 15,
-   "backpack": 9,
+   "backpack": 10,
    "ballsack": 4,
    "cashback": 8,
    "castro": 18,

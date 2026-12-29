@@ -233,6 +233,71 @@
    }
   ]
  },
+ "0x26fa249807732ca7e9066b454e7b3277689aa58e": {
+  "hits": [
+   {
+    "avg_entry_mcap": 12167,
+    "first_buy_time": 1798227279,
+    "first_entry_mcap": 12167,
+    "found_at": "2026-12-29T12:32:22.210238+00:00",
+    "funder": "0x246d6ed73ec5bb3893ec78281892109a9c428037",
+    "funder_name": null,
+    "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
+    "multiple": 5.15,
+    "n_trades": 55,
+    "origin": "clanker",
+    "pnl_usd": 741.85,
+    "qualified": true,
+    "realised_multiple": 5.15,
+    "source": "gmgn",
+    "still_holding_pct": 5.4,
+    "symbol": "STAFFA",
+    "tier": "5x+",
+    "total_multiple": 5.23,
+    "transferred_out": false,
+    "unrealised_usd": 13.95,
+    "usd_in": 183.74,
+    "usd_out": 946.82,
+    "wallet": "0x26fa249807732ca7e9066b454e7b3277689aa58e",
+    "wallet_tags": [
+     "fresh_wallet"
+    ]
+   }
+  ]
+ },
+ "0x28f789bb90dd9503a6056b98735eb7e59efa18cb": {
+  "hits": [
+   {
+    "avg_entry_mcap": 10363,
+    "first_buy_time": 1798227153,
+    "first_entry_mcap": 10363,
+    "found_at": "2026-12-29T12:32:22.210238+00:00",
+    "funder": "0xf42b73d2e4d3912eade2a5f7ab39b54064c2acec",
+    "funder_name": null,
+    "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
+    "multiple": 5.93,
+    "n_trades": 12,
+    "origin": "clanker",
+    "pnl_usd": 223.99,
+    "qualified": true,
+    "realised_multiple": 5.93,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "STAFFA",
+    "tier": "5x+",
+    "total_multiple": 5.93,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 47.64,
+    "usd_out": 282.72,
+    "wallet": "0x28f789bb90dd9503a6056b98735eb7e59efa18cb",
+    "wallet_tags": [
+     "fresh_wallet",
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x2e27296db73efa090c33823b0b637f031d1a1f97": {
   "hits": [
    {
@@ -637,6 +702,39 @@
    }
   ]
  },
+ "0x69b0f9cdd39cdf7d2a3fe5025f4cbd2497d10b3b": {
+  "hits": [
+   {
+    "avg_entry_mcap": 12536,
+    "first_buy_time": 1798227177,
+    "first_entry_mcap": 12536,
+    "found_at": "2026-12-29T12:32:22.210238+00:00",
+    "funder": "0x28f789bb90dd9503a6056b98735eb7e59efa18cb",
+    "funder_name": null,
+    "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
+    "multiple": 5.17,
+    "n_trades": 14,
+    "origin": "clanker",
+    "pnl_usd": 310.22,
+    "qualified": true,
+    "realised_multiple": 5.17,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "STAFFA",
+    "tier": "5x+",
+    "total_multiple": 5.17,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 78.27,
+    "usd_out": 404.65,
+    "wallet": "0x69b0f9cdd39cdf7d2a3fe5025f4cbd2497d10b3b",
+    "wallet_tags": [
+     "fresh_wallet",
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x70413e38c277ca83d88000950b4d33caa267833e": {
   "hits": [
    {
@@ -895,6 +993,36 @@
    }
   ]
  },
+ "0x8fe0c3124d66df032a23033521336b2f08d12abb": {
+  "hits": [
+   {
+    "avg_entry_mcap": 11265,
+    "first_buy_time": 1798227279,
+    "first_entry_mcap": 11265,
+    "found_at": "2026-12-29T12:32:22.210238+00:00",
+    "funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "funder_name": null,
+    "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
+    "multiple": 5.56,
+    "n_trades": 55,
+    "origin": "clanker",
+    "pnl_usd": 814.88,
+    "qualified": true,
+    "realised_multiple": 5.56,
+    "source": "gmgn",
+    "still_holding_pct": 5.4,
+    "symbol": "STAFFA",
+    "tier": "5x+",
+    "total_multiple": 5.64,
+    "transferred_out": false,
+    "unrealised_usd": 15.07,
+    "usd_in": 183.74,
+    "usd_out": 1021.95,
+    "wallet": "0x8fe0c3124d66df032a23033521336b2f08d12abb",
+    "wallet_tags": []
+   }
+  ]
+ },
  "0x9295321db9fce6d1fcf33b84ea41d440e4b9659b": {
   "hits": [
    {
@@ -971,9 +1099,9 @@
     "still_holding_pct": 5.8,
     "symbol": "RATTLE",
     "tier": "5x+",
-    "total_multiple": 5.39,
+    "total_multiple": 5.38,
     "transferred_out": false,
-    "unrealised_usd": 3.49,
+    "unrealised_usd": 2.81,
     "usd_in": 72.2,
     "usd_out": 385.72,
     "wallet": "0x981eadd847cc0ae26d663c2705918adc2ae3358c",

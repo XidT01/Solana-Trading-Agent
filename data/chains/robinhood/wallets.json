@@ -1183,6 +1183,36 @@
    }
   ]
  },
+ "0xec9c25bd1db76bd8ddcaaebb101ea8e6b1b532ab": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5338,
+    "first_buy_time": 1798229255,
+    "first_entry_mcap": 5338,
+    "found_at": "2026-12-29T12:32:22.210238+00:00",
+    "funder": "0x4fec92e19c64576e33e0b59c03079cde689f5d04",
+    "funder_name": null,
+    "mint": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
+    "multiple": 7.25,
+    "n_trades": 4,
+    "origin": "pons_v2",
+    "pnl_usd": 964.43,
+    "qualified": true,
+    "realised_multiple": 7.25,
+    "source": "gmgn",
+    "still_holding_pct": 59.1,
+    "symbol": "PYTHIA",
+    "tier": "5x+",
+    "total_multiple": 19.33,
+    "transferred_out": false,
+    "unrealised_usd": 1831.36,
+    "usd_in": 151.51,
+    "usd_out": 1098.07,
+    "wallet": "0xec9c25bd1db76bd8ddcaaebb101ea8e6b1b532ab",
+    "wallet_tags": []
+   }
+  ]
+ },
  "0xed3b823ee7eca12141e5123d938dc9cdd200a307": {
   "hits": [
    {

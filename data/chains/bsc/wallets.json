@@ -3974,9 +3974,7 @@
     "usd_in": 196.56,
     "usd_out": 2440.73,
     "wallet": "0x90a5cfb0cad6cff6d4529beaecff2a0e16ac063b",
-    "wallet_tags": [
-     "fresh_wallet"
-    ]
+    "wallet_tags": []
    }
   ]
  },
@@ -4155,34 +4153,6 @@
  "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b": {
   "hits": [
    {
-    "avg_entry_mcap": 17384,
-    "first_buy_time": 1798131736,
-    "first_entry_mcap": 17384,
-    "found_at": "2026-12-28T12:21:45.293257+00:00",
-    "funder": "0xeb2d2f1b8c558a40207669291fda468e50c8a0bb",
-    "funder_name": "Binance: Hot Wallet 10",
-    "mint": "0xc3fe544ffeab552d926e13c34a5083e5964d7777",
-    "multiple": 23.96,
-    "n_trades": 11,
-    "origin": "flap",
-    "pnl_usd": 3222.42,
-    "qualified": true,
-    "realised_multiple": 23.96,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "\u5168\u7403\u6211\u6700\u5bcc",
-    "tier": "10x+",
-    "total_multiple": 23.96,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 147.1,
-    "usd_out": 3525.04,
-    "wallet": "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b",
-    "wallet_tags": [
-     "gmgn"
-    ]
-   },
-   {
     "avg_entry_mcap": 17143,
     "first_buy_time": 1798205468,
     "first_entry_mcap": 17143,
@@ -4205,6 +4175,34 @@
     "unrealised_usd": 0.0,
     "usd_in": 17.76,
     "usd_out": 726.21,
+    "wallet": "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   },
+   {
+    "avg_entry_mcap": 17384,
+    "first_buy_time": 1798131736,
+    "first_entry_mcap": 17384,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0xeb2d2f1b8c558a40207669291fda468e50c8a0bb",
+    "funder_name": "Binance: Hot Wallet 10",
+    "mint": "0xc3fe544ffeab552d926e13c34a5083e5964d7777",
+    "multiple": 23.96,
+    "n_trades": 11,
+    "origin": "flap",
+    "pnl_usd": 3222.42,
+    "qualified": true,
+    "realised_multiple": 23.96,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u5168\u7403\u6211\u6700\u5bcc",
+    "tier": "10x+",
+    "total_multiple": 23.96,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 147.1,
+    "usd_out": 3525.04,
     "wallet": "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b",
     "wallet_tags": [
      "gmgn"
@@ -4232,9 +4230,9 @@
     "still_holding_pct": 3.4,
     "symbol": "GMC",
     "tier": "10x+",
-    "total_multiple": 34.01,
+    "total_multiple": 38.08,
     "transferred_out": false,
-    "unrealised_usd": 1947.3,
+    "unrealised_usd": 2865.93,
     "usd_in": 225.72,
     "usd_out": 5728.63,
     "wallet": "0x9d39274ca5183674e79788de67a2078f95649416",
@@ -4802,6 +4800,36 @@
     "usd_in": 200.26,
     "usd_out": 1170.45,
     "wallet": "0xb6f78bf9aed6bdd70e3f58eb5f4a8ed36033bf6f",
+    "wallet_tags": []
+   }
+  ]
+ },
+ "0xb8d41ead6a7d87029af470153a565fa9cf3c08a9": {
+  "hits": [
+   {
+    "avg_entry_mcap": 16674,
+    "first_buy_time": 1798277521,
+    "first_entry_mcap": 16674,
+    "found_at": "2026-12-29T12:32:22.210238+00:00",
+    "funder": "0xe0d04787043d1b0d600697c54e6b17256c688a44",
+    "funder_name": null,
+    "mint": "0xdbef02ee0459439a3fddd113ea997b34ce0a7777",
+    "multiple": 23.87,
+    "n_trades": 14,
+    "origin": "flap",
+    "pnl_usd": 1325.91,
+    "qualified": true,
+    "realised_multiple": 23.87,
+    "source": "gmgn",
+    "still_holding_pct": 17.0,
+    "symbol": "GMC",
+    "tier": "10x+",
+    "total_multiple": 36.57,
+    "transferred_out": false,
+    "unrealised_usd": 746.9,
+    "usd_in": 58.78,
+    "usd_out": 1402.9,
+    "wallet": "0xb8d41ead6a7d87029af470153a565fa9cf3c08a9",
     "wallet_tags": []
    }
   ]
@@ -5823,32 +5851,6 @@
  "0xdc64c436fccfd09676ea8691557216b1b3519153": {
   "hits": [
    {
-    "avg_entry_mcap": 11234,
-    "first_buy_time": 1798353870,
-    "first_entry_mcap": 11234,
-    "found_at": "2026-12-28T18:25:49.535619+00:00",
-    "funder": "0x59683340d1681a2ae939fb3cc9c618921f035160",
-    "funder_name": null,
-    "mint": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
-    "multiple": 12.36,
-    "n_trades": 5,
-    "origin": "flap",
-    "pnl_usd": 649.09,
-    "qualified": true,
-    "realised_multiple": 12.36,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "\u91cf\u5b50\u72d7",
-    "tier": "10x+",
-    "total_multiple": 12.36,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 58.02,
-    "usd_out": 717.37,
-    "wallet": "0xdc64c436fccfd09676ea8691557216b1b3519153",
-    "wallet_tags": []
-   },
-   {
     "avg_entry_mcap": 6141,
     "first_buy_time": 1798361015,
     "first_entry_mcap": 6141,
@@ -5871,6 +5873,32 @@
     "unrealised_usd": 0.0,
     "usd_in": 102.17,
     "usd_out": 744.67,
+    "wallet": "0xdc64c436fccfd09676ea8691557216b1b3519153",
+    "wallet_tags": []
+   },
+   {
+    "avg_entry_mcap": 11234,
+    "first_buy_time": 1798353870,
+    "first_entry_mcap": 11234,
+    "found_at": "2026-12-28T18:25:49.535619+00:00",
+    "funder": "0x59683340d1681a2ae939fb3cc9c618921f035160",
+    "funder_name": null,
+    "mint": "0x19fe6ad4389ec7053fce35d12cd2573148b07777",
+    "multiple": 12.36,
+    "n_trades": 5,
+    "origin": "flap",
+    "pnl_usd": 649.09,
+    "qualified": true,
+    "realised_multiple": 12.36,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u91cf\u5b50\u72d7",
+    "tier": "10x+",
+    "total_multiple": 12.36,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 58.02,
+    "usd_out": 717.37,
     "wallet": "0xdc64c436fccfd09676ea8691557216b1b3519153",
     "wallet_tags": []
    }
@@ -6523,34 +6551,6 @@
  "0xf38fb3d1b852770747b61dbeb6f7e8ae6a7fb32d": {
   "hits": [
    {
-    "avg_entry_mcap": 3766,
-    "first_buy_time": 1798444256,
-    "first_entry_mcap": 3766,
-    "found_at": "2026-12-28T12:21:45.293257+00:00",
-    "funder": "0x2e3936f75450390bf242367979b661224db56762",
-    "funder_name": null,
-    "mint": "0xca520000000000000000002369a2fb014f367777",
-    "multiple": 17.81,
-    "n_trades": 10,
-    "origin": "flap_pve",
-    "pnl_usd": 1839.78,
-    "qualified": true,
-    "realised_multiple": 17.81,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "CAS20",
-    "tier": "10x+",
-    "total_multiple": 17.81,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 110.89,
-    "usd_out": 1974.64,
-    "wallet": "0xf38fb3d1b852770747b61dbeb6f7e8ae6a7fb32d",
-    "wallet_tags": [
-     "gmgn"
-    ]
-   },
-   {
     "avg_entry_mcap": 16658,
     "first_buy_time": 1798450333,
     "first_entry_mcap": 16658,
@@ -6573,6 +6573,34 @@
     "unrealised_usd": 0.0,
     "usd_in": 112.71,
     "usd_out": 1077.06,
+    "wallet": "0xf38fb3d1b852770747b61dbeb6f7e8ae6a7fb32d",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   },
+   {
+    "avg_entry_mcap": 3766,
+    "first_buy_time": 1798444256,
+    "first_entry_mcap": 3766,
+    "found_at": "2026-12-28T12:21:45.293257+00:00",
+    "funder": "0x2e3936f75450390bf242367979b661224db56762",
+    "funder_name": null,
+    "mint": "0xca520000000000000000002369a2fb014f367777",
+    "multiple": 17.81,
+    "n_trades": 10,
+    "origin": "flap_pve",
+    "pnl_usd": 1839.78,
+    "qualified": true,
+    "realised_multiple": 17.81,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "CAS20",
+    "tier": "10x+",
+    "total_multiple": 17.81,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 110.89,
+    "usd_out": 1974.64,
     "wallet": "0xf38fb3d1b852770747b61dbeb6f7e8ae6a7fb32d",
     "wallet_tags": [
      "gmgn"
@@ -6944,27 +6972,27 @@
  "0xfcc3a08dc6d931dc9524d15d575ac054be82608d": {
   "hits": [
    {
-    "avg_entry_mcap": 9902,
+    "avg_entry_mcap": 23148,
     "first_buy_time": 1798110856,
-    "first_entry_mcap": 9902,
+    "first_entry_mcap": 23148,
     "found_at": "2026-12-28T12:21:45.293257+00:00",
     "funder": "0xf5988713400da6fc8a58ec9515e2b0df9b40b115",
     "funder_name": null,
     "mint": "0xc3fe544ffeab552d926e13c34a5083e5964d7777",
-    "multiple": 58.19,
-    "n_trades": 7,
+    "multiple": 24.37,
+    "n_trades": 8,
     "origin": "flap",
     "pnl_usd": 2663.12,
     "qualified": true,
-    "realised_multiple": 58.19,
+    "realised_multiple": 24.37,
     "source": "gmgn",
-    "still_holding_pct": 28.7,
+    "still_holding_pct": 30.2,
     "symbol": "\u5168\u7403\u6211\u6700\u5bcc",
     "tier": "10x+",
-    "total_multiple": 80.46,
+    "total_multiple": 34.54,
     "transferred_out": false,
-    "unrealised_usd": 1067.78,
-    "usd_in": 47.94,
+    "unrealised_usd": 1163.42,
+    "usd_in": 114.44,
     "usd_out": 2789.36,
     "wallet": "0xfcc3a08dc6d931dc9524d15d575ac054be82608d",
     "wallet_tags": [
