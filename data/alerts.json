@@ -2383,5 +2383,107 @@
   "symbol": "\u559c\u6c14\u7f8a\u7f8a",
   "token": "0xca520000000000000000001a268623715ae87777",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-29T07:21:33+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5921,
+  "reject": [],
+  "score": null,
+  "symbol": "\u7c73\u5947",
+  "token": "0xca52000000000000000000f72293929994ec7777",
+  "type": "buy",
+  "usd": 197,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-29T07:21:33+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 46%"
+  ],
+  "grade": null,
+  "mcap": 94398,
+  "reject": [],
+  "score": null,
+  "symbol": "DISon",
+  "token": "0xeee9eee593cb8f7946260b4066cba7907f40acfa",
+  "type": "buy",
+  "usd": 199,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-29T07:30:36+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 82526,
+  "reject": [],
+  "score": null,
+  "symbol": "10000x",
+  "token": "0xca520000000000000000008c1715269c27287777",
+  "type": "buy",
+  "usd": 794,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-29T07:30:19.073210+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 24%",
+   "X account reused by 7 coins",
+   "X account launched 64 coins"
+  ],
+  "grade": "A",
+  "mcap": 277162,
+  "score": 88,
+  "smart": 7,
+  "symbol": "QUANT",
+  "token": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-29T07:32:30+00:00",
+  "chain": "bsc",
+  "cluster": 2,
+  "flags": [
+   "bundlers 46%"
+  ],
+  "grade": "D",
+  "mcap": 100921,
+  "reject": [
+   "bundled_46%"
+  ],
+  "score": 40,
+  "symbol": "10000x",
+  "token": "0xca520000000000000000008c1715269c27287777",
+  "type": "buy",
+  "usd": 100,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-29T07:43:42+00:00",
+  "chain": "robinhood",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 48137,
+  "reject": [],
+  "score": null,
+  "symbol": "SHAREHOLDER",
+  "token": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
+  "type": "buy",
+  "usd": 394,
+  "wallet": "0x3f8f26f0100bae7c4fb907a1366d65a8d4bc894d",
+  "who": " (1 win, best 35.6x \u00b7 WR 50%)"
  }
 ]

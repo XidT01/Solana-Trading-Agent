@@ -5885,6 +5885,25 @@
   "win_rate": 0.176,
   "wins": 153
  },
+ "BTXBP1a87iBKWpFDf4LJmxKQS8APxYfFgqGBLCAhn2qw": {
+  "big_wins": 0,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 132,
+  "losses": 96,
+  "period": "30d",
+  "profiled_at": "2026-12-29T07:45:19.074484+00:00",
+  "realised_pnl_usd": -1902.83,
+  "source": "gmgn",
+  "swaps": 640,
+  "tags": [
+   "arbitrager",
+   "fomo",
+   "pumpfun"
+  ],
+  "win_rate": 0.208,
+  "wins": 36
+ },
  "BTZZSfjtqr2wzgj7pi2Uxr8SYLf6951T7Zf1gkvssE7W": {
   "big_wins": 0,
   "bot": false,

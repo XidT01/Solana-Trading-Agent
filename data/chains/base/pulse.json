@@ -774,15 +774,33 @@
    "0x08958a0f4e4f64e56eeb6028e177c57adf29bd4f",
    "0x5cf1f8638d4fba056967a93c502381606ed2bad3",
    "0x6d13ba8b267aa9795eadaca85eb2921c3290184a",
-   "0xade73b6b8d73b3e084426415e9da65c7f1b3cbd2"
+   "0xade73b6b8d73b3e084426415e9da65c7f1b3cbd2",
+   "0xf24502bda67cf75e6c304ac927230db758d22d48",
+   "0x48e0e335956fe000526f4c1e4da811466c4d1e8e",
+   "0x02f45658563c8b9f630e673c32e00ec8adf2472b",
+   "0xd77bd2bae48a49e4954ffc619db7efcb12433d28",
+   "0x0d1681b705765d2e80c759b832db643ece2d28f8",
+   "0x9b5e9af2e98c45eaaa1f3fd15adafa1bcf13702e",
+   "0x4f876bd888325f69a7d258a0e07191afc0e12c61",
+   "0x344b04f7f24eea74c954017a10a65c061032f6df",
+   "0x258d1870b5c24cdf952e85d7696ab8ceadae61b6",
+   "0xae53f8ab665eb4c65f6d81f89464d88dd9b6851f",
+   "0xfb60550707490bd24445b7b894dc628a6c0f4fe5",
+   "0x03523a644bfe750f59aa4c713a20727ca7ddc83a",
+   "0x27eb0e43333bf5afc34879ca5d16952cac0ee35f",
+   "0x8d65a463e15b8bd20fcc58c5803d5388aa52b70b",
+   "0x01d4782089a619b0c90d83a9fc32d6f697445461",
+   "0xc508bff7dc3e3937163ef63d022a6124da58d5ab",
+   "0xf5bc5822e44fc5f07d0e29ff412e4936056fbaa8",
+   "0xfb762a68365db789380aae8a9f902b102cf85daa"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 313
+   "zora": 331
   },
-  "near_sum": 1739,
-  "new_sum": 1740,
+  "near_sum": 1859,
+  "new_sum": 1860,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -800,7 +818,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 29,
+  "samples": 31,
   "words": {
    "affirm": 8,
    "all": 3,
@@ -819,7 +837,7 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 39,
+   "live": 41,
    "manifest": 4,
    "mass": 4,
    "mollop": 16,
@@ -828,8 +846,8 @@
    "our": 8,
    "pov": 5,
    "purps": 14,
-   "quant": 22,
-   "quantperp": 28,
+   "quant": 35,
+   "quantperp": 41,
    "siqi": 5,
    "spoderman": 24,
    "suchir": 5,
@@ -838,7 +856,7 @@
    "unfollowing": 4,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 38,
+   "until": 40,
    "vexbolts": 4,
    "will": 8,
    "year": 8
