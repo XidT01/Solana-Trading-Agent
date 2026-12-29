@@ -139,8 +139,8 @@
    "o1": 6,
    "pons": 1
   },
-  "near_sum": 277,
-  "new_sum": 300,
+  "near_sum": 390,
+  "new_sum": 420,
   "runners": {
    "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1": {
     "launchpad": "pons_v3",
@@ -159,7 +159,7 @@
    },
    "0xa1d07be84428d97fe4ba1b1827f6916368f340de": {
     "launchpad": "pons_v2",
-    "peak": 116287,
+    "peak": 146283,
     "symbol": "PYTHIA"
    },
    "0xcfe0d676e908e949d8a1a2af32789a02adc673d6": {
@@ -168,7 +168,7 @@
     "symbol": "FOMO"
    }
   },
-  "samples": 5,
+  "samples": 7,
   "words": {
    "antu": 1,
    "bhutan": 1,

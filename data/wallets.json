@@ -1,4 +1,37 @@
 {
+ "12PPVhB8jC9pq5bfcbf9VZcptmXuvsAFyeH8VK7L93zq": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9079,
+    "first_buy_time": 1798079060,
+    "first_entry_mcap": 9079,
+    "found_at": "2026-12-29T01:42:46.449200+00:00",
+    "funder": "AxiomRXZAq1Jgjj9pHmNqVP7Lhu67wLXZJZbaK87TTSk",
+    "funder_name": null,
+    "mint": "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq",
+    "multiple": 5.57,
+    "n_trades": 10,
+    "origin": "stonkfun",
+    "pnl_usd": 1347.6,
+    "qualified": true,
+    "realised_multiple": 5.57,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "PELICAN",
+    "tier": "5x+",
+    "total_multiple": 5.57,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 299.5,
+    "usd_out": 1667.44,
+    "wallet": "12PPVhB8jC9pq5bfcbf9VZcptmXuvsAFyeH8VK7L93zq",
+    "wallet_tags": [
+     "axiom",
+     "padre"
+    ]
+   }
+  ]
+ },
  "12WuyGSLfCYJA1E59CNeC5w7n4Ei1H5J8uqxmpd1CqSF": {
   "hits": [
    {
@@ -4930,34 +4963,6 @@
    }
   ]
  },
- "6tDww2D11343BrSXtFrnYzKiYwrYdH6THfkCjuHXnFzm": {
-  "hits": [
-   {
-    "avg_entry_mcap": 6649,
-    "first_buy_sig": "3HbZcYeN1G6JFGz5g81sJVN3LRMLzDXqHB9VUz1NmsoocwSPAtwFMDnaLRpZDLFLnqfUtvRpzFo85LfAo4TkMG1W",
-    "first_buy_time": 1794535972,
-    "first_entry_mcap": 6649,
-    "found_at": "2026-11-13T12:31:23.377752+00:00",
-    "hold_fraction_at_target": 1.0,
-    "mint": "6p4ZRmb36ggUCox9R8eJ9Jva22doySgk6QVNrTFnpump",
-    "multiple": 12.71,
-    "n_trades": 39,
-    "origin": "pumpfun",
-    "pnl_sol": 22.3273,
-    "qualified": true,
-    "realised_multiple": 12.71,
-    "sol_in": 1.9065,
-    "sol_out": 24.2339,
-    "still_holding_pct": 0.0,
-    "symbol": "364",
-    "tier": "10x+",
-    "total_multiple": 12.71,
-    "transferred_out": false,
-    "unrealised_sol": 0.0,
-    "wallet": "6tDww2D11343BrSXtFrnYzKiYwrYdH6THfkCjuHXnFzm"
-   }
-  ]
- },
  "6taC76M3NPKmhJ6W7ALBK9N5BDAFjjdtHK7bdB6MoqL7": {
   "hits": [
    {
@@ -8505,6 +8510,39 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "AYJWv7nnkGLNgW8ZXYbFAH3oKU9MxtstqwwyXBZY5rJh"
+   }
+  ]
+ },
+ "AYSkeM91xsFExZCx8bxwSFsjDx5QX8De1TzMciZTESb7": {
+  "hits": [
+   {
+    "avg_entry_mcap": 14940,
+    "first_buy_time": 1798130699,
+    "first_entry_mcap": 14940,
+    "found_at": "2026-12-29T01:42:46.449200+00:00",
+    "funder": "AaZkwhkiDStDcgrU37XAj9fpNLrD8Erz5PNkdm4k5hjy",
+    "funder_name": null,
+    "mint": "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq",
+    "multiple": 5.63,
+    "n_trades": 4,
+    "origin": "stonkfun",
+    "pnl_usd": 943.36,
+    "qualified": true,
+    "realised_multiple": 5.63,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "PELICAN",
+    "tier": "5x+",
+    "total_multiple": 5.63,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 207.18,
+    "usd_out": 1166.91,
+    "wallet": "AYSkeM91xsFExZCx8bxwSFsjDx5QX8De1TzMciZTESb7",
+    "wallet_tags": [
+     "fresh_wallet",
+     "padre"
+    ]
    }
   ]
  },
