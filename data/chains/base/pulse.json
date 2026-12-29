@@ -821,16 +821,32 @@
    "0xbe552b851061c3a27f65cc2c7801e94cbf272f9d",
    "0xc4c59095bb6eeb6c25e51052423e36593372fef6",
    "0x3343939b9c0b08bb31f98ae224c1977760f82b9f",
-   "0xbe7217183f1193b72da0be7bb3fbbbabf67ba740"
+   "0xbe7217183f1193b72da0be7bb3fbbbabf67ba740",
+   "0xced460fd64c5f0b13267fe0c72f3058eddfb1bae",
+   "0xd33fdbb7d6a6a2a4da7c620d89b0a76cf44264dd",
+   "0x795af84f60ee87d1fb92e7440cc211e3d7b82f9b",
+   "0x4d1588fd9fe0ae9d3eff5d507c769bd822bb0432",
+   "0xd2ba4dfb6aa69899e1130c5bc086f2857db3e726",
+   "0xf7aefe3ff97bfe3322a42728800510621dcf3b0f",
+   "0xace82c55ecddd42fb82d3ee6433baca8d8fc9fa5",
+   "0x4bf5193633e322ecdefefec2765ffdbf1a7c0ca2",
+   "0xb30c42b7e6740a975eb54e2d2f5362e0196f78f0",
+   "0x04e4f45a43751f207e317576d8b9fe808ea4cf9e",
+   "0x4fde7b77c7fae5ba78cfa5545c7c467f916dbec2",
+   "0x9a8ab18532b2148018e6f63eaa441219268b1cfd",
+   "0x97d6c8dacfbd35083e7760e383a0a1f4d49106e2",
+   "0xd865dcfd0c3cf48ae26107fe315dd3ad4b4397a9",
+   "0x64caa0e80f9459d7a3565bc1d98392090cca4fba",
+   "0xe5fb6ce1f9991800f75eb16f4875281789c1d480"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 359
+   "zora": 375
   },
-  "near_sum": 2039,
-  "new_sum": 2040,
+  "near_sum": 2159,
+  "new_sum": 2160,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -848,7 +864,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 34,
+  "samples": 36,
   "words": {
    "affirm": 8,
    "all": 3,
@@ -862,7 +878,7 @@
    "fund": 11,
    "goat": 3,
    "gopro": 5,
-   "just": 4,
+   "just": 11,
    "justice": 5,
    "last": 9,
    "like": 5,
@@ -875,8 +891,8 @@
    "our": 8,
    "pov": 5,
    "purps": 14,
-   "quant": 40,
-   "quantperp": 46,
+   "quant": 47,
+   "quantperp": 53,
    "siqi": 5,
    "spoderman": 24,
    "suchir": 5,
@@ -888,7 +904,7 @@
    "until": 49,
    "vexbolts": 4,
    "will": 8,
-   "wuf": 4,
+   "wuf": 11,
    "year": 8
   }
  }
