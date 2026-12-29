@@ -3213,5 +3213,37 @@
   "symbol": "Lucky",
   "token": "7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-29T19:47:56+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 11696,
+  "reject": [],
+  "score": null,
+  "symbol": "\u873b\u8713\u961f\u957f",
+  "token": "0xaf1d91a10c359edfbded3dfe5041d3309b697777",
+  "type": "buy",
+  "usd": 132,
+  "wallet": "0x5b46d7518584d4b8927c821025f790a69b614531",
+  "who": " (1 win, best 13.3x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-29T19:57:20+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 13733,
+  "reject": [],
+  "score": null,
+  "symbol": "BNBGUY",
+  "token": "0xca52000000000000000000d351f932c2b36c7777",
+  "type": "buy",
+  "usd": 112,
+  "wallet": "0xf38fb3d1b852770747b61dbeb6f7e8ae6a7fb32d",
+  "who": " (2 wins, best 17.8x \u00b7 WR 38%)"
  }
 ]

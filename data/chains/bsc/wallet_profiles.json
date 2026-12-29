@@ -708,6 +708,24 @@
   "win_rate": 0.314,
   "wins": 83
  },
+ "0x2d6e811f836824b198ff5d85ac6f4d5dbe8f8b33": {
+  "big_wins": 2,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 892,
+  "losses": 553,
+  "period": "30d",
+  "profiled_at": "2026-12-29T20:06:36.021472+00:00",
+  "realised_pnl_usd": 1455.38,
+  "source": "gmgn",
+  "swaps": 4166,
+  "tags": [
+   "gmgn",
+   "pumpfun"
+  ],
+  "win_rate": 0.281,
+  "wins": 339
+ },
  "0x2e5453a5f77a80fe7bfd09d98fd53d2cf2f46bbc": {
   "big_wins": 1,
   "bot": false,
@@ -1096,6 +1114,23 @@
   "win_rate": 0.477,
   "wins": 768
  },
+ "0x423096afbcf3e4e8913cd33ee59872372b296bbd": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 572,
+  "losses": 436,
+  "period": "30d",
+  "profiled_at": "2026-12-29T20:06:36.021472+00:00",
+  "realised_pnl_usd": 1635.17,
+  "source": "gmgn",
+  "swaps": 3967,
+  "tags": [
+   "gmgn"
+  ],
+  "win_rate": 0.19,
+  "wins": 136
+ },
  "0x427b00b5759ea277c9d1bab4fa9b2cb762ca0047": {
   "big_wins": 2,
   "bot": false,
@@ -1320,6 +1355,23 @@
   ],
   "win_rate": 0.194,
   "wins": 291
+ },
+ "0x502d2ccd0479d82057c2bdb20b3057b2b74216b5": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 35,
+  "losses": 28,
+  "period": "30d",
+  "profiled_at": "2026-12-29T20:06:36.021472+00:00",
+  "realised_pnl_usd": 945.29,
+  "source": "gmgn",
+  "swaps": 83,
+  "tags": [
+   "fresh_wallet"
+  ],
+  "win_rate": 0.152,
+  "wins": 7
  },
  "0x517a7701cb52f367b0fa77be0354941dfd980ff5": {
   "big_wins": 1,
@@ -2276,6 +2328,25 @@
   ],
   "win_rate": 0.324,
   "wins": 44
+ },
+ "0x7c57d5632abe5027950f49c4619563dd068db1e7": {
+  "big_wins": 1,
+  "bot": true,
+  "bot_tagged": false,
+  "coins_traded": 2000,
+  "losses": 1176,
+  "period": "30d",
+  "profiled_at": "2026-12-29T20:06:36.021472+00:00",
+  "realised_pnl_usd": 877.67,
+  "source": "gmgn",
+  "swaps": 21201,
+  "tags": [
+   "fomo",
+   "gmgn",
+   "gmgn_go"
+  ],
+  "win_rate": 0.337,
+  "wins": 824
  },
  "0x7cc4ec5d0e60c228a1691a4fab8d9903b3318fee": {
   "big_wins": 0,
@@ -3828,6 +3899,23 @@
   "tags": [],
   "win_rate": 0.238,
   "wins": 121
+ },
+ "0xd2507e9a04ab98f1ec9cff916e6811821adc5e65": {
+  "big_wins": 1,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 29,
+  "losses": 2,
+  "period": "30d",
+  "profiled_at": "2026-12-29T20:06:36.021472+00:00",
+  "realised_pnl_usd": 3061.73,
+  "source": "gmgn",
+  "swaps": 17,
+  "tags": [
+   "gmgn"
+  ],
+  "win_rate": 0.714,
+  "wins": 27
  },
  "0xd27eacb4852c9f064db87e2988046ec46d1f30bb": {
   "big_wins": 0,
