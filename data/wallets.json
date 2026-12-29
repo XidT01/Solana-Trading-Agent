@@ -9876,9 +9876,9 @@
  "ApSdbn9G4EvLgpLhmvvMT24yaqb38fWG2Ub1ZEqD6Jtu": {
   "hits": [
    {
-    "avg_entry_mcap": 14873,
+    "avg_entry_mcap": 14871,
     "first_buy_time": 1798495839,
-    "first_entry_mcap": 14873,
+    "first_entry_mcap": 14871,
     "found_at": "2026-12-29T04:45:18.528515+00:00",
     "funder": "is6MTRHEgyFLNTfYcuV4QBWLjrZBfmhVNYR6ccgr8KV",
     "funder_name": "OKX: Hot Wallet",
@@ -15569,6 +15569,39 @@
    }
   ]
  },
+ "FLnaMFVdn8d8rFnLhJBk4LpZDhkvaYcHqm51ADs96iab": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8628,
+    "first_buy_time": 1798559985,
+    "first_entry_mcap": 8628,
+    "found_at": "2026-12-29T22:51:35.276129+00:00",
+    "funder": "D8JktLKcZ23rxrFu2zBvHj3SGM8PAHBMePKGt5MLS2Hc",
+    "funder_name": null,
+    "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
+    "multiple": 5.07,
+    "n_trades": 7,
+    "origin": "stonkfun",
+    "pnl_usd": 478.93,
+    "qualified": true,
+    "realised_multiple": 5.07,
+    "source": "gmgn",
+    "still_holding_pct": 6.2,
+    "symbol": "ZEC",
+    "tier": "5x+",
+    "total_multiple": 6.05,
+    "transferred_out": false,
+    "unrealised_usd": 114.31,
+    "usd_in": 116.3,
+    "usd_out": 589.77,
+    "wallet": "FLnaMFVdn8d8rFnLhJBk4LpZDhkvaYcHqm51ADs96iab",
+    "wallet_tags": [
+     "axiom",
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "FMwmJSBYs4trQE8kmg6kcHCrGebTs3vMNZh2wNN9gUnZ": {
   "hits": [
    {
@@ -17239,9 +17272,9 @@
  "GeTtoRuVRFn8Y7FgXexr8R6KqxVJCPUAcWYEN9z4335a": {
   "hits": [
    {
-    "avg_entry_mcap": 11521,
+    "avg_entry_mcap": 11520,
     "first_buy_time": 1798495792,
-    "first_entry_mcap": 11521,
+    "first_entry_mcap": 11520,
     "found_at": "2026-12-28T22:42:47.045312+00:00",
     "funder": "8mowmVCEewZ9W2cEaQyQeQEeSxhGr1hvRviLwozwNtBt",
     "funder_name": null,
@@ -18019,32 +18052,6 @@
  "HPP6H7CCAEvCZA2qYmiYN7Bhv7ztR874CrQ4okJvA5a4": {
   "hits": [
    {
-    "avg_entry_mcap": 8835,
-    "first_buy_time": 1798495772,
-    "first_entry_mcap": 8835,
-    "found_at": "2026-12-28T22:42:47.045312+00:00",
-    "funder": "2mvSBmN4yLSumGCKNsv5podbdCVCnJQtLG9DGrEHxXjt",
-    "funder_name": null,
-    "mint": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
-    "multiple": 7.76,
-    "n_trades": 5,
-    "origin": "Pump.fun",
-    "pnl_usd": 342.28,
-    "qualified": true,
-    "realised_multiple": 7.76,
-    "source": "gmgn",
-    "still_holding_pct": 21.1,
-    "symbol": "YE",
-    "tier": "5x+",
-    "total_multiple": 11.85,
-    "transferred_out": false,
-    "unrealised_usd": 201.13,
-    "usd_in": 49.16,
-    "usd_out": 381.57,
-    "wallet": "HPP6H7CCAEvCZA2qYmiYN7Bhv7ztR874CrQ4okJvA5a4",
-    "wallet_tags": []
-   },
-   {
     "avg_entry_mcap": 6281,
     "first_buy_time": 1798391009,
     "first_entry_mcap": 6281,
@@ -18067,6 +18074,32 @@
     "unrealised_usd": 0.0,
     "usd_in": 69.64,
     "usd_out": 444.02,
+    "wallet": "HPP6H7CCAEvCZA2qYmiYN7Bhv7ztR874CrQ4okJvA5a4",
+    "wallet_tags": []
+   },
+   {
+    "avg_entry_mcap": 8835,
+    "first_buy_time": 1798495772,
+    "first_entry_mcap": 8835,
+    "found_at": "2026-12-28T22:42:47.045312+00:00",
+    "funder": "2mvSBmN4yLSumGCKNsv5podbdCVCnJQtLG9DGrEHxXjt",
+    "funder_name": null,
+    "mint": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
+    "multiple": 7.76,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 342.28,
+    "qualified": true,
+    "realised_multiple": 7.76,
+    "source": "gmgn",
+    "still_holding_pct": 21.1,
+    "symbol": "YE",
+    "tier": "5x+",
+    "total_multiple": 11.85,
+    "transferred_out": false,
+    "unrealised_usd": 201.13,
+    "usd_in": 49.16,
+    "usd_out": 381.57,
     "wallet": "HPP6H7CCAEvCZA2qYmiYN7Bhv7ztR874CrQ4okJvA5a4",
     "wallet_tags": []
    }
@@ -19099,21 +19132,21 @@
     "funder": "qRL9zZhmG3GqCuKHwo9MgGCbtaSpkNaZYUq8YvopAgr",
     "funder_name": null,
     "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
-    "multiple": 5.69,
-    "n_trades": 6,
+    "multiple": 9.18,
+    "n_trades": 11,
     "origin": "stonkfun",
-    "pnl_usd": 317.14,
+    "pnl_usd": 527.89,
     "qualified": true,
-    "realised_multiple": 5.69,
+    "realised_multiple": 9.18,
     "source": "gmgn",
-    "still_holding_pct": 22.8,
+    "still_holding_pct": 0.0,
     "symbol": "ZEC",
     "tier": "5x+",
-    "total_multiple": 8.55,
+    "total_multiple": 9.18,
     "transferred_out": false,
-    "unrealised_usd": 187.06,
+    "unrealised_usd": 0.0,
     "usd_in": 65.4,
-    "usd_out": 372.31,
+    "usd_out": 600.68,
     "wallet": "aLLmEz9qVD8Fms5fXUG74nYNfnyc7imMRjFpy72iLWw",
     "wallet_tags": [
      "gmgn"
@@ -19152,32 +19185,6 @@
  "b8dvU5MRuRuqLpEBaPcmWcpvfvMucYzzN9yn1AQ4N5B": {
   "hits": [
    {
-    "avg_entry_mcap": 9544,
-    "first_buy_time": 1798495647,
-    "first_entry_mcap": 9544,
-    "found_at": "2026-12-28T22:42:47.045312+00:00",
-    "funder": "D8cJRpXaCWVK8c3doDq7Ymoz2XE4WyhFhbgNytWwqptA",
-    "funder_name": null,
-    "mint": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
-    "multiple": 8.73,
-    "n_trades": 2,
-    "origin": "Pump.fun",
-    "pnl_usd": 246.35,
-    "qualified": true,
-    "realised_multiple": 8.73,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "YE",
-    "tier": "5x+",
-    "total_multiple": 8.73,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 31.91,
-    "usd_out": 278.68,
-    "wallet": "b8dvU5MRuRuqLpEBaPcmWcpvfvMucYzzN9yn1AQ4N5B",
-    "wallet_tags": []
-   },
-   {
     "avg_entry_mcap": 29297,
     "first_buy_time": 1798138179,
     "first_entry_mcap": 29297,
@@ -19200,6 +19207,32 @@
     "unrealised_usd": 0.0,
     "usd_in": 39.55,
     "usd_out": 198.93,
+    "wallet": "b8dvU5MRuRuqLpEBaPcmWcpvfvMucYzzN9yn1AQ4N5B",
+    "wallet_tags": []
+   },
+   {
+    "avg_entry_mcap": 9543,
+    "first_buy_time": 1798495647,
+    "first_entry_mcap": 9543,
+    "found_at": "2026-12-28T22:42:47.045312+00:00",
+    "funder": "D8cJRpXaCWVK8c3doDq7Ymoz2XE4WyhFhbgNytWwqptA",
+    "funder_name": null,
+    "mint": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
+    "multiple": 8.73,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 246.35,
+    "qualified": true,
+    "realised_multiple": 8.73,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "YE",
+    "tier": "5x+",
+    "total_multiple": 8.73,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 31.91,
+    "usd_out": 278.68,
     "wallet": "b8dvU5MRuRuqLpEBaPcmWcpvfvMucYzzN9yn1AQ4N5B",
     "wallet_tags": []
    }
@@ -19458,6 +19491,39 @@
     "usd_out": 862.09,
     "wallet": "mu4s2kbAAM7bNuqrPckNhGMo6Ws5gbY7wZ1Y2ZKprvi",
     "wallet_tags": []
+   }
+  ]
+ },
+ "nigELJhh7MBvAmV5PuLRmmRmyyivCem331SmvvdehgL": {
+  "hits": [
+   {
+    "avg_entry_mcap": 10031,
+    "first_buy_time": 1798560116,
+    "first_entry_mcap": 10031,
+    "found_at": "2026-12-29T22:51:35.276129+00:00",
+    "funder": "Fe11aCC6bRXw6cuhcRKRDJBKcAiBJxWoufNuX1ZmSMRo",
+    "funder_name": null,
+    "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
+    "multiple": 6.05,
+    "n_trades": 6,
+    "origin": "stonkfun",
+    "pnl_usd": 292.29,
+    "qualified": true,
+    "realised_multiple": 6.05,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "ZEC",
+    "tier": "5x+",
+    "total_multiple": 6.05,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 58.14,
+    "usd_out": 351.89,
+    "wallet": "nigELJhh7MBvAmV5PuLRmmRmyyivCem331SmvvdehgL",
+    "wallet_tags": [
+     "axiom",
+     "gmgn"
+    ]
    }
   ]
  },
