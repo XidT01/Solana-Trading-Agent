@@ -521,15 +521,34 @@
    "0xc75c5d69ddc2114f24b3ecaa7fa953b997134016",
    "0x481b9b3dfeb09d67e4d8329008806976d258e9ea",
    "0x5de0d4384ab57305b665e5bc543b6a7ba8e78a54",
-   "0xda253f52aa6289ce15182e00784f4ea78efc4918"
+   "0xda253f52aa6289ce15182e00784f4ea78efc4918",
+   "0xe21097cc75710e7f5963619cfd8b7fb3845e415e",
+   "0x2651395dbe39cbc319ab7f2e04cc178c912b83d7",
+   "0xff1e52b82b1c60b01742d9df085e48a0a7620b17",
+   "0xdd1dd79817090eb083830b79cd34675f3bdcb474",
+   "0x2638044e3677c3b47e3b255d45787a72ba9c4e4d",
+   "0x9b52c1cb077bfcb117b4c243de9caf7b88439eb9",
+   "0xfb4146fc9c93d1c5273338c790ce7839530a15eb",
+   "0xa5cd254e52f92e18739dcf94fde99507911ccf88",
+   "0x34add506aa5b2aae62ffa591d950a9be36e9fe72",
+   "0x95681ab0e00b2a3bbdb15a865f0c78f6a1440768",
+   "0x3723004a29dcb10e51565db4936963364d39f853",
+   "0x99e02d2a9e62fed5a2fd60336eb966f0eb36c001",
+   "0x53b85d9af3819bfe79df2e39d7074c6ecfa99945",
+   "0x6e255fea2839a6a770dbea28257a348f82980fa1",
+   "0x679bfc3a2b28c7356b93e725543d62b18a2c7d81",
+   "0xb3a6872908683bc7e1408c5550956f0c4f31ebc3",
+   "0xdf8106a1ab5e545960a38bba544a20ae939d7de6",
+   "0x863e5c0954c8f2de129bc8aede16444ff4d7a4a2",
+   "0xf26f4f2684d0546fca3728b5e071373d87fa5a00"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 60
+   "zora": 79
   },
-  "near_sum": 60,
-  "new_sum": 60,
+  "near_sum": 180,
+  "new_sum": 180,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -547,9 +566,12 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 1,
+  "samples": 3,
   "words": {
+   "affirm": 8,
    "all": 3,
+   "ballsack": 2,
+   "bertcoin": 2,
    "bidbrick": 1,
    "bipwatch": 1,
    "cashback": 8,
@@ -569,21 +591,23 @@
    "mote": 1,
    "new": 2,
    "neweden": 2,
+   "our": 8,
    "peter": 1,
    "pumpcade": 1,
-   "purps": 10,
+   "purps": 14,
    "rooms": 2,
    "shadow": 2,
    "shindo": 1,
    "staffa": 2,
    "suchir": 5,
+   "terminal": 1,
    "this": 1,
    "tokens": 3,
    "unrestrict": 8,
    "unrestricted": 8,
    "until": 1,
-   "xcol": 1,
-   "xcolonist": 1
+   "will": 8,
+   "year": 8
   }
  }
 }
