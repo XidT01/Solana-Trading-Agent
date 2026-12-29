@@ -591,15 +591,36 @@
    "0x8945e8eb35f5bd49850bb4d4707db0627e903e5a",
    "0x1dda0b894cab60d90961126e3ee80f5744450351",
    "0x83f474e6e768c36e7d1971e9d756592cb16a289a",
-   "0x4797d15974a3958ccd543d75c30962e7b83c9d12"
+   "0x4797d15974a3958ccd543d75c30962e7b83c9d12",
+   "0xe43747aef9d8ef77fae23d4ebd2cdb962f98061d",
+   "0xe7d71ba472d6e6c5a3bdb72645e06f8ef7be3d44",
+   "0x1fe451d9288a8af1496d2b9a520c95b6a0ae9be8",
+   "0xc9e378157ce5b6afbae1a84c6ea14719e7e407a3",
+   "0xa43fbce3fbd4cbfdd00207c27406101809c9b755",
+   "0xe5a6bab904554ff7f2d101a0ba42415de3209299",
+   "0xa0c097e6ba5435b987eb8cf7dc95ae52909ab45b",
+   "0x42f90fa274c7e511010f867dbb151da249f0ddb9",
+   "0x8c48ccaac146add8439dc688edf8d3ee6e56a7b1",
+   "0xcf92899a2bba69f6d1ab5b255671cc6cc9b39548",
+   "0x375252e57cf460358a3f0ff19aba676fcc2ffadc",
+   "0xebf5b02336d765ab283663dd7bd0a7181b5bd662",
+   "0x2c470e97248e8ea7e61f4ce8a6a93ddfbc5927c7",
+   "0x760c6cc46298610502b1b7c449dc11d384db4886",
+   "0x3da36fe1224a99b3a7d707eb6baf871c317f817a",
+   "0x32e4b1168241a508818e1ca617cb9eb0ae178948",
+   "0x45cc176e3f2ffb3a81b807c2c68b88184533ef70",
+   "0x394fad2286ea657feb88605db114879a24c52b23",
+   "0x3d696914a92fcac0f511e77936327d1ccde573a5",
+   "0x4b9a6e8447e1f18aca431d7147d1e6f35221dade",
+   "0x1487679a90ba4752f4b77027dbaf45069afc544c"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 130
+   "zora": 151
   },
-  "near_sum": 540,
-  "new_sum": 540,
+  "near_sum": 660,
+  "new_sum": 660,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -617,15 +638,14 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 9,
+  "samples": 11,
   "words": {
    "affirm": 8,
    "all": 3,
    "ballsack": 4,
    "bertcoin": 2,
-   "bidbrick": 1,
    "cashback": 8,
-   "clank": 11,
+   "clank": 12,
    "eden": 2,
    "future": 2,
    "goat": 3,
@@ -633,8 +653,9 @@
    "greatest": 3,
    "journey": 3,
    "justice": 5,
+   "last": 6,
    "like": 5,
-   "live": 5,
+   "live": 17,
    "livi": 3,
    "manifest": 4,
    "memes": 2,
@@ -656,7 +677,7 @@
    "unarix": 2,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 4,
+   "until": 16,
    "will": 8,
    "year": 8
   }

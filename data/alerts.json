@@ -2013,5 +2013,33 @@
   "usd": 243,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-29T02:27:04+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 46540,
+  "reject": [],
+  "score": null,
+  "symbol": "\u8bcd\u5143",
+  "token": "0xca52000000000000000000c01e37212c8d9d7777",
+  "type": "buy",
+  "usd": 298,
+  "wallet": "0x90a5cfb0cad6cff6d4529beaecff2a0e16ac063b",
+  "who": " (1 win, best 12.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-29T02:42:46.478492+00:00",
+  "chain": "bsc",
+  "flags": [],
+  "grade": "A",
+  "mcap": 39822,
+  "score": 100,
+  "smart": 8,
+  "symbol": "\u8bcd\u5143",
+  "token": "0xca52000000000000000000c01e37212c8d9d7777",
+  "type": "scorecard"
  }
 ]
