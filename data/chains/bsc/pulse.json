@@ -388,16 +388,17 @@
    "0x7b559f754acf10b100fe117a56700aceea2b7777",
    "0x99931b77e9379a9ee4766b95af3bca2538ce7777",
    "0x9e791e3608951ee362c9cd6ca2113df381d67777",
-   "0x2705472014f6e348b5a87adbe14fef134f637777"
+   "0x2705472014f6e348b5a87adbe14fef134f637777",
+   "0x9bea65bca20d0400fbb8e904501725b6f3d77777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 81,
+   "flap": 82,
    "fourmeme": 1
   },
-  "near_sum": 2637,
-  "new_sum": 2640,
+  "near_sum": 2757,
+  "new_sum": 2760,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -595,7 +596,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 44,
+  "samples": 46,
   "words": {
    "agent": 2,
    "asset": 1,
@@ -612,7 +613,7 @@
    "chinese": 2,
    "clark": 2,
    "cstock": 2,
-   "cuba": 2,
+   "cuba": 3,
    "daughter": 2,
    "dollar": 2,
    "donor": 2,
