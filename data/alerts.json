@@ -2924,5 +2924,55 @@
   "symbol": "bSOL",
   "token": "5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-29T14:44:16+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 6076,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "BIBBVY",
+  "token": "0x985960051e7183536d246a11e0cacfb58f09cccc",
+  "type": "buy",
+  "usd": 149,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-29T15:04:18.850669+00:00",
+  "chain": "bsc",
+  "flags": [
+   "X account reused by 10 coins"
+  ],
+  "grade": "A",
+  "mcap": 21282,
+  "score": 100,
+  "smart": 7,
+  "symbol": "\u9c7c",
+  "token": "0xca5200000000000000000071775772eb03157777",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-29T15:07:33+00:00",
+  "chain": "bsc",
+  "cluster": 2,
+  "flags": [
+   "bundlers 31%"
+  ],
+  "grade": "A",
+  "mcap": 610723,
+  "reject": [],
+  "score": 88,
+  "symbol": "\u9020\u6d6a",
+  "token": "0xca5200000000000000000072d6bfed53c0c07777",
+  "type": "buy",
+  "usd": 227,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 31%)"
  }
 ]
