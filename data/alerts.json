@@ -2974,5 +2974,39 @@
   "usd": 227,
   "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
   "who": " (1 win, best 13.4x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-29T15:12:11+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 12238,
+  "reject": [],
+  "score": null,
+  "symbol": "\u9ec4\u91d1\u65f6\u4ee3",
+  "token": "0xca52000000000000000000814551132e8d3f7777",
+  "type": "buy",
+  "usd": 135,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 11.7x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-29T15:34:09+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [
+   "insiders 15%"
+  ],
+  "grade": "A",
+  "mcap": 26258,
+  "reject": [],
+  "score": 93,
+  "symbol": "FOLIUM",
+  "token": "0x6c2f33ff7ffbabb16feec128bb40b64c4956dba3",
+  "type": "buy",
+  "usd": 149,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 31%)"
  }
 ]
