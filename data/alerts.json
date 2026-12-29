@@ -3165,5 +3165,53 @@
   "usd": 200,
   "wallet": "AkCckJHuEpcRoW2vFGXNd5m3HcdAkUHsoHcd8oivsTa1",
   "who": " (1 win, best 23.1x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-29T19:31:02+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 849263,
+  "reject": [],
+  "score": null,
+  "symbol": "GM",
+  "token": "0x13920fe6467e9e3c852b8d365a036c995f0f7777",
+  "type": "buy",
+  "usd": 199,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-29T19:31:23+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5464,
+  "reject": [],
+  "score": null,
+  "symbol": "\u5c0f\u6d63\u718a",
+  "token": "0x0bdc0054baaa057a36c4301415fabe4547547777",
+  "type": "buy",
+  "usd": 195,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-29T19:36:35.874757+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 16%",
+   "X account reused by 12 coins",
+   "X account launched 20 coins"
+  ],
+  "grade": "A",
+  "mcap": 46964,
+  "score": 85,
+  "smart": 7,
+  "symbol": "Lucky",
+  "token": "7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump",
+  "type": "scorecard"
  }
 ]
