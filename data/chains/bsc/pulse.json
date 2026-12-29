@@ -368,16 +368,17 @@
    "0xe8f667124c82bbb6497f24c1209552bd8c237777",
    "0x24370adf0326a4261c92a3d2c173fa9062d8ffff",
    "0x45271c99f0600efcd70adbc57138a8f0e21d7777",
-   "0x420a55b3ddcce2073968c0d990ef07c804737777"
+   "0x420a55b3ddcce2073968c0d990ef07c804737777",
+   "0xbb421e92dafaeb189d57f9e30e21a7cac4e67777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 61,
+   "flap": 62,
    "fourmeme": 1
   },
-  "near_sum": 658,
-  "new_sum": 660,
+  "near_sum": 778,
+  "new_sum": 780,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -509,6 +510,11 @@
     "peak": 136517,
     "symbol": "AI\u961f\u957f"
    },
+   "0xca520000000000000000009509d1a698ef957777": {
+    "launchpad": "flap_pve",
+    "peak": 408693,
+    "symbol": "Jenner"
+   },
    "0xca52000000000000000000a7a91a125849a47777": {
     "launchpad": "flap_pve",
     "peak": 135875,
@@ -553,9 +559,14 @@
     "launchpad": "flap",
     "peak": 200413,
     "symbol": "\u7a7a\u6c14\u5e01"
+   },
+   "0xf95dc0892aa93254d4d2613f3814480184417777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 126423,
+    "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 11,
+  "samples": 13,
   "words": {
    "agent": 2,
    "asset": 1,
