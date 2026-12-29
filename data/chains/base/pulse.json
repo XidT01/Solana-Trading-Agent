@@ -1060,16 +1060,38 @@
    "0x6f5b36461b143ada290d3054dff0ff4e200a8697",
    "0x71f794bf641c39f03ddff7098300dbbd0a250345",
    "0x846f0fcd316955fa7ac8af0e7216c91dc2c41efa",
-   "0x4204a244ba882281629ec8a93893581141dd9986"
+   "0x4204a244ba882281629ec8a93893581141dd9986",
+   "0x5a62fad15d1188e6d0b0996b49d4e6035b58eab8",
+   "0xe02b362ae1885fad0534a73206bf2583fe147aad",
+   "0x812ec107d68c76bac5417c1d9534117d2a2890d5",
+   "0xe3287aaa2dfc81de221cab6149e86f83affef88a",
+   "0xadb01df25739d9719ce34b47cfbeb16b9d3dff23",
+   "0xef863f6aa009d56e5bc5312689443374688c8160",
+   "0xd94003a046f25313e5a1da223a68e88e218a2820",
+   "0x8a8166a837559aa62b111f7340ba344327a07a8c",
+   "0x242302c29701e5ba6dd771e4fdaf53eb0a202ce2",
+   "0xbec0cc9c6fa2e511d9376f2f810be9819357cb11",
+   "0xa0c8e45494dff0abe910667293fa4b5168cdf718",
+   "0x2295b9f4975435b08574d4bd9fc0c87adf0cc766",
+   "0x688f68f652c2f2b05be38244d8c51826b580dd72",
+   "0x32179da6235effcb3e04f83817e57633781cf232",
+   "0x1883f5480d886c5e5b98cca057fdc14e9d7369e7",
+   "0x983574f94e19ddf80ebd1bd98b861ef7ae4eccca",
+   "0x466ce2543bf96a783627e6dc4dfdfaff0abcfa58",
+   "0x659781eb0d2e183422125adc93bd2d545ea06f22",
+   "0x09dd17c55a7bee4f0ecec392fbf9f4beda182fe4",
+   "0xcbd07daf4cb52cfaaebac46b4f42ad4c4e42f50f",
+   "0xa63ba631e673ba6a8963a1fe7cabedda03906a56",
+   "0xad99c88bdc05f80f22956c3d2bc8034fd64252a5"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 598
+   "zora": 620
   },
-  "near_sum": 3958,
-  "new_sum": 3960,
+  "near_sum": 4077,
+  "new_sum": 4080,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1087,7 +1109,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 66,
+  "samples": 68,
   "words": {
    "affirm": 8,
    "anthropic": 10,
@@ -1108,7 +1130,7 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 65,
+   "live": 76,
    "max": 10,
    "maximus": 8,
    "mollop": 19,
@@ -1125,7 +1147,7 @@
    "suchir": 5,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 65,
+   "until": 76,
    "will": 8,
    "wuf": 11,
    "year": 8
