@@ -1130,16 +1130,32 @@
    "0xf726659bc8be8fd3dcf5546e4d2def94381315a3",
    "0xd27ee8038025bcc9bcd95e4a7d4186642bdfa3d3",
    "0x14737a533337a9c756d878617a1c6966b9bfb201",
-   "0x41b7372ae7ba3cabd5e4c47224e8cc81e4990568"
+   "0x41b7372ae7ba3cabd5e4c47224e8cc81e4990568",
+   "0xd4c4307a08534de4925e730bfe5ccb335cf2eeae",
+   "0xf91a7603903bbf2a2064bdc13a4fed6bf05ccb76",
+   "0xd3701e64edf60df1b997c182194d9088b4ccd01f",
+   "0x35e500ae125126d7b2cb1e15091d59d1663a4cd4",
+   "0x8372f5c1da522f9fad33959f3ff01efad993823a",
+   "0x7ff99171f7dfcf2409c68ca265f66dfc9e781a74",
+   "0x6fa2b54c83ca3fe2749fc25b479fbe0e44cbbb85",
+   "0x465a55059d496e8a4072312506089e6e974499c5",
+   "0x197013b110d28e99bf00656b3ec000e807c2e1fb",
+   "0x3d1b6130fa866dbbe85ccf82bfa1fa0f0fb23ed3",
+   "0xe4c3a5430c13b17a3d00e2711c031ab071da0dd6",
+   "0x084521f3a6339526ffbeef4595605797625baf24",
+   "0xcf5f7925a3318931d97ba3676e77cceb8ec07a83",
+   "0xbd841481e96acf0ba1f5502e8a30a172f27ecc1a",
+   "0xcc6153931ece9a124bb6d880d4f522e6553c1630",
+   "0x1eaaa89141c0f7ad3ffc353de0d51b4679754b8a"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 668
+   "zora": 684
   },
-  "near_sum": 4437,
-  "new_sum": 4440,
+  "near_sum": 4557,
+  "new_sum": 4560,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1157,7 +1173,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 74,
+  "samples": 76,
   "words": {
    "affirm": 8,
    "anthropic": 10,
@@ -1179,7 +1195,7 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 99,
+   "live": 103,
    "max": 11,
    "maximus": 8,
    "mollop": 19,
@@ -1195,7 +1211,7 @@
    "spoderman": 24,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 99,
+   "until": 103,
    "will": 8,
    "wuf": 11,
    "year": 8
