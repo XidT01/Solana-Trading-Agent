@@ -2875,5 +2875,54 @@
   "usd": 270,
   "wallet": "0xd82270935df0f46521a86f67b7a7438e53784732",
   "who": " (1 win, best 31.0x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-29T14:13:50+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 20%"
+  ],
+  "grade": "A",
+  "mcap": 230798,
+  "reject": [],
+  "score": 98,
+  "symbol": "\u9020\u6d6a",
+  "token": "0xca5200000000000000000072d6bfed53c0c07777",
+  "type": "buy",
+  "usd": 993,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-29T14:32:01+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 34594,
+  "reject": [],
+  "score": null,
+  "symbol": "Max",
+  "token": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+  "type": "buy",
+  "usd": 135,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 11.7x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-29T14:34:18.634879+00:00",
+  "chain": "solana",
+  "flags": [
+   "X handle renamed",
+   "X account launched 24 coins"
+  ],
+  "grade": "A",
+  "mcap": 60176,
+  "score": 95,
+  "smart": 6,
+  "symbol": "bSOL",
+  "token": "5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump",
+  "type": "scorecard"
  }
 ]
