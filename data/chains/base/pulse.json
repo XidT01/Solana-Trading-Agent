@@ -1171,16 +1171,20 @@
    "0x84f13c9dd743a4a0d920318446dfff6a3b8f4cbf",
    "0xf4aa5b8e0b5ff0fa3d8bef5660425b33f5e5b190",
    "0x7eea67b4b88aeeb18bb9fdcd9b5b25315f59aab5",
-   "0xed1fe4df3dfeda2e9460370ceb5e97b2a4166ed6"
+   "0xed1fe4df3dfeda2e9460370ceb5e97b2a4166ed6",
+   "0x497d6ca4e97ace941c0f2f070f3a4a04e21cf355",
+   "0xbfd28f8079fdcbcec3c081704ff80e68fc65e633",
+   "0xe4ddc48e91794d5649590cebd892a4fcd10c2bc7",
+   "0xa5329a10835f07c411936dd15f0fec3bf38fbb26"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 709
+   "zora": 713
   },
-  "near_sum": 5277,
-  "new_sum": 5280,
+  "near_sum": 5397,
+  "new_sum": 5400,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1198,7 +1202,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 88,
+  "samples": 90,
   "words": {
    "affirm": 8,
    "anthropic": 10,
