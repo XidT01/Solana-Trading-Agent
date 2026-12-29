@@ -366,16 +366,17 @@
    "0x3db5b651e58207c68ee7dcf39c74a21de12f7777",
    "0xdfcc241ac6fb31c04187137558c7ac1eabd67777",
    "0xe8f667124c82bbb6497f24c1209552bd8c237777",
-   "0x24370adf0326a4261c92a3d2c173fa9062d8ffff"
+   "0x24370adf0326a4261c92a3d2c173fa9062d8ffff",
+   "0x45271c99f0600efcd70adbc57138a8f0e21d7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 59,
+   "flap": 60,
    "fourmeme": 1
   },
-  "near_sum": 179,
-  "new_sum": 180,
+  "near_sum": 298,
+  "new_sum": 300,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -527,6 +528,11 @@
     "peak": 2540015,
     "symbol": "GMC"
    },
+   "0xe02e2610de178f482ed3feaacdbf6d193f787777": {
+    "launchpad": "flap",
+    "peak": 170556,
+    "symbol": "\u5c71\u6d77\u7ecf"
+   },
    "0xe57f7c9021f7fd20df148755f3ee61a732217777": {
     "launchpad": "flap",
     "peak": 581599,
@@ -543,7 +549,7 @@
     "symbol": "\u7a7a\u6c14\u5e01"
    }
   },
-  "samples": 3,
+  "samples": 5,
   "words": {
    "agent": 2,
    "asset": 1,
