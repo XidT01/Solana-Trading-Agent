@@ -755,15 +755,34 @@
    "0x4d4d2970967816c1277499c05f17c1771ac06466",
    "0xf83d22f1c9092751ffd2825eda760ea7f676c124",
    "0xa97741515a822e6d835b81bd4e524954c8d8dc32",
-   "0x621d6a05f1ca77f8f125e3c4540fee4057603898"
+   "0x621d6a05f1ca77f8f125e3c4540fee4057603898",
+   "0x87f05eab8a6542b1ff679b49412d894c16b571cc",
+   "0x096f2e632db034454d5ab675b8115dd438bfe8d3",
+   "0xc3d561678ead0fcbdf0c2a1a32dc83683165c8a9",
+   "0x72492cf51c53be43dca955196320de5d8522ce54",
+   "0xc45c7faa8fdb3eb02f4e652d2fe85de5b541194e",
+   "0xe685b9fd38d94df79664fdbfd1e3b4aa70d0d2f8",
+   "0x70edb8f245ad3e796e4c0efe0c0befd1fd231369",
+   "0xec07551441ffaa7e23bc2d9380f69540649dc91e",
+   "0xc125194d40b01b2047f08a451721f833d020ec0e",
+   "0xd4a1ba25466dcc245e7acb11da8dccedd2ae4339",
+   "0x8aa0db94579fc30cfc814e1fa11b8a242309158c",
+   "0x525969290eeda000a9572432d23746606d9a562c",
+   "0x6f2c406590fac6687352202000ec478643e9f3ac",
+   "0x9334cf9e88e6a79c9d7486b017a2f8c076a34980",
+   "0xa28c0410805911acb969d6bedcb88c11fd5f66ab",
+   "0x08958a0f4e4f64e56eeb6028e177c57adf29bd4f",
+   "0x5cf1f8638d4fba056967a93c502381606ed2bad3",
+   "0x6d13ba8b267aa9795eadaca85eb2921c3290184a",
+   "0xade73b6b8d73b3e084426415e9da65c7f1b3cbd2"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 294
+   "zora": 313
   },
-  "near_sum": 1619,
-  "new_sum": 1620,
+  "near_sum": 1739,
+  "new_sum": 1740,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -781,7 +800,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 27,
+  "samples": 29,
   "words": {
    "affirm": 8,
    "all": 3,
@@ -800,7 +819,7 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 38,
+   "live": 39,
    "manifest": 4,
    "mass": 4,
    "mollop": 16,
@@ -809,8 +828,8 @@
    "our": 8,
    "pov": 5,
    "purps": 14,
-   "quant": 9,
-   "quantperp": 15,
+   "quant": 22,
+   "quantperp": 28,
    "siqi": 5,
    "spoderman": 24,
    "suchir": 5,
@@ -819,7 +838,7 @@
    "unfollowing": 4,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 37,
+   "until": 38,
    "vexbolts": 4,
    "will": 8,
    "year": 8
