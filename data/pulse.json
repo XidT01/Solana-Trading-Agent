@@ -3062,18 +3062,36 @@
    "9vRe9DLSF4NHSHHpxR2iHsSYcaHH5gL5KMPoiq4z9geq",
    "GmhML3XbL29QJ35HDx4RbZNqChq4vpz9wpNmHAepump",
    "BXZA2tESdeYuG3MuSmdc4Kba6S2WR12Zn4TwP2jrHyLM",
-   "HAXfVCrkfybaghYsD7SeKjgZQxutxFquGK3NuVF3pnYq"
+   "HAXfVCrkfybaghYsD7SeKjgZQxutxFquGK3NuVF3pnYq",
+   "4GpHbovZuhhTMcvbJG9tjfUR9VDkkjC86xfZVfq87niV",
+   "E5qyUYEiNb8GSvhyNDV1AS7JTJsjyxJNPUR2pyFsxbEX",
+   "Cc639r4cLDCJEwSp1Rd9K5QBmMN6tH58jXKQDpoC4xpb",
+   "GdT4AMD6UxieqUAUrWBRX4wkVXv84g2tXTyAFnhFpump",
+   "BFZGU9pkhKKRYFc545MWsiAriePtiU2iZFsg1PbK8aCn",
+   "Eqqve6vZD8uWkdzQ6fPYWknG1q2bEgz9Ue19ERs1pump",
+   "FmhUDK1yRvBSR3tPrZNqcVjHmcH3kQwiKTSEejQ8Srpr",
+   "5ZFqXzgtsnQgTird61vsQYxGUbv86vLtDvABdnkjv3tz",
+   "4qJ139DqXF6kqR8SApEPJTKMB4Btms2uA94LK52ztr6U",
+   "5Cr4GoDnhMcBs6rrEdSHedKThq2WYyLdAdMY6BnBQ777",
+   "CJMqWovZdBs525ZVD2YJeFXovqLjsTafaUUeCrX3QA9G",
+   "4p7VkXbCxDyWPV3kMNPmbPm4GxXxVWtRPAo94U5qwWiB",
+   "6SsmPk1Q9tpsBWzCR11Pzc7CQyjNRGE6r2SjXxE3LZDD",
+   "B9uwHVzU3F15qzPWjLDHWgzEnxj6A5jeq8dQ9RMSpump",
+   "BFwYFWB5nYrvqiA3keZXBJJ8DvBAiDMj7YJW3R5K9fLp",
+   "E2pmVs5g7AqWQvAqEGFZ2V68Qb8Mohuu1DHTPnZj8Q4n",
+   "DkF18sd4LJqkm6Mtx7vYXksR8bPZPnRgq78oJM7nFw3v",
+   "4biU4kX9KzVg3XQd4e6GF3yZqfGm9vNg5LruarmukEAY"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 137,
+   "Pump.fun": 140,
    "bags": 4,
-   "meteora_virtual_curve": 648,
+   "meteora_virtual_curve": 663,
    "pump_mayhem": 49
   },
-  "near_sum": 1859,
-  "new_sum": 1860,
+  "near_sum": 1919,
+  "new_sum": 1920,
   "runners": {
    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
     "launchpad": "Pump.fun",
@@ -3224,6 +3242,11 @@
     "launchpad": "Pump.fun",
     "peak": 246750,
     "symbol": "EIM1"
+   },
+   "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump": {
+    "launchpad": "Pump.fun",
+    "peak": 137522,
+    "symbol": "didi"
    },
    "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump": {
     "launchpad": "Pump.fun",
@@ -3396,7 +3419,7 @@
     "symbol": "Ultron"
    }
   },
-  "samples": 31,
+  "samples": 32,
   "words": {
    "affirm": 25,
    "agi": 13,
@@ -3406,12 +3429,12 @@
    "castro": 51,
    "clank": 50,
    "cuba": 12,
-   "dittmann": 17,
+   "dittmann": 18,
    "dog": 6,
    "everyone": 8,
-   "fidel": 34,
+   "fidel": 35,
    "fudel": 55,
-   "fund": 18,
+   "fund": 19,
    "gopro": 6,
    "justice": 7,
    "last": 29,
@@ -3419,25 +3442,25 @@
    "live": 24,
    "mergecraft": 7,
    "mint": 5,
-   "mollop": 30,
+   "mollop": 31,
    "near": 9,
    "nife": 8,
    "our": 25,
    "pumpfork": 5,
    "purps": 12,
-   "quant": 26,
-   "quantperp": 33,
+   "quant": 30,
+   "quantperp": 36,
    "siqi": 13,
-   "spoderman": 32,
+   "spoderman": 33,
    "suchir": 7,
+   "super": 5,
    "tangent": 7,
    "togepi": 4,
    "unrestricted": 5,
    "warcoin": 15,
    "will": 29,
    "year": 27,
-   "yeezy": 4,
-   "yzy": 4
+   "yeezy": 4
   }
  }
 }

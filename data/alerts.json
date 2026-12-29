@@ -2485,5 +2485,74 @@
   "usd": 394,
   "wallet": "0x3f8f26f0100bae7c4fb907a1366d65a8d4bc894d",
   "who": " (1 win, best 35.6x \u00b7 WR 50%)"
+ },
+ {
+  "at": "2026-12-29T07:46:46+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": "A",
+  "mcap": 115870,
+  "reject": [],
+  "score": 100,
+  "symbol": "520",
+  "token": "0xca52000000000000000000c4d7c7737f70797777",
+  "type": "buy",
+  "usd": 228,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-29T07:55:20+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 243019,
+  "reject": [],
+  "score": null,
+  "symbol": "1clawAI",
+  "token": "0x61d91cff0fc9fbbdb89f505cf8a7422bf95fdba3",
+  "type": "buy",
+  "usd": 421,
+  "wallet": "0xfae9e5a545bea1f90e715165b002150d04a28c41",
+  "who": " (1 win, best 10.5x \u00b7 WR 43%)"
+ },
+ {
+  "at": "2026-12-29T08:01:50+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 54%",
+   "snipers hold 49%"
+  ],
+  "grade": "D",
+  "mcap": 47517,
+  "reject": [
+   "bundled_54%"
+  ],
+  "score": 40,
+  "symbol": "FFE900",
+  "token": "0xca52000000000000000000adfaa75f6398127777",
+  "type": "buy",
+  "usd": 100,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-29T08:02:19+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 38110,
+  "reject": [],
+  "score": null,
+  "symbol": "\u5e01\u5b89\u9ec4",
+  "token": "0xca5200000000000000000030aff278c29ce97777",
+  "type": "buy",
+  "usd": 100,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
  }
 ]
