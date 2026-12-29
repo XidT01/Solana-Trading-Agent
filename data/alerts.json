@@ -2073,5 +2073,57 @@
   "usd": 787,
   "wallet": "0x90a5cfb0cad6cff6d4529beaecff2a0e16ac063b",
   "who": " (1 win, best 12.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-29T03:22:59+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 6032,
+  "reject": [],
+  "score": null,
+  "symbol": "Charlie",
+  "token": "BTTSJRs7kvrS1tqAJiFHdKDZ124EHHsvFyTiejZPpump",
+  "type": "buy",
+  "usd": 164,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-29T03:33:47+00:00",
+  "chain": "base",
+  "cluster": 2,
+  "flags": [],
+  "grade": null,
+  "mcap": 18190,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ENERGY",
+  "token": "0x303e669b9722a54345860c6bddb6e2e64b986c01",
+  "type": "buy",
+  "usd": 101,
+  "wallet": "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61",
+  "who": " (1 win, best 6.9x \u00b7 WR 35%)"
+ },
+ {
+  "at": "2026-12-29T03:33:47+00:00",
+  "chain": "base",
+  "cluster": 2,
+  "flags": [],
+  "grade": null,
+  "mcap": 18593,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "ENERGY",
+  "token": "0x303e669b9722a54345860c6bddb6e2e64b986c01",
+  "type": "buy",
+  "usd": 101,
+  "wallet": "0x7619c3a33c303d3d9f7e66253bd5b5cee4f67c1c",
+  "who": " (1 win, best 6.7x \u00b7 WR 31%)"
  }
 ]
