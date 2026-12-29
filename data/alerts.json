@@ -2207,5 +2207,37 @@
   "usd": 124,
   "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
   "who": " (1 win, best 13.1x \u00b7 WR 55%)"
+ },
+ {
+  "at": "2026-12-29T05:49:11+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 17619,
+  "reject": [],
+  "score": null,
+  "symbol": "VoxTerm",
+  "token": "0x0aece7f8ac5bec96022ec47d7c536032162a8ba3",
+  "type": "buy",
+  "usd": 309,
+  "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
+  "who": " (1 win, best 11.1x \u00b7 WR 42%)"
+ },
+ {
+  "at": "2026-12-29T05:53:22+00:00",
+  "chain": "base",
+  "cluster": 2,
+  "flags": [],
+  "grade": null,
+  "mcap": 33468,
+  "reject": [],
+  "score": null,
+  "symbol": "VoxTerm",
+  "token": "0x0aece7f8ac5bec96022ec47d7c536032162a8ba3",
+  "type": "buy",
+  "usd": 772,
+  "wallet": "0x2f25b929f03fe2869e752f1910e5445f8b5778da",
+  "who": " (1 win, best 35.1x \u00b7 WR 31%)"
  }
 ]
