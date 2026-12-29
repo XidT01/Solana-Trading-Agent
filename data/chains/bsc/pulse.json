@@ -384,16 +384,20 @@
    "0xede866fffde8734f8660f278ffe191bc0e777777",
    "0xef91f68d4d004fa1d26d2cb3bb5fb27807027777",
    "0xdcdada1fd4e55f191742428550a324fb3aec7777",
-   "0x0d86f0e6128c5f77cf985b464db0c861dd097777"
+   "0x0d86f0e6128c5f77cf985b464db0c861dd097777",
+   "0x7b559f754acf10b100fe117a56700aceea2b7777",
+   "0x99931b77e9379a9ee4766b95af3bca2538ce7777",
+   "0x9e791e3608951ee362c9cd6ca2113df381d67777",
+   "0x2705472014f6e348b5a87adbe14fef134f637777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 77,
+   "flap": 81,
    "fourmeme": 1
   },
-  "near_sum": 2517,
-  "new_sum": 2520,
+  "near_sum": 2637,
+  "new_sum": 2640,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -591,7 +595,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 42,
+  "samples": 44,
   "words": {
    "agent": 2,
    "asset": 1,

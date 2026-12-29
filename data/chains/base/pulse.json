@@ -885,16 +885,34 @@
    "0xfa695dcb07725acf2d89a8cf83cae2e63febcef8",
    "0xee291d5b4f5a6afde7e0117a08fda500912fee33",
    "0xa4ad6975ccadffdf354b78fefe0f448cce2c4f40",
-   "0x8948013bf4ed0c304b68d967b068cdc0c2979f80"
+   "0x8948013bf4ed0c304b68d967b068cdc0c2979f80",
+   "0x053fb3b5af1e08ab63dc787454bd15307e452d69",
+   "0xb26491400f1854454b3ec787547f7c798c01f679",
+   "0xbc16ca554d948af0dea62567fef9916ff2bf3e64",
+   "0xe7172f61add87e07879c1b9eefc8a19a91f71db6",
+   "0x8fba7ef0d5471b431c4a98119566e0f53912aa2a",
+   "0x89ddf433200e62b37a4e6e98fabeffcff53f7a0a",
+   "0x0b72267f76f768feba52db47bf87b61d9c2cc486",
+   "0x9dbbad99d29c81eb099720b4ec74d268b87cac96",
+   "0x68ce86861f77914fd2b045781bc55a9f27fd758a",
+   "0xf53233e46a8faf8488ff4a39da104c93117c4570",
+   "0x7610f633fe98b6a0e4d2e9deacc9769785645a1e",
+   "0x8ee62f3bc2e528d982e85763193d47a016902c3d",
+   "0x6242f24f22bffa209184cc3492a8fdc55e739e7e",
+   "0x7ceca4dcee7ada02d7ec8ec696e63c8ffb28a1e6",
+   "0xf75d8f230170cb89808ac1f08b989065e8f9685d",
+   "0x03fc4a12bd9dac815595396a3bec6f64c26800a0",
+   "0x2c3fa08e3346a3274b19b487a6cfc7ef8a5e488c",
+   "0xc5cc01ffc6e70e9b8ad721e437fa4c9710baa7de"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 423
+   "zora": 441
   },
-  "near_sum": 2518,
-  "new_sum": 2520,
+  "near_sum": 2638,
+  "new_sum": 2640,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -912,11 +930,12 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 42,
+  "samples": 44,
   "words": {
    "affirm": 8,
-   "anthropic": 7,
-   "backpack": 7,
+   "anthropic": 9,
+   "anthropig": 5,
+   "backpack": 9,
    "ballsack": 4,
    "cashback": 8,
    "castro": 18,
@@ -939,8 +958,8 @@
    "our": 8,
    "pov": 5,
    "purps": 14,
-   "quant": 62,
-   "quantperp": 68,
+   "quant": 66,
+   "quantperp": 72,
    "siqi": 5,
    "spoderman": 24,
    "suchir": 5,
@@ -950,7 +969,6 @@
    "unrestrict": 8,
    "unrestricted": 8,
    "until": 49,
-   "vexbolts": 4,
    "will": 8,
    "wuf": 11,
    "year": 8

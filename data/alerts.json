@@ -2701,5 +2701,53 @@
   "usd": 266,
   "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
   "who": " (1 win, best 13.1x \u00b7 WR 55%)"
+ },
+ {
+  "at": "2026-12-29T10:47:37+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": "A",
+  "mcap": 8494,
+  "reject": [],
+  "score": 100,
+  "symbol": "COURT",
+  "token": "2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump",
+  "type": "buy",
+  "usd": 206,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-29T10:51:42+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 63793,
+  "reject": [],
+  "score": null,
+  "symbol": "\u534e\u4eba\u9996\u5bcc",
+  "token": "0x8b35a2f18fb7b488a06f75c3760a40cc58e37777",
+  "type": "buy",
+  "usd": 177,
+  "wallet": "0x5b46d7518584d4b8927c821025f790a69b614531",
+  "who": " (1 win, best 13.3x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-29T11:08:44+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 6856,
+  "reject": [],
+  "score": null,
+  "symbol": "GMC",
+  "token": "0x02a574ef79e8154831eeb4d2ca27f7c5ce917777",
+  "type": "buy",
+  "usd": 267,
+  "wallet": "0x9d39274ca5183674e79788de67a2078f95649416",
+  "who": " (1 win, best 25.4x \u00b7 WR 53%)"
  }
 ]
