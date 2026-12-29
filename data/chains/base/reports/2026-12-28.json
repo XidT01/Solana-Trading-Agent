@@ -1,0 +1,927 @@
+{
+ "ai_summary": null,
+ "analyzed_by_launchpad": [
+  [
+   "clanker",
+   2
+  ],
+  [
+   "o1",
+   1
+  ],
+  [
+   "bankr",
+   1
+  ]
+ ],
+ "chain": "base",
+ "date": "2026-12-28",
+ "filters": {
+  "highlight_multiple": 10,
+  "max_entry_mcap_usd": 30000,
+  "min_multiple": 5,
+  "target_mcap_usd": 100000
+ },
+ "generated_at": "2026-12-29T04:59:56.269239+00:00",
+ "leaderboard": [
+  {
+   "avg_entry_mcap": 13538,
+   "best_multiple": 7.25,
+   "hits": 2,
+   "last_hit": "2026-11-26T17:52:14.062051+00:00",
+   "median_multiple": 6.23,
+   "tenx_hits": 0,
+   "tokens": [
+    "SVAG",
+    "BULL"
+   ],
+   "total_pnl": 1600.94,
+   "wallet": "0xb2d8c700b05437547c2eeef189e117fdf0f4442d"
+  },
+  {
+   "avg_entry_mcap": 7992,
+   "best_multiple": 35.1,
+   "hits": 1,
+   "last_hit": "2026-12-28T14:23:48.353926+00:00",
+   "median_multiple": 35.1,
+   "tenx_hits": 1,
+   "tokens": [
+    "GOOSE"
+   ],
+   "total_pnl": 7323.43,
+   "wallet": "0x2f25b929f03fe2869e752f1910e5445f8b5778da"
+  },
+  {
+   "avg_entry_mcap": 8842,
+   "best_multiple": 23.13,
+   "hits": 1,
+   "last_hit": "2026-12-28T14:23:48.353926+00:00",
+   "median_multiple": 23.13,
+   "tenx_hits": 1,
+   "tokens": [
+    "GOOSE"
+   ],
+   "total_pnl": 1589.79,
+   "wallet": "0x029c9e353b8cc4f39d7335346d2961aa863c15ba"
+  },
+  {
+   "avg_entry_mcap": 4883,
+   "best_multiple": 17.02,
+   "hits": 1,
+   "last_hit": "2026-12-28T14:23:48.353926+00:00",
+   "median_multiple": 17.02,
+   "tenx_hits": 1,
+   "tokens": [
+    "GOOSE"
+   ],
+   "total_pnl": 2297.57,
+   "wallet": "0xadeb48351d22b9a2e01bb977ceb04c797cce48c0"
+  },
+  {
+   "avg_entry_mcap": 7526,
+   "best_multiple": 16.14,
+   "hits": 1,
+   "last_hit": "2026-12-28T14:23:48.353926+00:00",
+   "median_multiple": 16.14,
+   "tenx_hits": 1,
+   "tokens": [
+    "GOOSE"
+   ],
+   "total_pnl": 1722.1,
+   "wallet": "0x46236a032136f7ea941f12aab031b1df726c7d70"
+  },
+  {
+   "avg_entry_mcap": 11983,
+   "best_multiple": 13.03,
+   "hits": 1,
+   "last_hit": "2026-11-25T21:45:25.362522+00:00",
+   "median_multiple": 13.03,
+   "tenx_hits": 1,
+   "tokens": [
+    "ROSTRUM"
+   ],
+   "total_pnl": 1165.52,
+   "wallet": "0x771f4011d146f1954df453c23f2bb18f9d3e9d3d"
+  },
+  {
+   "avg_entry_mcap": 24829,
+   "best_multiple": 12.14,
+   "hits": 1,
+   "last_hit": "2026-12-28T12:21:45.293257+00:00",
+   "median_multiple": 12.14,
+   "tenx_hits": 1,
+   "tokens": [
+    "RATTLE"
+   ],
+   "total_pnl": 311.97,
+   "wallet": "0xb52d992b81b72e216c8a6e19b6d211683168e570"
+  },
+  {
+   "avg_entry_mcap": 16223,
+   "best_multiple": 11.06,
+   "hits": 1,
+   "last_hit": "2026-12-28T12:21:45.293257+00:00",
+   "median_multiple": 11.06,
+   "tenx_hits": 1,
+   "tokens": [
+    "RATTLE"
+   ],
+   "total_pnl": 2139.09,
+   "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97"
+  },
+  {
+   "avg_entry_mcap": 14730,
+   "best_multiple": 10.79,
+   "hits": 1,
+   "last_hit": "2026-11-26T01:33:59.284779+00:00",
+   "median_multiple": 10.79,
+   "tenx_hits": 1,
+   "tokens": [
+    "AGI"
+   ],
+   "total_pnl": 1600.76,
+   "wallet": "0xa6b37b6450a8d73a13097bb1cc2c450dddc76957"
+  },
+  {
+   "avg_entry_mcap": 8214,
+   "best_multiple": 10.51,
+   "hits": 1,
+   "last_hit": "2026-11-17T18:49:15.283275+00:00",
+   "median_multiple": 10.51,
+   "tenx_hits": 1,
+   "tokens": [
+    "BASE"
+   ],
+   "total_pnl": 1513.03,
+   "wallet": "0xfae9e5a545bea1f90e715165b002150d04a28c41"
+  },
+  {
+   "avg_entry_mcap": 5720,
+   "best_multiple": 10.48,
+   "hits": 1,
+   "last_hit": "2026-11-17T18:49:15.283275+00:00",
+   "median_multiple": 10.48,
+   "tenx_hits": 1,
+   "tokens": [
+    "BASE"
+   ],
+   "total_pnl": 2849.17,
+   "wallet": "0x2f268190f9c97b14f3c81842c5daf10e694dee69"
+  },
+  {
+   "avg_entry_mcap": 13128,
+   "best_multiple": 10.15,
+   "hits": 1,
+   "last_hit": "2026-11-25T21:45:25.362522+00:00",
+   "median_multiple": 10.15,
+   "tenx_hits": 1,
+   "tokens": [
+    "ROSTRUM"
+   ],
+   "total_pnl": 1576.53,
+   "wallet": "0x0019d8d3772380234d6c727ea144475d0de3b4d5"
+  },
+  {
+   "avg_entry_mcap": 16524,
+   "best_multiple": 9.45,
+   "hits": 1,
+   "last_hit": "2026-11-25T21:45:25.362522+00:00",
+   "median_multiple": 9.45,
+   "tenx_hits": 0,
+   "tokens": [
+    "ROSTRUM"
+   ],
+   "total_pnl": 1218.17,
+   "wallet": "0x0efa149b5b064e869ba0fd145ebe76e71b708e83"
+  },
+  {
+   "avg_entry_mcap": 10593,
+   "best_multiple": 8.49,
+   "hits": 1,
+   "last_hit": "2026-11-17T18:49:15.283275+00:00",
+   "median_multiple": 8.49,
+   "tenx_hits": 0,
+   "tokens": [
+    "BASE"
+   ],
+   "total_pnl": 1465.12,
+   "wallet": "0xdb5c8b2ea50d9c49b84a58e5abe523109d4d167f"
+  },
+  {
+   "avg_entry_mcap": 10890,
+   "best_multiple": 8.25,
+   "hits": 1,
+   "last_hit": "2026-11-17T18:49:15.283275+00:00",
+   "median_multiple": 8.25,
+   "tenx_hits": 0,
+   "tokens": [
+    "BASE"
+   ],
+   "total_pnl": 1385.92,
+   "wallet": "0x31903817736130538a8805ff9dcdea22a6c7ef79"
+  },
+  {
+   "avg_entry_mcap": 11620,
+   "best_multiple": 7.79,
+   "hits": 1,
+   "last_hit": "2026-12-28T14:23:48.353926+00:00",
+   "median_multiple": 7.79,
+   "tenx_hits": 0,
+   "tokens": [
+    "GOOSE"
+   ],
+   "total_pnl": 974.16,
+   "wallet": "0x8e507d9d796b5533d732d07f9e84e5203473276b"
+  },
+  {
+   "avg_entry_mcap": 11723,
+   "best_multiple": 7.76,
+   "hits": 1,
+   "last_hit": "2026-11-26T01:33:59.284779+00:00",
+   "median_multiple": 7.76,
+   "tenx_hits": 0,
+   "tokens": [
+    "AGI"
+   ],
+   "total_pnl": 1443.17,
+   "wallet": "0x1b3a58c13723fd200258cd2b4bd2708df0cd5b46"
+  },
+  {
+   "avg_entry_mcap": 11723,
+   "best_multiple": 7.76,
+   "hits": 1,
+   "last_hit": "2026-11-26T01:33:59.284779+00:00",
+   "median_multiple": 7.76,
+   "tenx_hits": 0,
+   "tokens": [
+    "AGI"
+   ],
+   "total_pnl": 1374.8,
+   "wallet": "0x48138f98cbd6e958a9606075db045a8dba682d59"
+  },
+  {
+   "avg_entry_mcap": 11723,
+   "best_multiple": 7.76,
+   "hits": 1,
+   "last_hit": "2026-11-26T01:33:59.284779+00:00",
+   "median_multiple": 7.76,
+   "tenx_hits": 0,
+   "tokens": [
+    "AGI"
+   ],
+   "total_pnl": 1311.17,
+   "wallet": "0xef0d517024eed7c8d46dcbd7d9431447feea1d87"
+  },
+  {
+   "avg_entry_mcap": 10211,
+   "best_multiple": 7.75,
+   "hits": 1,
+   "last_hit": "2026-11-26T01:33:59.284779+00:00",
+   "median_multiple": 7.75,
+   "tenx_hits": 0,
+   "tokens": [
+    "AGI"
+   ],
+   "total_pnl": 210.11,
+   "wallet": "0x11bd2dda6444f9992645df287c8e773434c974d3"
+  },
+  {
+   "avg_entry_mcap": 4566,
+   "best_multiple": 7.63,
+   "hits": 1,
+   "last_hit": "2026-12-28T14:23:48.353926+00:00",
+   "median_multiple": 7.63,
+   "tenx_hits": 0,
+   "tokens": [
+    "GOOSE"
+   ],
+   "total_pnl": 948.53,
+   "wallet": "0x6185fc6eae9fa9b6df07b75f792f5431206e396d"
+  },
+  {
+   "avg_entry_mcap": 6396,
+   "best_multiple": 7.63,
+   "hits": 1,
+   "last_hit": "2026-11-12T19:19:27.532345+00:00",
+   "median_multiple": 7.63,
+   "tenx_hits": 0,
+   "tokens": [
+    "PENNY"
+   ],
+   "total_pnl": 2042.44,
+   "wallet": "0x9295321db9fce6d1fcf33b84ea41d440e4b9659b"
+  },
+  {
+   "avg_entry_mcap": 7244,
+   "best_multiple": 7.54,
+   "hits": 1,
+   "last_hit": "2026-11-12T19:19:27.532345+00:00",
+   "median_multiple": 7.54,
+   "tenx_hits": 0,
+   "tokens": [
+    "PENNY"
+   ],
+   "total_pnl": 368.98,
+   "wallet": "0x82efd7b96e36688b391f25a1a2de38469bbc2420"
+  },
+  {
+   "avg_entry_mcap": 4323,
+   "best_multiple": 7.43,
+   "hits": 1,
+   "last_hit": "2026-11-12T19:19:27.532345+00:00",
+   "median_multiple": 7.43,
+   "tenx_hits": 0,
+   "tokens": [
+    "PENNY"
+   ],
+   "total_pnl": 1700.47,
+   "wallet": "0xce04388107acbea0a7d108bdc2ca3360bb797431"
+  },
+  {
+   "avg_entry_mcap": 14638,
+   "best_multiple": 7.33,
+   "hits": 1,
+   "last_hit": "2026-11-25T21:45:25.362522+00:00",
+   "median_multiple": 7.33,
+   "tenx_hits": 0,
+   "tokens": [
+    "ROSTRUM"
+   ],
+   "total_pnl": 92.62,
+   "wallet": "0x34e836abdbbafc4da915b38a3c69b1585e006558"
+  }
+ ],
+ "new_wallets": [
+  {
+   "avg_entry_mcap": 7992,
+   "first_buy_time": 1797898940,
+   "first_entry_mcap": 7992,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x4e76380789d9c25081005342b4be1735d6b00728",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 35.1,
+   "n_trades": 26,
+   "origin": "o1",
+   "pnl_usd": 7323.43,
+   "qualified": true,
+   "realised_multiple": 35.1,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "10x+",
+   "total_multiple": 35.1,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 218.24,
+   "usd_out": 7660.25,
+   "wallet": "0x2f25b929f03fe2869e752f1910e5445f8b5778da",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 8842,
+   "first_buy_time": 1797898940,
+   "first_entry_mcap": 8842,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 23.13,
+   "n_trades": 27,
+   "origin": "o1",
+   "pnl_usd": 1589.79,
+   "qualified": true,
+   "realised_multiple": 23.13,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "10x+",
+   "total_multiple": 23.13,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 72.75,
+   "usd_out": 1682.82,
+   "wallet": "0x029c9e353b8cc4f39d7335346d2961aa863c15ba",
+   "wallet_tags": [
+    "fresh_wallet"
+   ]
+  },
+  {
+   "avg_entry_mcap": 4883,
+   "first_buy_time": 1797898740,
+   "first_entry_mcap": 4883,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 17.02,
+   "n_trades": 16,
+   "origin": "o1",
+   "pnl_usd": 2297.57,
+   "qualified": true,
+   "realised_multiple": 17.02,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "10x+",
+   "total_multiple": 17.02,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 145.31,
+   "usd_out": 2473.16,
+   "wallet": "0xadeb48351d22b9a2e01bb977ceb04c797cce48c0",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 7526,
+   "first_buy_time": 1797898934,
+   "first_entry_mcap": 7526,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x3807771db053dae9ead980692b6ef85c9c10f0bd",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 16.14,
+   "n_trades": 17,
+   "origin": "o1",
+   "pnl_usd": 1722.1,
+   "qualified": true,
+   "realised_multiple": 16.14,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "10x+",
+   "total_multiple": 16.14,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 116.39,
+   "usd_out": 1878.37,
+   "wallet": "0x46236a032136f7ea941f12aab031b1df726c7d70",
+   "wallet_tags": [
+    "gmgn"
+   ]
+  },
+  {
+   "avg_entry_mcap": 24829,
+   "first_buy_time": 1797873517,
+   "first_entry_mcap": 24829,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": "0x39591e7c099a379fd7b349ebfecaeef439c40454",
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 12.14,
+   "n_trades": 3,
+   "origin": "clanker",
+   "pnl_usd": 311.97,
+   "qualified": true,
+   "realised_multiple": 12.14,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "RATTLE",
+   "tier": "10x+",
+   "total_multiple": 12.14,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 28.72,
+   "usd_out": 348.73,
+   "wallet": "0xb52d992b81b72e216c8a6e19b6d211683168e570",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 16223,
+   "first_buy_time": 1797872930,
+   "first_entry_mcap": 16223,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": "0x70acc72c048678f6f006af8b194a6102c490bc40",
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 11.06,
+   "n_trades": 10,
+   "origin": "clanker",
+   "pnl_usd": 2139.09,
+   "qualified": true,
+   "realised_multiple": 11.06,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "RATTLE",
+   "tier": "10x+",
+   "total_multiple": 11.06,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 216.69,
+   "usd_out": 2396.61,
+   "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
+   "wallet_tags": [
+    "gmgn"
+   ]
+  },
+  {
+   "avg_entry_mcap": 11620,
+   "first_buy_time": 1797898948,
+   "first_entry_mcap": 11620,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x1824678a47df3523dabbc30ff326a28cc5c716c0",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 7.79,
+   "n_trades": 10,
+   "origin": "o1",
+   "pnl_usd": 974.16,
+   "qualified": true,
+   "realised_multiple": 7.79,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 7.79,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 145.49,
+   "usd_out": 1132.63,
+   "wallet": "0x8e507d9d796b5533d732d07f9e84e5203473276b",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 4566,
+   "first_buy_time": 1797898740,
+   "first_entry_mcap": 4566,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 7.63,
+   "n_trades": 8,
+   "origin": "o1",
+   "pnl_usd": 948.53,
+   "qualified": true,
+   "realised_multiple": 7.63,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 7.63,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 145.31,
+   "usd_out": 1108.44,
+   "wallet": "0x6185fc6eae9fa9b6df07b75f792f5431206e396d",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 11415,
+   "first_buy_time": 1797872706,
+   "first_entry_mcap": 11415,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": "0xb0c2cc4152edd5a2c70a6a38c83fb4ab6d6dffef",
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 7.07,
+   "n_trades": 14,
+   "origin": "clanker",
+   "pnl_usd": 1530.31,
+   "qualified": true,
+   "realised_multiple": 7.07,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "RATTLE",
+   "tier": "5x+",
+   "total_multiple": 7.07,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 258.44,
+   "usd_out": 1826.16,
+   "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 9409,
+   "first_buy_time": 1798036719,
+   "first_entry_mcap": 9409,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x8c826f795466e39acbff1bb4eeeb759609377ba1",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 6.92,
+   "n_trades": 19,
+   "origin": "o1",
+   "pnl_usd": 1104.33,
+   "qualified": true,
+   "realised_multiple": 6.92,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 6.92,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 189.36,
+   "usd_out": 1310.88,
+   "wallet": "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 9758,
+   "first_buy_time": 1798036719,
+   "first_entry_mcap": 9758,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 6.68,
+   "n_trades": 19,
+   "origin": "o1",
+   "pnl_usd": 1059.21,
+   "qualified": true,
+   "realised_multiple": 6.68,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 6.68,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 189.36,
+   "usd_out": 1265.27,
+   "wallet": "0x7619c3a33c303d3d9f7e66253bd5b5cee4f67c1c",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 10096,
+   "first_buy_time": 1798036719,
+   "first_entry_mcap": 10096,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x23542daf5cfaab29e677702dc844b4544195b073",
+   "funder_name": "88888BTC",
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 6.51,
+   "n_trades": 19,
+   "origin": "o1",
+   "pnl_usd": 947.25,
+   "qualified": true,
+   "realised_multiple": 6.51,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 6.51,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 174.79,
+   "usd_out": 1137.36,
+   "wallet": "0x9854c4b161e2576a05451a89031f4653b43bc2f2",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 29625,
+   "first_buy_time": 1797874474,
+   "first_entry_mcap": 29625,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": null,
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 6.51,
+   "n_trades": 2,
+   "origin": "clanker",
+   "pnl_usd": 527.7,
+   "qualified": true,
+   "realised_multiple": 6.51,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "RATTLE",
+   "tier": "5x+",
+   "total_multiple": 6.51,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 97.82,
+   "usd_out": 636.67,
+   "wallet": "0xf38add43166adfdaf9fc0714c560a131c879d6e0",
+   "wallet_tags": [
+    "fomo"
+   ]
+  },
+  {
+   "avg_entry_mcap": 18664,
+   "first_buy_time": 1797872988,
+   "first_entry_mcap": 18664,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": "0xbaed383ede0e5d9d72430661f3285daa77e9439f",
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 6.18,
+   "n_trades": 16,
+   "origin": "clanker",
+   "pnl_usd": 1089.76,
+   "qualified": true,
+   "realised_multiple": 6.18,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "RATTLE",
+   "tier": "5x+",
+   "total_multiple": 6.18,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 215.91,
+   "usd_out": 1334.18,
+   "wallet": "0x08b3f1208a7d5f03304f769bbda7f82bdfdd8645",
+   "wallet_tags": [
+    "fomo"
+   ]
+  },
+  {
+   "avg_entry_mcap": 27418,
+   "first_buy_time": 1797875218,
+   "first_entry_mcap": 27418,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": "0x2fc617e933a52713247ce25730f6695920b3befe",
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 6.01,
+   "n_trades": 21,
+   "origin": "clanker",
+   "pnl_usd": 421.23,
+   "qualified": true,
+   "realised_multiple": 6.01,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "RATTLE",
+   "tier": "5x+",
+   "total_multiple": 6.01,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 86.25,
+   "usd_out": 518.64,
+   "wallet": "0x18490fc1e48a8c2a917b340fca8ddef5af0dd0fa",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 5103,
+   "first_buy_time": 1797898757,
+   "first_entry_mcap": 5103,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x1d253c2dbaef8c780021e8f11e50f02a18297a63",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 5.79,
+   "n_trades": 8,
+   "origin": "o1",
+   "pnl_usd": 1717.43,
+   "qualified": true,
+   "realised_multiple": 5.79,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 5.79,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 363.48,
+   "usd_out": 2105.79,
+   "wallet": "0xb0e379de25d1e7a4b09178f5fd521f6f00f6da10",
+   "wallet_tags": []
+  },
+  {
+   "avg_entry_mcap": 19958,
+   "first_buy_time": 1797872939,
+   "first_entry_mcap": 19958,
+   "found_at": "2026-12-28T12:21:45.293257+00:00",
+   "funder": "0x4f1f5c4073b98d4b8ed54243c2a28885ef65903d",
+   "funder_name": null,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "multiple": 5.34,
+   "n_trades": 134,
+   "origin": "clanker",
+   "pnl_usd": 303.82,
+   "qualified": true,
+   "realised_multiple": 5.34,
+   "source": "gmgn",
+   "still_holding_pct": 5.8,
+   "symbol": "RATTLE",
+   "tier": "5x+",
+   "total_multiple": 5.39,
+   "transferred_out": false,
+   "unrealised_usd": 3.49,
+   "usd_in": 72.2,
+   "usd_out": 385.72,
+   "wallet": "0x981eadd847cc0ae26d663c2705918adc2ae3358c",
+   "wallet_tags": [
+    "gmgn"
+   ]
+  },
+  {
+   "avg_entry_mcap": 27574,
+   "first_buy_time": 1797899019,
+   "first_entry_mcap": 27574,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": "0x1b33f420f0fb5dddd912e192d5e7bc4f886d1ccb",
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 5.27,
+   "n_trades": 25,
+   "origin": "o1",
+   "pnl_usd": 2413.34,
+   "qualified": true,
+   "realised_multiple": 5.27,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 5.27,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 582.17,
+   "usd_out": 3068.59,
+   "wallet": "0xdadca49e762abb5c904223d73388eb9dcceba21c",
+   "wallet_tags": [
+    "gmgn"
+   ]
+  },
+  {
+   "avg_entry_mcap": 27993,
+   "first_buy_time": 1797899043,
+   "first_entry_mcap": 27993,
+   "found_at": "2026-12-28T14:23:48.353926+00:00",
+   "funder": null,
+   "funder_name": null,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "multiple": 5.01,
+   "n_trades": 5,
+   "origin": "o1",
+   "pnl_usd": 1213.91,
+   "qualified": true,
+   "realised_multiple": 5.01,
+   "source": "gmgn",
+   "still_holding_pct": 0.0,
+   "symbol": "GOOSE",
+   "tier": "5x+",
+   "total_multiple": 5.01,
+   "transferred_out": false,
+   "unrealised_usd": 0.0,
+   "usd_in": 307.07,
+   "usd_out": 1539.54,
+   "wallet": "0xde3f3a325c9c82c3cdae8103e00e6cad4b623a71",
+   "wallet_tags": []
+  }
+ ],
+ "passed_tokens": [
+  {
+   "early_buyers_checked": 100,
+   "liquidity_usd": 23683,
+   "mcap_usd": 62165,
+   "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
+   "origin": "clanker",
+   "symbol": "STAFFA",
+   "url": "https://gmgn.ai/base/token/0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
+   "wallets_found": 0
+  },
+  {
+   "early_buyers_checked": 100,
+   "liquidity_usd": 4149,
+   "mcap_usd": 9994,
+   "mint": "0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "origin": "o1",
+   "symbol": "GOOSE",
+   "url": "https://gmgn.ai/base/token/0xb1581a3a4e8c415f0171c0dd880106cc73ebaa01",
+   "wallets_found": 12
+  },
+  {
+   "early_buyers_checked": 100,
+   "liquidity_usd": 72966,
+   "mcap_usd": 208249,
+   "mint": "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3",
+   "origin": "bankr",
+   "symbol": "NEWEDEN",
+   "url": "https://gmgn.ai/base/token/0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3",
+   "wallets_found": 0
+  },
+  {
+   "early_buyers_checked": 100,
+   "liquidity_usd": 8801,
+   "mcap_usd": 17600,
+   "mint": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "origin": "clanker",
+   "symbol": "RATTLE",
+   "url": "https://gmgn.ai/base/token/0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+   "wallets_found": 7
+  }
+ ],
+ "pnl_unit": "USD",
+ "rejection_reasons": [
+  [
+   "launchpad_quadra",
+   3
+  ],
+  [
+   "spike_peak_only_$59K",
+   1
+  ]
+ ],
+ "stats": {
+  "analyzed": 4,
+  "discovered": 14354,
+  "rejected": 4,
+  "runs": 46,
+  "skipped": 0,
+  "tokens_checked": 8,
+  "wallets_10x": 6,
+  "wallets_found": 19
+ }
+}
