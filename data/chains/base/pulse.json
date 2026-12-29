@@ -686,15 +686,30 @@
    "0xcba68141e11c946d14fff4c64566857c1a76a970",
    "0x81f8801658264dcf98129459ad5799774e3ae1b9",
    "0x659662b87376fb64b6294b38adc22c9344ebffc6",
-   "0x34c59596fda8be387258641574b347690907c2df"
+   "0x34c59596fda8be387258641574b347690907c2df",
+   "0xf9fda6d859e6939b258a067d29e01975cd938751",
+   "0x1855be267e4dc0c07933bcd4d529f8dccc4136e3",
+   "0x61bfcc158a45e6f425a15e93ff0306f47b49aef3",
+   "0x93e6d99e3aa42c3a29492091d8fe69da1cbd900c",
+   "0x9162ef6ebf8f86c4a7ffffc6d641828744c5fd9f",
+   "0x9ac028ded104ceace4cced1f6987d3bec94a8044",
+   "0x88298c4dffcf2d72ff1fdc559234aa18f1bdeaa5",
+   "0x65411db3b718da79c3686b71e6bdd744835c9ae6",
+   "0xe8df6dc677c1d151f8138c1c796959ef44189b5f",
+   "0xe011711e5ebb4be80c2f0042453751804eddbd1f",
+   "0xda050ca67dcfa3697a1720e257a5d5cc9293ea6a",
+   "0x6f7a68b28e0b0259f9fd7f645d86b43d46f7c2dd",
+   "0x35a7ed9a8ad0cb50c4c39248db1595dec1e09549",
+   "0x2e6183cf480566920b918bdc80f1637ea51a34d3",
+   "0x146e1761653e5d75abace57c5f9fc2148441c5f4"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 225
+   "zora": 240
   },
-  "near_sum": 1140,
-  "new_sum": 1140,
+  "near_sum": 1260,
+  "new_sum": 1260,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -712,7 +727,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 19,
+  "samples": 21,
   "words": {
    "affirm": 8,
    "all": 3,
@@ -722,7 +737,7 @@
    "castro": 17,
    "clank": 12,
    "eden": 2,
-   "fidel": 8,
+   "fidel": 17,
    "fudel": 17,
    "goat": 3,
    "gopro": 5,
@@ -731,7 +746,7 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 28,
+   "live": 32,
    "livi": 3,
    "manifest": 4,
    "mass": 4,
@@ -742,7 +757,7 @@
    "pov": 5,
    "purps": 14,
    "siqi": 5,
-   "spoderman": 8,
+   "spoderman": 17,
    "suchir": 5,
    "togepi": 4,
    "tokens": 3,
@@ -750,7 +765,7 @@
    "unfollowing": 4,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 27,
+   "until": 31,
    "vexbolts": 4,
    "will": 8,
    "year": 8
