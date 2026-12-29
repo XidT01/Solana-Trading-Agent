@@ -3026,5 +3026,23 @@
   "usd": 149,
   "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
   "who": " (1 win, best 7.1x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-29T16:26:12+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5036,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "BEC",
+  "token": "0xcb581837f674758345f07f21f85e09a889652701",
+  "type": "buy",
+  "usd": 176,
+  "wallet": "0xfae9e5a545bea1f90e715165b002150d04a28c41",
+  "who": " (1 win, best 10.5x \u00b7 WR 43%)"
  }
 ]

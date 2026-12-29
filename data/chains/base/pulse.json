@@ -1040,16 +1040,36 @@
    "0x9643485abbb011b72b53f95dd8a6be795549ad0e",
    "0xbe243f45cd908a4833869db67c69425671864134",
    "0x909c29df2da54d79ac2002409f406462303d2700",
-   "0x6664e69c71c3ad490b49c0015456eab2f326c8f2"
+   "0x6664e69c71c3ad490b49c0015456eab2f326c8f2",
+   "0x9c65e3100b470867c1166e3e23fc66ce9efd70c4",
+   "0x77659178ba1d3b1298823a556ac7e210cb53aa33",
+   "0x056f8421e02f530f58096b0c028ff607cabfe7ea",
+   "0x071cc96edf959634d1d91105eb85808566094e70",
+   "0x9da4985d67e1d705f37584a988e326ad476afc1f",
+   "0x1f9009a234d64353d3b8a0cc1efaaf3c16076405",
+   "0x74146b7c08e040f48446d585d12e3d857586db00",
+   "0xdb5a09bf1a3a4601ae62061383f9f0d09ee8ddb6",
+   "0x585c6b7bd505afa1f3a263eaf47c47e7dda9b09c",
+   "0xece83763a7614d44677a315e54ae5eb640f2cacb",
+   "0x051f584a36f8659fb209d91a88160606a0125884",
+   "0x714e060152201d038a0d0fa8ad6c740c1a747512",
+   "0xa66b7eabdbca171c8eb6255d4e59f2358ea8dbce",
+   "0x7ef73dd550cb1a102916f72acf3c6b5c43595929",
+   "0xa522b950fc25e1c0126c3fb57afc2404fc00db82",
+   "0x1a398724f79a4f0167b307ac73160f4f75fb608b",
+   "0x6f5b36461b143ada290d3054dff0ff4e200a8697",
+   "0x71f794bf641c39f03ddff7098300dbbd0a250345",
+   "0x846f0fcd316955fa7ac8af0e7216c91dc2c41efa",
+   "0x4204a244ba882281629ec8a93893581141dd9986"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 578
+   "zora": 598
   },
-  "near_sum": 3838,
-  "new_sum": 3840,
+  "near_sum": 3958,
+  "new_sum": 3960,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1067,7 +1087,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 64,
+  "samples": 66,
   "words": {
    "affirm": 8,
    "anthropic": 10,
@@ -1088,10 +1108,10 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 62,
+   "live": 65,
    "max": 10,
    "maximus": 8,
-   "mollop": 16,
+   "mollop": 19,
    "noggin": 6,
    "our": 8,
    "pontifex": 8,
@@ -1105,7 +1125,7 @@
    "suchir": 5,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 62,
+   "until": 65,
    "will": 8,
    "wuf": 11,
    "year": 8

@@ -400,16 +400,17 @@
    "0x58eed21d733b81d639b773fc67e7a65571927777",
    "0xd7407310389650d86538ae3a1fe01349d4794444",
    "0x94a0f347e1f7cdc6e4b33a637fcbe11f42327777",
-   "0xdd6c05a0d257caa50911777072076f74341b7777"
+   "0xdd6c05a0d257caa50911777072076f74341b7777",
+   "0x1535cae3191d80a7684e12c590e30bfbd86a7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 92,
+   "flap": 93,
    "fourmeme": 2
   },
-  "near_sum": 3835,
-  "new_sum": 3840,
+  "near_sum": 3955,
+  "new_sum": 3960,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -465,6 +466,11 @@
     "launchpad": "flap",
     "peak": 434607,
     "symbol": "\u7267\u7f8a\u4eba"
+   },
+   "0x5dfd63503ebef541096715b9f0fa6021f8877777": {
+    "launchpad": "flap",
+    "peak": 484027,
+    "symbol": "Max"
    },
    "0x70e07d1f3b4b88c991d8a5825e99a9d17cac7777": {
     "launchpad": "flap",
@@ -627,7 +633,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 64,
+  "samples": 66,
   "words": {
    "agent": 2,
    "asset": 1,
@@ -646,28 +652,28 @@
    "cstock": 2,
    "cuba": 3,
    "daughter": 2,
+   "dog": 2,
    "dollar": 2,
    "donor": 2,
    "dragonfly": 1,
    "effect": 1,
    "gmc": 2,
    "heart": 2,
-   "herd": 1,
    "kuzuzangpo": 2,
    "lake": 2,
-   "live": 1,
-   "moon": 1,
+   "leo": 2,
+   "max": 2,
    "nora": 2,
-   "packs": 1,
    "popcz": 2,
+   "pope": 2,
    "pqa": 2,
    "pqagents": 2,
    "quantum": 2,
-   "shadow": 1,
    "sheep": 7,
    "space": 2,
    "ter": 2,
    "usdx": 2,
+   "xiv": 2,
    "zkore": 2
   }
  }
