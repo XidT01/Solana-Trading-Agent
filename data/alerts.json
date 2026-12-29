@@ -3144,5 +3144,26 @@
   "usd": 394,
   "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
   "who": " (1 win, best 12.2x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-29T17:43:13+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 41%",
+   "X account launched 1250 coins"
+  ],
+  "grade": "D",
+  "mcap": 344980,
+  "reject": [
+   "bundled_41%"
+  ],
+  "score": 40,
+  "symbol": "2028",
+  "token": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+  "type": "buy",
+  "usd": 200,
+  "wallet": "AkCckJHuEpcRoW2vFGXNd5m3HcdAkUHsoHcd8oivsTa1",
+  "who": " (1 win, best 23.1x \u00b7 WR 31%)"
  }
 ]

@@ -1099,16 +1099,31 @@
    "0x46a5a9e8b8818b9aefaa1990e0f2f26ae4c84892",
    "0x66bdb97f81fbc61786da770c261d5a7af4ab8303",
    "0x2294b2267342bfded14e80856b217163733e6b16",
-   "0x0f9007ced169e149eac6423536944e2ae98e838b"
+   "0x0f9007ced169e149eac6423536944e2ae98e838b",
+   "0x9fa4e9be6291620ea86c7571c85052d30eff1731",
+   "0x94c4b808c3e9c22a2f7de902c96491078d63e600",
+   "0x6998024ca382bd7504751c8c6690f4b58152ca06",
+   "0xda91aaf7c1df89d5582e5cb248535e7486e05dac",
+   "0x093528c1b4348c48a454ae750c1b02d262b12b3e",
+   "0x416caffd26df68d67752c08d76fc8e96b155c4dd",
+   "0xc1f247a99beeb7ddeb40597ff5224ebcede1609b",
+   "0x394d8b290e97e3d6e879bd5f0b95f80fc562d72b",
+   "0x69e83956dbc7fb4d127b78d36a08b4500a61c1c2",
+   "0xeff506c01049f82c3ce37f99e7c0651c760356dc",
+   "0xfdb9b51aab9ecdb698a3338fcab42f932f5400b8",
+   "0xb32ada59032484475d04d58ed039b15c37ece9a4",
+   "0x688158136f6ed466570a787cb5bc71eea27b59a9",
+   "0xb7445e21bb4226d48154175200645b35530216b9",
+   "0xe21ecbddb990745d9da3cb27c1ca08751092ed8a"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 637
+   "zora": 652
   },
-  "near_sum": 4197,
-  "new_sum": 4200,
+  "near_sum": 4317,
+  "new_sum": 4320,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1126,7 +1141,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 70,
+  "samples": 72,
   "words": {
    "affirm": 8,
    "anthropic": 10,
@@ -1135,11 +1150,11 @@
    "blood": 10,
    "bsol": 10,
    "cashback": 8,
-   "castro": 18,
+   "castro": 19,
    "clank": 12,
    "dittmann": 11,
    "fidel": 24,
-   "fudel": 18,
+   "fudel": 19,
    "fund": 12,
    "gln": 10,
    "gopro": 5,
@@ -1147,8 +1162,8 @@
    "justice": 5,
    "last": 9,
    "like": 5,
-   "live": 88,
-   "max": 10,
+   "live": 92,
+   "max": 11,
    "maximus": 8,
    "mollop": 19,
    "noggin": 6,
@@ -1164,7 +1179,7 @@
    "suchir": 5,
    "unrestrict": 8,
    "unrestricted": 8,
-   "until": 88,
+   "until": 92,
    "will": 8,
    "wuf": 11,
    "year": 8
