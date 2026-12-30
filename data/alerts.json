@@ -3978,5 +3978,40 @@
   "usd": 270,
   "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
   "who": " (1 win, best 13.1x \u00b7 WR 48%)"
+ },
+ {
+  "at": "2026-12-30T07:11:02+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 10757,
+  "reject": [],
+  "score": null,
+  "symbol": "\u706b\u7f8a",
+  "token": "0xca52000000000000000000bdbeda955094ff7777",
+  "type": "buy",
+  "usd": 135,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 26.4x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T07:17:41+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 30%",
+   "X account launched 11 coins"
+  ],
+  "grade": "A",
+  "mcap": 139136,
+  "reject": [],
+  "score": 93,
+  "symbol": "BLOOD",
+  "token": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
+  "type": "buy",
+  "usd": 1485,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
  }
 ]

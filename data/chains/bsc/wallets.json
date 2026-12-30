@@ -1417,21 +1417,21 @@
     "funder": "0x9b594898e9441aabc7f97f02d5bd76b165732ed5",
     "funder_name": null,
     "mint": "0xca520000000000000000005e14e02907bd097777",
-    "multiple": 6.61,
-    "n_trades": 6,
+    "multiple": 12.73,
+    "n_trades": 9,
     "origin": "flap_pve",
-    "pnl_usd": 232.51,
+    "pnl_usd": 458.11,
     "qualified": true,
-    "realised_multiple": 6.61,
+    "realised_multiple": 12.73,
     "source": "gmgn",
-    "still_holding_pct": 33.9,
+    "still_holding_pct": 0.0,
     "symbol": "SUMMER",
-    "tier": "5x+",
-    "total_multiple": 13.78,
+    "tier": "10x+",
+    "total_multiple": 12.73,
     "transferred_out": false,
-    "unrealised_usd": 281.08,
+    "unrealised_usd": 0.0,
     "usd_in": 39.22,
-    "usd_out": 259.41,
+    "usd_out": 499.09,
     "wallet": "0x303ee46f2905fd47368dfd41ab2f0cd983dda9f4",
     "wallet_tags": []
    }
@@ -3897,6 +3897,38 @@
    }
   ]
  },
+ "0x777e9775cb70c6712f07a6c7ddc614dc3caecd3d": {
+  "hits": [
+   {
+    "avg_entry_mcap": 17297,
+    "first_buy_time": 1798592603,
+    "first_entry_mcap": 17297,
+    "found_at": "2026-12-30T07:30:33.261365+00:00",
+    "funder": "0x1fbe2acee135d991592f167ac371f3dd893a508b",
+    "funder_name": "Binance: Hot Wallet 19",
+    "mint": "0xca520000000000000000005e14e02907bd097777",
+    "multiple": 6.73,
+    "n_trades": 17,
+    "origin": "flap_pve",
+    "pnl_usd": 1236.85,
+    "qualified": true,
+    "realised_multiple": 6.73,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SUMMER",
+    "tier": "5x+",
+    "total_multiple": 6.73,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 219.34,
+    "usd_out": 1477.09,
+    "wallet": "0x777e9775cb70c6712f07a6c7ddc614dc3caecd3d",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x77acf662bee27cc850ea1a2b759332fbcc91c2da": {
   "hits": [
    {
@@ -4257,21 +4289,21 @@
     "funder": "0x40207fdaa6015a765e5be0a7571823f11173eed5",
     "funder_name": null,
     "mint": "0xca520000000000000000005e14e02907bd097777",
-    "multiple": 6.47,
-    "n_trades": 6,
+    "multiple": 12.54,
+    "n_trades": 9,
     "origin": "flap_pve",
-    "pnl_usd": 226.8,
+    "pnl_usd": 450.87,
     "qualified": true,
-    "realised_multiple": 6.47,
+    "realised_multiple": 12.54,
     "source": "gmgn",
-    "still_holding_pct": 33.9,
+    "still_holding_pct": 0.0,
     "symbol": "SUMMER",
-    "tier": "5x+",
-    "total_multiple": 13.56,
+    "tier": "10x+",
+    "total_multiple": 12.54,
     "transferred_out": false,
-    "unrealised_usd": 278.12,
+    "unrealised_usd": 0.0,
     "usd_in": 39.22,
-    "usd_out": 253.68,
+    "usd_out": 491.82,
     "wallet": "0x849d61086fa7b8c8874dcc31f5b951faa0869788",
     "wallet_tags": []
    }
@@ -5368,6 +5400,32 @@
     "usd_out": 501.38,
     "wallet": "0xa8b3249012614c85d5e99961ab44418e224c8fff",
     "wallet_tags": []
+   },
+   {
+    "avg_entry_mcap": 13353,
+    "first_buy_time": 1798612274,
+    "first_entry_mcap": 13353,
+    "found_at": "2026-12-30T07:30:33.261365+00:00",
+    "funder": "0x16bbd8777ba9020d4062a375fb92389788525738",
+    "funder_name": null,
+    "mint": "0xca520000000000000000007c846be936a8527777",
+    "multiple": 5.25,
+    "n_trades": 4,
+    "origin": "flap_pve",
+    "pnl_usd": 338.74,
+    "qualified": true,
+    "realised_multiple": 5.25,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u5b89\u5c0f\u961f",
+    "tier": "5x+",
+    "total_multiple": 5.25,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 79.92,
+    "usd_out": 419.96,
+    "wallet": "0xa8b3249012614c85d5e99961ab44418e224c8fff",
+    "wallet_tags": []
    }
   ]
  },
@@ -6279,6 +6337,38 @@
     "wallet": "0xcb5b95bb1ee23239d316e2ebbf88f723cd8b4cec",
     "wallet_tags": [
      "axiom"
+    ]
+   }
+  ]
+ },
+ "0xcbe25cd1a7158e4c92a8b5bcb3bc5035e64afe96": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7768,
+    "first_buy_time": 1798592534,
+    "first_entry_mcap": 7768,
+    "found_at": "2026-12-30T07:30:33.261365+00:00",
+    "funder": "0x318d2aae4c99c2e74f7b5949fa1c34df837789b8",
+    "funder_name": "Bybit: Hot Wallet",
+    "mint": "0xca520000000000000000005e14e02907bd097777",
+    "multiple": 5.0,
+    "n_trades": 25,
+    "origin": "flap_pve",
+    "pnl_usd": 700.93,
+    "qualified": true,
+    "realised_multiple": 5.0,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SUMMER",
+    "tier": "5x+",
+    "total_multiple": 5.0,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 179.29,
+    "usd_out": 897.33,
+    "wallet": "0xcbe25cd1a7158e4c92a8b5bcb3bc5035e64afe96",
+    "wallet_tags": [
+     "gmgn"
     ]
    }
   ]
