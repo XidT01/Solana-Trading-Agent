@@ -1742,17 +1742,19 @@
    "0xe110f541d46fefe0c1136b8eb1ab421da7031727",
    "0xb8749cafa442fc35058aede6c59066cbf7d139c4",
    "0x354e4cd43ba85c93d6a47cca308b4ca066eee047",
-   "0x668c00ec984c81a61d5164212526d3dbff8e21cb"
+   "0x668c00ec984c81a61d5164212526d3dbff8e21cb",
+   "0xeb6386426740a9c97dff0ffeb91551e1e5f0514a",
+   "0xb0394f857f40433cc93d6fbbeda9308ef899e7c1"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "bankr": 4,
    "clanker": 1,
-   "zora": 475
+   "zora": 477
   },
-  "near_sum": 5273,
-  "new_sum": 5280,
+  "near_sum": 5333,
+  "new_sum": 5340,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1770,10 +1772,10 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 88,
+  "samples": 89,
   "words": {
    "agenc": 12,
-   "ainn": 31,
+   "ainn": 32,
    "before": 8,
    "butthole": 3,
    "crypto": 3,
@@ -1795,9 +1797,9 @@
    "memes": 6,
    "million": 4,
    "monero": 10,
-   "network": 61,
+   "network": 62,
    "new": 3,
-   "news": 39,
+   "news": 40,
    "obelisk": 5,
    "obl": 5,
    "oracle": 7,
