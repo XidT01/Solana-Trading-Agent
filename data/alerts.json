@@ -4458,5 +4458,79 @@
   "usd": 278,
   "wallet": "0x6185fc6eae9fa9b6df07b75f792f5431206e396d",
   "who": " (1 win, best 7.6x \u00b7 WR 40%)"
+ },
+ {
+  "at": "2026-12-30T14:28:21+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 3594,
+  "reject": [],
+  "score": null,
+  "symbol": "\u91cf\u5b50\u72d7",
+  "token": "0x7b49d61a458c8844c55c33422c1550be6ef14444",
+  "type": "buy",
+  "usd": 933,
+  "wallet": "0xd82270935df0f46521a86f67b7a7438e53784732",
+  "who": " (1 win, best 31.0x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-30T14:35:58+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 78%"
+  ],
+  "grade": null,
+  "mcap": 520946,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "qBNB",
+  "token": "0x16fbf64d7ed445cfdde556cb9e7053d758f1b4bb",
+  "type": "buy",
+  "usd": 244,
+  "wallet": "0xf5faeb06f4737fdfd2a3557b25b6ff9d7b7a0e6a",
+  "who": " (2 wins, best 27.7x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T14:42:45+00:00",
+  "chain": "bsc",
+  "cluster": 2,
+  "flags": [
+   "top 10 hold 75%"
+  ],
+  "grade": null,
+  "mcap": 700868,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "qBNB",
+  "token": "0x16fbf64d7ed445cfdde556cb9e7053d758f1b4bb",
+  "type": "buy",
+  "usd": 144,
+  "wallet": "0x3c2de30203a3cbc5d10e069aee85de502867d694",
+  "who": " (1 win, best 20.0x \u00b7 WR 47%)"
+ },
+ {
+  "at": "2026-12-30T14:44:01+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 6407,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "REALCHECK",
+  "token": "0x555d448906519bba469b03fd6c275f1ab75dcccc",
+  "type": "buy",
+  "usd": 154,
+  "wallet": "0x8e507d9d796b5533d732d07f9e84e5203473276b",
+  "who": " (1 win, best 7.8x \u00b7 WR 46%)"
  }
 ]

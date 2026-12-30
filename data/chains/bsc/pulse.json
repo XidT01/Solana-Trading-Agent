@@ -766,16 +766,29 @@
    "0x8bcde2b51d2da621b8e7941cb90ab02517927777",
    "0xe3e3c8402b2164daeb0e81eecfa19a6ecca87777",
    "0xe2cf95cd47964f36df79bdaf836d4c5e3efc7777",
-   "0x73b9d88d60d1f02086a6c6c03e36eb2d088c7777"
+   "0x73b9d88d60d1f02086a6c6c03e36eb2d088c7777",
+   "0x9cefa82f328e88b5f4b1010df61734df63cf7777",
+   "0xe059ef317c5ca54dc2388de4e0d6fbf13baa7777",
+   "0x7b49d61a458c8844c55c33422c1550be6ef14444",
+   "0xe78f8ab698e342db396b396d483d5145595a4444",
+   "0x1135a848b60646834e7487e73b5b40406ef64444",
+   "0x10ae091ddebc025d1c377b4adc17364082907777",
+   "0x95c3d7830f78045617f276682dab682dc22a4444",
+   "0x97be4090c0bbf8e62747aaf6c6efa4a10ee74444",
+   "0xfae832ec078f192a6cadc2a8fe060030cc4e4444",
+   "0x78f25be919a28e364bc10e54f45aa498abc1ffff",
+   "0xcec090a10bf7789e18bbd68e9992415f2e704444",
+   "0x80bda54aa9509016df0c5d64789daaadbe2f7777",
+   "0x0ab4c22512b4ec1eee92c08fd1436033f2204444"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 79,
-   "fourmeme": 2
+   "flap": 83,
+   "fourmeme": 11
   },
-  "near_sum": 3120,
-  "new_sum": 3120,
+  "near_sum": 3240,
+  "new_sum": 3240,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -846,6 +859,11 @@
     "launchpad": "flap",
     "peak": 131691,
     "symbol": "\u5934\u9876\u4e00\u5757\u5e03"
+   },
+   "0x8b35a2f18fb7b488a06f75c3760a40cc58e37777": {
+    "launchpad": "flap",
+    "peak": 418028,
+    "symbol": "\u534e\u4eba\u9996\u5bcc"
    },
    "0x8f62231967e84fffb7025fda779c4f85b202ffff": {
     "launchpad": "openfour",
@@ -1038,7 +1056,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 52,
+  "samples": 54,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -1072,7 +1090,7 @@
    "pope": 2,
    "pqa": 2,
    "pqagents": 2,
-   "quantum": 3,
+   "quantum": 5,
    "sheep": 7,
    "summer": 2,
    "txt": 3,
