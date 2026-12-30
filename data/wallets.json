@@ -264,6 +264,38 @@
    }
   ]
  },
+ "2CDAbwmVZNAritQQmQ8c8noGMXdNw6pBdsTFnaNqZ7bh": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5166,
+    "first_buy_time": 1798657714,
+    "first_entry_mcap": 5166,
+    "found_at": "2026-12-30T19:36:59.141140+00:00",
+    "funder": "5GyW1BYq1iKMtYtfRQdBrnoJ68vRoETMK9nLKT1EwZwz",
+    "funder_name": null,
+    "mint": "2FgSZbqMqyz6yWxeadKTcqgrjx2uMKrjhffPidbYpump",
+    "multiple": 5.69,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 83.13,
+    "qualified": true,
+    "realised_multiple": 5.69,
+    "source": "gmgn",
+    "still_holding_pct": 10.2,
+    "symbol": "TRONCOIN",
+    "tier": "5x+",
+    "total_multiple": 6.41,
+    "transferred_out": false,
+    "unrealised_usd": 12.48,
+    "usd_in": 17.4,
+    "usd_out": 98.97,
+    "wallet": "2CDAbwmVZNAritQQmQ8c8noGMXdNw6pBdsTFnaNqZ7bh",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "2CVpBxUgGGsfN1xm6hhVd93jk2GD62FKmVu9CitHnEci": {
   "hits": [
    {
@@ -6230,6 +6262,36 @@
    }
   ]
  },
+ "74DgNMUezAJBzVW8bYuWXFEe55Mz9JjG82dUiXNJqnMS": {
+  "hits": [
+   {
+    "avg_entry_mcap": 17692,
+    "first_buy_time": 1798659160,
+    "first_entry_mcap": 17692,
+    "found_at": "2026-12-30T19:51:59.486552+00:00",
+    "funder": "Ft7rmUYz9XyuMKmUjFeXifVWPvtT8dLuXtkfov2vhEso",
+    "funder_name": null,
+    "mint": "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump",
+    "multiple": 5.98,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 288.32,
+    "qualified": true,
+    "realised_multiple": 5.98,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "PNN",
+    "tier": "5x+",
+    "total_multiple": 5.98,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 57.91,
+    "usd_out": 346.52,
+    "wallet": "74DgNMUezAJBzVW8bYuWXFEe55Mz9JjG82dUiXNJqnMS",
+    "wallet_tags": []
+   }
+  ]
+ },
  "75gjWZ5xoSwM2m7PGXATe64hLtLUNwQtzgAWyBzVUWSj": {
   "hits": [
    {
@@ -12050,6 +12112,36 @@
     "usd_in": 26.72,
     "usd_out": 346.92,
     "wallet": "BsNieb7DPSDQeUtuFLswQDZfbSE9tivkVqEb8RhpXBSx",
+    "wallet_tags": []
+   }
+  ]
+ },
+ "BtZL9u9DHWTghbES78D1oPDxnGkcE3xFeSLgoR9ASyTo": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5061,
+    "first_buy_time": 1798657705,
+    "first_entry_mcap": 5061,
+    "found_at": "2026-12-30T19:36:59.141140+00:00",
+    "funder": "6GEXuJrt7oqtBeRZh2X6bdMoEpAbCqVcdLuV4cuA1V4v",
+    "funder_name": null,
+    "mint": "2FgSZbqMqyz6yWxeadKTcqgrjx2uMKrjhffPidbYpump",
+    "multiple": 5.98,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 88.16,
+    "qualified": true,
+    "realised_multiple": 5.98,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "TRONCOIN",
+    "tier": "5x+",
+    "total_multiple": 5.98,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 16.92,
+    "usd_out": 101.13,
+    "wallet": "BtZL9u9DHWTghbES78D1oPDxnGkcE3xFeSLgoR9ASyTo",
     "wallet_tags": []
    }
   ]
