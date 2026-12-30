@@ -3596,5 +3596,111 @@
   "symbol": "AI",
   "token": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T01:07:19+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 26757,
+  "reject": [],
+  "score": null,
+  "symbol": "YIYI",
+  "token": "0xca52000000000000000000780a78f169399f7777",
+  "type": "buy",
+  "usd": 225,
+  "wallet": "0x04b05c52fec1b1351458c4d1fab2692b77a4741f",
+  "who": " (1 win, best 16.8x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-30T01:08:33.334585+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 21%"
+  ],
+  "grade": "A",
+  "mcap": 32070,
+  "score": 98,
+  "smart": 7,
+  "symbol": "YIYI",
+  "token": "0xca52000000000000000000780a78f169399f7777",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T01:18:24+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 8298,
+  "reject": [],
+  "score": null,
+  "symbol": "Bibi",
+  "token": "0xca52000000000000000000fcabeb91fb09537777",
+  "type": "buy",
+  "usd": 135,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 26.4x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T01:23:34.056321+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 31%"
+  ],
+  "grade": "A",
+  "mcap": 21548,
+  "score": 88,
+  "smart": 5,
+  "symbol": "GROK",
+  "token": "taUpBCZr8Ak9TeuVmTbx1zfg6eYvnotbF5XH3cnpump",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T01:23:34.056321+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 21%"
+  ],
+  "grade": "A",
+  "mcap": 131774,
+  "score": 98,
+  "smart": 10,
+  "symbol": "SUMMER",
+  "token": "0xca520000000000000000005e14e02907bd097777",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T01:28:52+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 2927,
+  "reject": [],
+  "score": null,
+  "symbol": "PALU",
+  "token": "0xca52000000000000000000074e9f82082f627777",
+  "type": "buy",
+  "usd": 134,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 26.4x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T01:29:17+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5182,
+  "reject": [],
+  "score": null,
+  "symbol": "PALU",
+  "token": "0xca52000000000000000000b3f7337a7b9ff87777",
+  "type": "buy",
+  "usd": 134,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 26.4x \u00b7 WR 33%)"
  }
 ]
