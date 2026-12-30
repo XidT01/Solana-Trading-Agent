@@ -746,16 +746,18 @@
    "0xad8b4033fed9c5c0bfa01e1d48abda372a0d7777",
    "0xacceaecde7dfde4778f231d966038465eefd7777",
    "0x1945c3e96c512ddcebccfb83b2f19ca7a4c17777",
-   "0x647cc8fbbb21ae78ed45f9219e531b856d797777"
+   "0x647cc8fbbb21ae78ed45f9219e531b856d797777",
+   "0xd2c9773fbeae2e1977810a925b970cd07e7e7777",
+   "0xf32caa27bd7d4691974fd2d9f64411394e6d7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 60,
+   "flap": 62,
    "fourmeme": 1
   },
-  "near_sum": 780,
-  "new_sum": 780,
+  "near_sum": 900,
+  "new_sum": 900,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -872,6 +874,11 @@
     "peak": 182668,
     "symbol": "BLOB"
    },
+   "0xca520000000000000000004218e70057a3607777": {
+    "launchpad": "flap_pve",
+    "peak": 164534,
+    "symbol": "\u91cf\u5b50\u7334"
+   },
    "0xca520000000000000000005e14e02907bd097777": {
     "launchpad": "flap_pve",
     "peak": 220221,
@@ -944,11 +951,11 @@
    },
    "0xf95dc0892aa93254d4d2613f3814480184417777": {
     "launchpad": "flap_pool_launch",
-    "peak": 151223,
+    "peak": 167652,
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 13,
+  "samples": 15,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -971,6 +978,7 @@
    "leo": 2,
    "live": 1,
    "max": 2,
+   "monkey": 3,
    "moon": 1,
    "moonbase": 2,
    "nora": 2,
@@ -985,8 +993,7 @@
    "sheep": 5,
    "summer": 2,
    "together": 1,
-   "twinfun": 1,
-   "two": 1,
+   "txt": 3,
    "usdx": 2,
    "xiv": 2,
    "zkore": 2

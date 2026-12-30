@@ -3784,5 +3784,20 @@
   "symbol": "Dittmann",
   "token": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T04:45:32.912174+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 32%",
+   "X account reused by 10 coins"
+  ],
+  "grade": "A",
+  "mcap": 70122,
+  "score": 83,
+  "smart": 21,
+  "symbol": "\u91cf\u5b50\u7334",
+  "token": "0xca520000000000000000004218e70057a3607777",
+  "type": "scorecard"
  }
 ]
