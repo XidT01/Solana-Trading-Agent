@@ -1418,15 +1418,22 @@
    "0x981f6ae3ed96b1c8649a8c942c22db71d059ccad",
    "0x854fbbf0af791af226c41c278322f41ce4bfe49c",
    "0x75124321e895ba8bc7a26bfa80951aaa8a993444",
-   "0x3d350d446379fea6b725380412ab6051d155eae8"
+   "0x3d350d446379fea6b725380412ab6051d155eae8",
+   "0xb89313c44dffac30de10d744206fa7bd0ffaf24b",
+   "0x231a66a3856241076979541da5480c34b13faa99",
+   "0xa6cc35fc9f6ab7500ecbe916f93172116de35be8",
+   "0x26086125e90160192b23fabd9e1786a918aa4a7d",
+   "0xdf69cf74fc0cc13ffa11388c4536ba7d54f477b2",
+   "0x0bc0d5f30f5f149bdbbe0026829d59c87a9b7958",
+   "0xbf9f2a607914f5536eb902c615d97707c183886b"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 156
+   "zora": 163
   },
-  "near_sum": 1499,
-  "new_sum": 1500,
+  "near_sum": 1619,
+  "new_sum": 1620,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1444,7 +1451,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 25,
+  "samples": 27,
   "words": {
    "accounts": 2,
    "ainn": 16,
@@ -1463,11 +1470,11 @@
    "intelligence": 6,
    "live": 13,
    "lucky": 2,
-   "memes": 3,
+   "memes": 4,
    "million": 3,
-   "monero": 7,
+   "monero": 8,
    "network": 26,
-   "new": 2,
+   "new": 3,
    "neweden": 2,
    "news": 17,
    "obelisk": 5,
@@ -1485,7 +1492,7 @@
    "staffa": 2,
    "supertrump": 2,
    "until": 13,
-   "xmr": 7
+   "xmr": 8
   }
  }
 }
