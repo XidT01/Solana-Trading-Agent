@@ -1335,15 +1335,28 @@
    "0x230d7c5d90d332dd4ee2c7474cf4852bd116755a",
    "0x3335ccdb9b679741cdb57e21441aaec3bcf95fa1",
    "0x8c2a328152769a88a338a1a8581059ae350cf802",
-   "0xbbc2728f6f19e3748363b5e10a6043e075da35b0"
+   "0xbbc2728f6f19e3748363b5e10a6043e075da35b0",
+   "0xc7772fa600391bf2b2649dad84fb71604614f225",
+   "0xb0cb4ea1a0eace4376e5c9f2dca7d7eef93490ae",
+   "0x4e2fdf728b93c92357cbbc74d32c823f97d38ef3",
+   "0x8f2a3a5d01c3f99fcbfbe620070be7b04a8ac690",
+   "0x3f2ae6058b4a6b6b79b85d8eeeaa39f9962354d2",
+   "0x666d2d27798a265247e8078f8a8d9aec3a1fcd4f",
+   "0xcd907d032895859a26ba6a03ce427b6cc40c13e2",
+   "0xe8c16ae7a770ff2dbeaeffbed5a6b07b36991782",
+   "0xa506a947388e689bc5caad835ce38f3ad91deaf6",
+   "0xcf3b649395430b00d8b4f2bb1dfda45fd03661f0",
+   "0x23b9c424c38993111e73f723938bf308197e84aa",
+   "0x06a542b76f70c5fe0d2a9d819c08f774b8b68778",
+   "0x58e6cf02393593b4dba5f284e00bf759eeee72ff"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 73
+   "zora": 86
   },
-  "near_sum": 480,
-  "new_sum": 480,
+  "near_sum": 600,
+  "new_sum": 600,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1361,7 +1374,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 8,
+  "samples": 10,
   "words": {
    "accounts": 2,
    "buddy": 1,
@@ -1369,7 +1382,7 @@
    "crypto": 3,
    "digital": 1,
    "eden": 2,
-   "elon": 2,
+   "elon": 4,
    "fcr": 2,
    "federal": 2,
    "federasi": 1,
@@ -1379,9 +1392,10 @@
    "intelligence": 6,
    "iond": 1,
    "ionic": 1,
-   "live": 6,
+   "live": 9,
    "loria": 1,
    "lucky": 2,
+   "memes": 3,
    "midnight": 1,
    "monero": 5,
    "mythosfarm": 1,
@@ -1395,13 +1409,12 @@
    "persona": 2,
    "project": 1,
    "pumpathon": 6,
-   "rat": 1,
-   "reserv": 1,
    "reserve": 2,
+   "return": 3,
+   "rtm": 3,
    "staffa": 2,
    "supertrump": 2,
-   "uai": 1,
-   "until": 6,
+   "until": 9,
    "xmr": 5
   }
  }

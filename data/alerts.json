@@ -3737,5 +3737,37 @@
   "usd": 106,
   "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
   "who": " (1 win, best 42.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-30T02:14:41+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 49698,
+  "reject": [],
+  "score": null,
+  "symbol": "\u661f\u4fa0",
+  "token": "0xca5200000000000000000020f4a9c99832257777",
+  "type": "buy",
+  "usd": 226,
+  "wallet": "0x04b05c52fec1b1351458c4d1fab2692b77a4741f",
+  "who": " (1 win, best 16.8x \u00b7 WR 38%)"
+ },
+ {
+  "at": "2026-12-30T02:23:33.774419+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 29%",
+   "X handle renamed",
+   "X account launched 21 coins"
+  ],
+  "grade": "A",
+  "mcap": 27226,
+  "score": 88,
+  "smart": 10,
+  "symbol": "\u661f\u4fa0",
+  "token": "0xca5200000000000000000020f4a9c99832257777",
+  "type": "scorecard"
  }
 ]
