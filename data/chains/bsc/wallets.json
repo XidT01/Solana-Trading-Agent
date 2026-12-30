@@ -2562,21 +2562,21 @@
     "funder": "0xa8211a72d651ccd806173207e104f6a73e6062d1",
     "funder_name": null,
     "mint": "0xca52000000000000000000ff3adce1d919ed7777",
-    "multiple": 10.37,
-    "n_trades": 5,
+    "multiple": 16.14,
+    "n_trades": 6,
     "origin": "flap_pve",
-    "pnl_usd": 174.08,
+    "pnl_usd": 270.24,
     "qualified": true,
-    "realised_multiple": 10.37,
+    "realised_multiple": 16.14,
     "source": "gmgn",
-    "still_holding_pct": 38.0,
+    "still_holding_pct": 0.0,
     "symbol": "AudaCity",
     "tier": "10x+",
-    "total_multiple": 18.33,
+    "total_multiple": 16.14,
     "transferred_out": false,
-    "unrealised_usd": 143.25,
+    "unrealised_usd": 0.0,
     "usd_in": 17.98,
-    "usd_out": 186.38,
+    "usd_out": 290.16,
     "wallet": "0x509a59e9e6dea039b237c2d5b937774baac7dab0",
     "wallet_tags": [
      "gmgn"
@@ -5181,6 +5181,38 @@
    }
   ]
  },
+ "0x969194914025f17c4ab9b0b3331667b1c944e65a": {
+  "hits": [
+   {
+    "avg_entry_mcap": 11219,
+    "first_buy_time": 1798561065,
+    "first_entry_mcap": 11219,
+    "found_at": "2026-12-30T17:04:19.836440+00:00",
+    "funder": "0x4e58c1183b91df3708fb5861ff3531dc128e6e11",
+    "funder_name": null,
+    "mint": "0xca52000000000000000000ff3adce1d919ed7777",
+    "multiple": 5.54,
+    "n_trades": 22,
+    "origin": "flap_pve",
+    "pnl_usd": 901.87,
+    "qualified": true,
+    "realised_multiple": 5.54,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AudaCity",
+    "tier": "5x+",
+    "total_multiple": 5.54,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 203.21,
+    "usd_out": 1125.72,
+    "wallet": "0x969194914025f17c4ab9b0b3331667b1c944e65a",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x9775c0ad08f7ed590a33c9ee59a1307bc870d877": {
   "hits": [
    {
@@ -5938,32 +5970,6 @@
  "0xa8b3249012614c85d5e99961ab44418e224c8fff": {
   "hits": [
    {
-    "avg_entry_mcap": 15628,
-    "first_buy_time": 1798561424,
-    "first_entry_mcap": 15628,
-    "found_at": "2026-12-29T17:04:18.481909+00:00",
-    "funder": "0x16bbd8777ba9020d4062a375fb92389788525738",
-    "funder_name": null,
-    "mint": "0xca52000000000000000000ff3adce1d919ed7777",
-    "multiple": 7.84,
-    "n_trades": 5,
-    "origin": "flap_pve",
-    "pnl_usd": 435.34,
-    "qualified": true,
-    "realised_multiple": 7.84,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "AudaCity",
-    "tier": "5x+",
-    "total_multiple": 7.84,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 63.96,
-    "usd_out": 501.38,
-    "wallet": "0xa8b3249012614c85d5e99961ab44418e224c8fff",
-    "wallet_tags": []
-   },
-   {
     "avg_entry_mcap": 13353,
     "first_buy_time": 1798612274,
     "first_entry_mcap": 13353,
@@ -5986,6 +5992,32 @@
     "unrealised_usd": 0.0,
     "usd_in": 79.92,
     "usd_out": 419.96,
+    "wallet": "0xa8b3249012614c85d5e99961ab44418e224c8fff",
+    "wallet_tags": []
+   },
+   {
+    "avg_entry_mcap": 15628,
+    "first_buy_time": 1798561424,
+    "first_entry_mcap": 15628,
+    "found_at": "2026-12-29T17:04:18.481909+00:00",
+    "funder": "0x16bbd8777ba9020d4062a375fb92389788525738",
+    "funder_name": null,
+    "mint": "0xca52000000000000000000ff3adce1d919ed7777",
+    "multiple": 7.84,
+    "n_trades": 5,
+    "origin": "flap_pve",
+    "pnl_usd": 435.34,
+    "qualified": true,
+    "realised_multiple": 7.84,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AudaCity",
+    "tier": "5x+",
+    "total_multiple": 7.84,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 63.96,
+    "usd_out": 501.38,
     "wallet": "0xa8b3249012614c85d5e99961ab44418e224c8fff",
     "wallet_tags": []
    }
@@ -6732,6 +6764,38 @@
     "usd_out": 4124.4,
     "wallet": "0xc25aa02fe76488e85523550b4c4f47c104459ad8",
     "wallet_tags": []
+   }
+  ]
+ },
+ "0xc330796f83663ee3e3aa095814832b698696ed0b": {
+  "hits": [
+   {
+    "avg_entry_mcap": 11012,
+    "first_buy_time": 1798561065,
+    "first_entry_mcap": 11012,
+    "found_at": "2026-12-30T17:04:19.836440+00:00",
+    "funder": "0xeb2d2f1b8c558a40207669291fda468e50c8a0bb",
+    "funder_name": "Binance: Hot Wallet 10",
+    "mint": "0xca52000000000000000000ff3adce1d919ed7777",
+    "multiple": 5.66,
+    "n_trades": 22,
+    "origin": "flap_pve",
+    "pnl_usd": 925.41,
+    "qualified": true,
+    "realised_multiple": 5.66,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AudaCity",
+    "tier": "5x+",
+    "total_multiple": 5.66,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 203.21,
+    "usd_out": 1149.59,
+    "wallet": "0xc330796f83663ee3e3aa095814832b698696ed0b",
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ]
  },
@@ -9212,6 +9276,38 @@
     "wallet": "0xfce0b360354dc8457ce45214be0b55a4f510a944",
     "wallet_tags": [
      "fomo"
+    ]
+   }
+  ]
+ },
+ "0xfd3b1361c5ba6591e38958a25a18da75ff5ec488": {
+  "hits": [
+   {
+    "avg_entry_mcap": 10808,
+    "first_buy_time": 1798561065,
+    "first_entry_mcap": 10808,
+    "found_at": "2026-12-30T17:04:19.836440+00:00",
+    "funder": "0x318d2aae4c99c2e74f7b5949fa1c34df837789b8",
+    "funder_name": "Bybit: Hot Wallet",
+    "mint": "0xca52000000000000000000ff3adce1d919ed7777",
+    "multiple": 5.73,
+    "n_trades": 22,
+    "origin": "flap_pve",
+    "pnl_usd": 940.9,
+    "qualified": true,
+    "realised_multiple": 5.73,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AudaCity",
+    "tier": "5x+",
+    "total_multiple": 5.73,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 203.21,
+    "usd_out": 1165.32,
+    "wallet": "0xfd3b1361c5ba6591e38958a25a18da75ff5ec488",
+    "wallet_tags": [
+     "gmgn"
     ]
    }
   ]

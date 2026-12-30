@@ -235,8 +235,8 @@
    "o1": 6,
    "pons": 1
   },
-  "near_sum": 2903,
-  "new_sum": 3720,
+  "near_sum": 2992,
+  "new_sum": 3840,
   "runners": {
    "0x111dd71f144ab486113f97c82555988e43cba9b0": {
     "launchpad": "pons_v3",
@@ -260,11 +260,11 @@
    },
    "0xa1d07be84428d97fe4ba1b1827f6916368f340de": {
     "launchpad": "pons_v2",
-    "peak": 188627,
+    "peak": 281541,
     "symbol": "PYTHIA"
    }
   },
-  "samples": 62,
+  "samples": 64,
   "words": {
    "antu": 1,
    "avarice": 2,

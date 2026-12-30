@@ -4568,5 +4568,41 @@
   "usd": 262,
   "wallet": "0xfae9e5a545bea1f90e715165b002150d04a28c41",
   "who": " (1 win, best 10.5x \u00b7 WR 36%)"
+ },
+ {
+  "at": "2026-12-30T17:06:59+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 20799,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "NEWEDEN",
+  "token": "0x1d7b22be6a9e5cf3f4466d18244e17ad4bf50486",
+  "type": "buy",
+  "usd": 408,
+  "wallet": "0x6185fc6eae9fa9b6df07b75f792f5431206e396d",
+  "who": " (1 win, best 7.6x \u00b7 WR 40%)"
+ },
+ {
+  "at": "2026-12-30T17:14:38+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 21201,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "EDEN",
+  "token": "0x6008a0410eb91fbd5c0d5dc2f353cdfc6bd50e29",
+  "type": "buy",
+  "usd": 310,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
  }
 ]
