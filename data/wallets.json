@@ -2825,6 +2825,36 @@
    }
   ]
  },
+ "4TcfM1BZQwXxgbjiJiqvXjU3L2vzLGj8E4b3REoLYBo4": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8107,
+    "first_buy_time": 1798581458,
+    "first_entry_mcap": 8107,
+    "found_at": "2026-12-30T05:15:32.221366+00:00",
+    "funder": "AobVSwdW9BbpMdJvTqeCN4hPAmh4rHm7vwLnQ5ATSyrS",
+    "funder_name": "Crypto.com",
+    "mint": "H5D8naJGuwfDq5HTkJBhfHz21KiYaTZtRtp1eKaWRybh",
+    "multiple": 5.1,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 164.66,
+    "qualified": true,
+    "realised_multiple": 5.1,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "RETARDS",
+    "tier": "5x+",
+    "total_multiple": 5.1,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 40.48,
+    "usd_out": 206.32,
+    "wallet": "4TcfM1BZQwXxgbjiJiqvXjU3L2vzLGj8E4b3REoLYBo4",
+    "wallet_tags": []
+   }
+  ]
+ },
  "4TcsEtstnwZMjNJ3imRsFEqqgUZVoK1B5p19abTqDXTY": {
   "hits": [
    {
@@ -18545,6 +18575,38 @@
     "wallet_tags": [
      "axiom",
      "gmgn"
+    ]
+   }
+  ]
+ },
+ "HMPijeEnTpdEBZCMqv5M8KUss7U3m2EtBfTtvwEvLszU": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9014,
+    "first_buy_time": 1798579163,
+    "first_entry_mcap": 9014,
+    "found_at": "2026-12-30T05:15:32.221366+00:00",
+    "funder": "EMXJqHznGSnSzeMyigBGQNEFw4EeaNDbj1UwaFTpp3sg",
+    "funder_name": null,
+    "mint": "H5D8naJGuwfDq5HTkJBhfHz21KiYaTZtRtp1eKaWRybh",
+    "multiple": 5.44,
+    "n_trades": 8,
+    "origin": "Pump.fun",
+    "pnl_usd": 162.21,
+    "qualified": true,
+    "realised_multiple": 5.44,
+    "source": "gmgn",
+    "still_holding_pct": 22.2,
+    "symbol": "RETARDS",
+    "tier": "5x+",
+    "total_multiple": 6.41,
+    "transferred_out": false,
+    "unrealised_usd": 33.65,
+    "usd_in": 34.58,
+    "usd_out": 188.12,
+    "wallet": "HMPijeEnTpdEBZCMqv5M8KUss7U3m2EtBfTtvwEvLszU",
+    "wallet_tags": [
+     "axiom"
     ]
    }
   ]
