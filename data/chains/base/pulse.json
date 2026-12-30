@@ -1439,16 +1439,25 @@
    "0x6255d86282cdc35558fc975d06858e5652ede4db",
    "0x769b84c01bd644fa9040aa48a7de849e576a91c0",
    "0xb1351830244352fc2bc80774cb7bbb07fadf8ea9",
-   "0xf744a0a93236a0ab8ca32f74f5b93ec00b2b55c0"
+   "0xf744a0a93236a0ab8ca32f74f5b93ec00b2b55c0",
+   "0x39bf2787964a731bf6a29e7ca0ee062faeab1f61",
+   "0x698f40cced462ead98ef5a7c0a85466afbbf132c",
+   "0x1c2abf8fa6e48c264a172f945674e9928282d797",
+   "0x95aa7140acaf98022534d63a3160a9de53cf9b49",
+   "0x4ee780746ff786c809aa27d1db33f5d07baffa0f",
+   "0x9311a65cd800da297bc4270b81218ab2be2c0263",
+   "0x80f97f52aaf4b61aa19249f6cf40f815cd7cd462",
+   "0xc6fa88feb92547933763d70cc82c363c03f089c1",
+   "0xf20a924e42c35210a7ec460ec5618d6233f8b012"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 176
+   "zora": 185
   },
-  "near_sum": 1799,
-  "new_sum": 1800,
+  "near_sum": 1918,
+  "new_sum": 1920,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1466,10 +1475,10 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 30,
+  "samples": 32,
   "words": {
    "accounts": 2,
-   "agenc": 6,
+   "agenc": 10,
    "ainn": 16,
    "before": 7,
    "crypto": 3,
@@ -1505,8 +1514,8 @@
    "rtm": 3,
    "selora": 4,
    "slr": 4,
-   "staffa": 2,
    "until": 13,
+   "worthless": 3,
    "xmr": 8
   }
  }
