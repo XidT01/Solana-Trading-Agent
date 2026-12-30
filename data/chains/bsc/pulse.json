@@ -798,8 +798,8 @@
    "flap": 91,
    "fourmeme": 14
   },
-  "near_sum": 4560,
-  "new_sum": 4560,
+  "near_sum": 4680,
+  "new_sum": 4680,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -910,6 +910,11 @@
     "launchpad": "flap",
     "peak": 104805,
     "symbol": "Kuzuzangpo"
+   },
+   "0xba93d4edb16c703be08ad85b80fd4bb583407777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 416702,
+    "symbol": "FOX"
    },
    "0xc3fe544ffeab552d926e13c34a5083e5964d7777": {
     "launchpad": "flap",
@@ -1077,7 +1082,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 76,
+  "samples": 78,
   "words": {
    "audacity": 2,
    "auspicious": 2,

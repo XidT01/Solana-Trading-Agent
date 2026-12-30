@@ -1229,9 +1229,9 @@
     "still_holding_pct": 3.8,
     "symbol": "\u534e\u4eba\u9996\u5bcc",
     "tier": "5x+",
-    "total_multiple": 5.59,
+    "total_multiple": 5.86,
     "transferred_out": false,
-    "unrealised_usd": 32.72,
+    "unrealised_usd": 49.43,
     "usd_in": 63.43,
     "usd_out": 322.17,
     "wallet": "0x234877e0b2965bb1f13a74cdf7d7be380ed25a20",
@@ -2993,6 +2993,38 @@
     "usd_in": 97.0,
     "usd_out": 531.19,
     "wallet": "0x59af944cc2fe2be0a466f7cf463e10dc1e6ee371",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ]
+ },
+ "0x59e501157ada6abc6fa46015616b105ff99f915b": {
+  "hits": [
+   {
+    "avg_entry_mcap": 10320,
+    "first_buy_time": 1798512991,
+    "first_entry_mcap": 10320,
+    "found_at": "2026-12-30T20:51:59.673086+00:00",
+    "funder": "0x3c783c21a0383057d128bae431894a5c19f9cf06",
+    "funder_name": "Binance 47",
+    "mint": "0x8b35a2f18fb7b488a06f75c3760a40cc58e37777",
+    "multiple": 11.27,
+    "n_trades": 7,
+    "origin": "flap",
+    "pnl_usd": 295.13,
+    "qualified": true,
+    "realised_multiple": 11.27,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u534e\u4eba\u9996\u5bcc",
+    "tier": "10x+",
+    "total_multiple": 11.27,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 29.93,
+    "usd_out": 337.43,
+    "wallet": "0x59e501157ada6abc6fa46015616b105ff99f915b",
     "wallet_tags": [
      "gmgn"
     ]
