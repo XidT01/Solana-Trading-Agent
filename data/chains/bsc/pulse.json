@@ -756,8 +756,8 @@
    "flap": 62,
    "fourmeme": 1
   },
-  "near_sum": 1020,
-  "new_sum": 1020,
+  "near_sum": 1140,
+  "new_sum": 1140,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -859,6 +859,11 @@
     "peak": 2386463,
     "symbol": "\u5168\u7403\u6211\u6700\u5bcc"
    },
+   "0xca520000000000000000001775a95899ec007777": {
+    "launchpad": "flap_pve",
+    "peak": 479391,
+    "symbol": "CAS"
+   },
    "0xca520000000000000000002369a2fb014f367777": {
     "launchpad": "flap_pve",
     "peak": 618860,
@@ -955,15 +960,18 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 17,
+  "samples": 19,
   "words": {
    "audacity": 2,
    "auspicious": 2,
    "ave": 3,
+   "awesome": 2,
    "baby": 1,
    "blob": 2,
+   "cas": 2,
    "cas20": 3,
    "chains": 1,
+   "china": 2,
    "chinese": 2,
    "cstock": 2,
    "cuba": 3,
@@ -987,12 +995,9 @@
    "pope": 2,
    "pqa": 2,
    "pqagents": 2,
-   "qtsnowball": 1,
    "quantum": 2,
-   "shadow": 1,
-   "sheep": 5,
+   "sheep": 7,
    "summer": 2,
-   "together": 1,
    "txt": 3,
    "usdx": 2,
    "xiv": 2,
