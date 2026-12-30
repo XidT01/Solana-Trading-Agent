@@ -3522,5 +3522,49 @@
   "usd": 301,
   "wallet": "0x2f25b929f03fe2869e752f1910e5445f8b5778da",
   "who": " (1 win, best 35.1x \u00b7 WR 34%)"
+ },
+ {
+  "at": "2026-12-30T00:08:34.009279+00:00",
+  "chain": "solana",
+  "flags": [
+   "X account launched 444 coins"
+  ],
+  "grade": "A",
+  "mcap": 56771,
+  "score": 100,
+  "smart": 6,
+  "symbol": "RETARDS",
+  "token": "H5D8naJGuwfDq5HTkJBhfHz21KiYaTZtRtp1eKaWRybh",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T00:08:34.009279+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 21%"
+  ],
+  "grade": "A",
+  "mcap": 36334,
+  "score": 98,
+  "smart": 8,
+  "symbol": "\u7c73\u5947",
+  "token": "0xca52000000000000000000f72293929994ec7777",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T00:09:24+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4600,
+  "reject": [],
+  "score": null,
+  "symbol": "OPTION",
+  "token": "9CnqJXctuu1mdr8uLu6tFtFZcezmyePATV3EjJT4pump",
+  "type": "buy",
+  "usd": 176,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
  }
 ]

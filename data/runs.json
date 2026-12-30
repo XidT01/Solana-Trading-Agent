@@ -25241,5 +25241,33 @@
   "skipped": 0,
   "source": "gmgn",
   "wallets_found": 0
+ },
+ {
+  "analyzed": 0,
+  "api_calls": 16,
+  "at": "2026-12-30T00:08:34.009279+00:00",
+  "below_target_peak": 232,
+  "discovered": 306,
+  "integrity_rejected": 0,
+  "launchpad_rejected": 0,
+  "profiled": 12,
+  "safety_rejected": 0,
+  "skipped": 0,
+  "source": "gmgn",
+  "wallets_found": 0
+ },
+ {
+  "analyzed": 0,
+  "api_calls": 16,
+  "at": "2026-12-30T00:23:33.405401+00:00",
+  "below_target_peak": 226,
+  "discovered": 304,
+  "integrity_rejected": 1,
+  "launchpad_rejected": 0,
+  "profiled": 12,
+  "safety_rejected": 0,
+  "skipped": 0,
+  "source": "gmgn",
+  "wallets_found": 0
  }
 ]
