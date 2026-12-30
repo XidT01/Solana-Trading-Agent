@@ -1349,30 +1349,31 @@
    "0x23b9c424c38993111e73f723938bf308197e84aa",
    "0x06a542b76f70c5fe0d2a9d819c08f774b8b68778",
    "0x58e6cf02393593b4dba5f284e00bf759eeee72ff",
-   "0xc1272b0b7abd888d919c09fdc73c1e78c7d315db",
-   "0x5d88bc93038f5cbe7b4495d34f867da5cf1a0507",
-   "0x82e521dcd2d207faa661407dd3aa15a5763cf373",
-   "0xd54f34799e1fda29fbe204022fb4fb4c2eaadfdd",
-   "0x9151419543ff07a80f00dea609a7796e10e5c888",
-   "0xb664dbcb2078f763ff78569b802fddd76949f40c",
-   "0xa37d9d3668e87ec6638fe25718d292c3389a5cf9",
-   "0x989a819c7b58a9f994386cb375e6281ccbcca655",
-   "0x4fa482e20a6124ccb68f4197297e28dc049e0d20",
-   "0xde0d9f89e66a6a66cedb37f0ab730d1521733e37",
+   "0xd92ce642ffaa6d58ce46e267f1db99380f6a7c54",
    "0x277a7ab98759ca3d3283f25a3db71205af218cd0",
    "0xf4652d17e09f005078748b34d1bb98d67b261d4d",
    "0x4664d1f912c4da913d511f6913a63f568f2640ae",
    "0xf8cc56b722bdf165909dd1ab2ae57729930fc91a",
    "0x93c79df2ce4466e14bef9ca4bca7634ec5a42d53",
-   "0xb374b55ecf8e2f5777109fe69d409d57acd31ced"
+   "0xb374b55ecf8e2f5777109fe69d409d57acd31ced",
+   "0xde0d9f89e66a6a66cedb37f0ab730d1521733e37",
+   "0xb664dbcb2078f763ff78569b802fddd76949f40c",
+   "0xa37d9d3668e87ec6638fe25718d292c3389a5cf9",
+   "0x989a819c7b58a9f994386cb375e6281ccbcca655",
+   "0x4fa482e20a6124ccb68f4197297e28dc049e0d20",
+   "0xd54f34799e1fda29fbe204022fb4fb4c2eaadfdd",
+   "0x9151419543ff07a80f00dea609a7796e10e5c888",
+   "0xc1272b0b7abd888d919c09fdc73c1e78c7d315db",
+   "0x5d88bc93038f5cbe7b4495d34f867da5cf1a0507",
+   "0x82e521dcd2d207faa661407dd3aa15a5763cf373"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 102
+   "zora": 103
   },
-  "near_sum": 960,
-  "new_sum": 960,
+  "near_sum": 660,
+  "new_sum": 660,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1390,7 +1391,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 16,
+  "samples": 11,
   "words": {
    "accounts": 2,
    "buddy": 1,
@@ -1408,7 +1409,6 @@
    "generative": 6,
    "hodl": 1,
    "intelligence": 6,
-   "iond": 1,
    "live": 9,
    "lucky": 2,
    "memes": 3,
@@ -1430,6 +1430,7 @@
    "slr": 4,
    "staffa": 2,
    "supertrump": 2,
+   "trc20": 2,
    "until": 9,
    "xmr": 6
   }
