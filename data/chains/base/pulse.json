@@ -1329,15 +1329,21 @@
    "0x921a637aa01a33841f557bcb7a78dac905769598",
    "0xdfedc4fb56417d36810ff4958e2f7bf0536e6730",
    "0x8a61691560d90c94b22518e117394778b0eeb53a",
-   "0xdab0aba4b0a1c611fc445e3602a2260b537a99d2"
+   "0xdab0aba4b0a1c611fc445e3602a2260b537a99d2",
+   "0x1145bb1e39c01af3230bc3a2ce38b671cfcd1549",
+   "0x9602798729d46f7f5063f5aa6aef74a70b8e9e39",
+   "0x230d7c5d90d332dd4ee2c7474cf4852bd116755a",
+   "0x3335ccdb9b679741cdb57e21441aaec3bcf95fa1",
+   "0x8c2a328152769a88a338a1a8581059ae350cf802",
+   "0xbbc2728f6f19e3748363b5e10a6043e075da35b0"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 67
+   "zora": 73
   },
-  "near_sum": 360,
-  "new_sum": 360,
+  "near_sum": 480,
+  "new_sum": 480,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1355,13 +1361,15 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 6,
+  "samples": 8,
   "words": {
+   "accounts": 2,
    "buddy": 1,
    "carecoin": 1,
    "crypto": 3,
    "digital": 1,
    "eden": 2,
+   "elon": 2,
    "fcr": 2,
    "federal": 2,
    "federasi": 1,
@@ -1371,7 +1379,7 @@
    "intelligence": 6,
    "iond": 1,
    "ionic": 1,
-   "live": 4,
+   "live": 6,
    "loria": 1,
    "lucky": 2,
    "midnight": 1,
@@ -1393,10 +1401,8 @@
    "staffa": 2,
    "supertrump": 2,
    "uai": 1,
-   "unifai": 1,
-   "until": 4,
-   "xmr": 5,
-   "zeta": 1
+   "until": 6,
+   "xmr": 5
   }
  }
 }

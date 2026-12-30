@@ -753,12 +753,12 @@
    "flap": 59,
    "fourmeme": 1
   },
-  "near_sum": 360,
-  "new_sum": 360,
+  "near_sum": 480,
+  "new_sum": 480,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
-    "peak": 345431,
+    "peak": 416811,
     "symbol": "PQA"
    },
    "0x19fe6ad4389ec7053fce35d12cd2573148b07777": {
@@ -776,10 +776,20 @@
     "peak": 1120453,
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    },
+   "0x24370adf0326a4261c92a3d2c173fa9062d8ffff": {
+    "launchpad": "fourmeme",
+    "peak": 491851,
+    "symbol": "\u5584\u7f8e\u7965"
+   },
    "0x354a7de2fd26513749d454264bf5cea636f37777": {
     "launchpad": "flap",
     "peak": 847190,
     "symbol": "\u5973\u5152"
+   },
+   "0x37cb5348c739cb3b342c2fd23668fcf9f81f7777": {
+    "launchpad": "flap",
+    "peak": 167504,
+    "symbol": "\u72ec\u89d2\u7f8a"
    },
    "0x519be6a387fa478e7e24fb33c4da103deb767777": {
     "launchpad": "flap",
@@ -851,6 +861,11 @@
     "peak": 618860,
     "symbol": "CAS20"
    },
+   "0xca5200000000000000000026fa5717eb5d5a7777": {
+    "launchpad": "flap_pve",
+    "peak": 233471,
+    "symbol": "CStock"
+   },
    "0xca520000000000000000003f81784a7ecd027777": {
     "launchpad": "flap_pve",
     "peak": 182668,
@@ -858,13 +873,18 @@
    },
    "0xca520000000000000000005e14e02907bd097777": {
     "launchpad": "flap_pve",
-    "peak": 119395,
+    "peak": 220221,
     "symbol": "SUMMER"
    },
    "0xca5200000000000000000072d6bfed53c0c07777": {
     "launchpad": "flap_pve",
     "peak": 966541,
     "symbol": "\u9020\u6d6a"
+   },
+   "0xca5200000000000000000086742a7547e4727777": {
+    "launchpad": "flap_pve",
+    "peak": 136517,
+    "symbol": "AI\u961f\u957f"
    },
    "0xca520000000000000000008c1715269c27287777": {
     "launchpad": "flap_pve",
@@ -922,7 +942,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 6,
+  "samples": 8,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -932,6 +952,7 @@
    "cas20": 3,
    "chains": 1,
    "chinese": 2,
+   "cstock": 2,
    "cuba": 3,
    "czwave": 1,
    "daughter": 2,
@@ -960,7 +981,6 @@
    "together": 1,
    "twinfun": 1,
    "two": 1,
-   "umberfinch": 1,
    "usdx": 2,
    "xiv": 2,
    "zkore": 2

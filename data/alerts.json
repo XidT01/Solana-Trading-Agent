@@ -3702,5 +3702,40 @@
   "usd": 134,
   "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
   "who": " (1 win, best 26.4x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T01:46:52+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 35490,
+  "reject": [],
+  "score": null,
+  "symbol": "RISKBETS",
+  "token": "DLWJFFKAAZ9a6AeVz4UHKaGgLEPVpv8yJD5Lwt63pump",
+  "type": "buy",
+  "usd": 106,
+  "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
+  "who": " (1 win, best 42.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-30T01:46:52+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 20%",
+   "X handle renamed"
+  ],
+  "grade": "A",
+  "mcap": 274917,
+  "reject": [],
+  "score": 90,
+  "symbol": "BRIAN",
+  "token": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump",
+  "type": "buy",
+  "usd": 106,
+  "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
+  "who": " (1 win, best 42.4x \u00b7 WR 30%)"
  }
 ]
