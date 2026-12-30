@@ -4694,5 +4694,41 @@
   "usd": 100,
   "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
   "who": " (1 win, best 42.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-30T18:56:12+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 30%"
+  ],
+  "grade": "A",
+  "mcap": 262123,
+  "reject": [],
+  "score": 98,
+  "symbol": "SOCK",
+  "token": "0xca52000000000000000000422ea7dacdf6c17777",
+  "type": "buy",
+  "usd": 112,
+  "wallet": "0xf41fdb53589e11c2fcb7fe3bd0f4fa5d42ae0e51",
+  "who": " (1 win, best 24.0x \u00b7 WR 36%)"
+ },
+ {
+  "at": "2026-12-30T19:03:57+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 28%"
+  ],
+  "grade": "A",
+  "mcap": 120911,
+  "reject": [],
+  "score": 93,
+  "symbol": "Lint",
+  "token": "0xca52000000000000000000208a4f120a1f1c7777",
+  "type": "buy",
+  "usd": 112,
+  "wallet": "0xf41fdb53589e11c2fcb7fe3bd0f4fa5d42ae0e51",
+  "who": " (1 win, best 24.0x \u00b7 WR 36%)"
  }
 ]

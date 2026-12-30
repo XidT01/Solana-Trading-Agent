@@ -798,8 +798,8 @@
    "flap": 91,
    "fourmeme": 14
   },
-  "near_sum": 4200,
-  "new_sum": 4200,
+  "near_sum": 4320,
+  "new_sum": 4320,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -921,6 +921,11 @@
     "peak": 479391,
     "symbol": "CAS"
    },
+   "0xca52000000000000000000208a4f120a1f1c7777": {
+    "launchpad": "flap_pve",
+    "peak": 170134,
+    "symbol": "Lint"
+   },
    "0xca520000000000000000002369a2fb014f367777": {
     "launchpad": "flap_pve",
     "peak": 618860,
@@ -958,7 +963,7 @@
    },
    "0xca52000000000000000000422ea7dacdf6c17777": {
     "launchpad": "flap_pve",
-    "peak": 351164,
+    "peak": 384184,
     "symbol": "SOCK"
    },
    "0xca520000000000000000005e14e02907bd097777": {
@@ -1072,13 +1077,12 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 70,
+  "samples": 72,
   "words": {
    "audacity": 2,
    "auspicious": 2,
    "ave": 3,
    "awesome": 2,
-   "baby": 1,
    "blob": 2,
    "bnbgoat": 2,
    "cas": 2,
@@ -1095,6 +1099,7 @@
    "gmc": 2,
    "kuzuzangpo": 2,
    "leo": 2,
+   "lintcoin": 2,
    "lunarlink": 2,
    "max": 2,
    "monkey": 3,
