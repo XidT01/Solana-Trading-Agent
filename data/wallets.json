@@ -7581,9 +7581,9 @@
     "still_holding_pct": 31.4,
     "symbol": "AINN",
     "tier": "5x+",
-    "total_multiple": 17.79,
+    "total_multiple": 32.07,
     "transferred_out": false,
-    "unrealised_usd": 1103.24,
+    "unrealised_usd": 2754.05,
     "usd_in": 115.57,
     "usd_out": 952.56,
     "wallet": "87whR5ieEgHvZJ22WjpWeGAvZRsxwg2WSgnV6zyMyF6c",
@@ -8862,6 +8862,38 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "9BsDH1GpyrYVQdGUYBBddoLQgjLcBRSmssAqZ3vQjHzT"
+   }
+  ]
+ },
+ "9FjPQhimTnWEqhYV4AThbL1h9cXgX9Dh9UXoW1t5jaJB": {
+  "hits": [
+   {
+    "avg_entry_mcap": 28673,
+    "first_buy_time": 1798605991,
+    "first_entry_mcap": 28673,
+    "found_at": "2026-12-30T11:47:26.994003+00:00",
+    "funder": "HhJ1YhhLZkZXXNc94C4Ve1jJjYtsvskbKYdwiiaKeDeg",
+    "funder_name": null,
+    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+    "multiple": 7.67,
+    "n_trades": 7,
+    "origin": "Pump.fun",
+    "pnl_usd": 1161.96,
+    "qualified": true,
+    "realised_multiple": 7.67,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AINN",
+    "tier": "5x+",
+    "total_multiple": 7.67,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 175.35,
+    "usd_out": 1344.76,
+    "wallet": "9FjPQhimTnWEqhYV4AThbL1h9cXgX9Dh9UXoW1t5jaJB",
+    "wallet_tags": [
+     "padre"
+    ]
    }
   ]
  },

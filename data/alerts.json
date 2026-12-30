@@ -4231,5 +4231,55 @@
   "usd": 136,
   "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
   "who": " (1 win, best 26.4x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T11:38:10+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 19%"
+  ],
+  "grade": "A",
+  "mcap": 36226,
+  "reject": [],
+  "score": 98,
+  "symbol": "\u5de8\u53d8",
+  "token": "0xca520000000000000000002caa12651254aa7777",
+  "type": "buy",
+  "usd": 100,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-30T11:52:16+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 106582,
+  "reject": [],
+  "score": null,
+  "symbol": "\u873b\u8713\u72d7",
+  "token": "0xd59714013890e6615cc1a5eb1764d3223e0f7777",
+  "type": "buy",
+  "usd": 302,
+  "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
+  "who": " (1 win, best 13.1x \u00b7 WR 48%)"
+ },
+ {
+  "at": "2026-12-30T11:54:47+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5992,
+  "reject": [],
+  "score": null,
+  "symbol": "AFOB",
+  "token": "0xca52000000000000000000ac760d81818ae07777",
+  "type": "buy",
+  "usd": 136,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 26.4x \u00b7 WR 33%)"
  }
 ]

@@ -760,16 +760,17 @@
    "0xe9a55af5d192885fccdeae65845979f1afe97777",
    "0x42fce662e22186577b47f7051a936de7d96b7777",
    "0xa42cfe64b6b1abb6e9904bb9b65675a42f937777",
-   "0x806b9779501c4da530e6800433a56084e0277777"
+   "0x806b9779501c4da530e6800433a56084e0277777",
+   "0xd59714013890e6615cc1a5eb1764d3223e0f7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 73,
+   "flap": 74,
    "fourmeme": 2
   },
-  "near_sum": 2400,
-  "new_sum": 2400,
+  "near_sum": 2520,
+  "new_sum": 2520,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -891,6 +892,11 @@
     "peak": 233471,
     "symbol": "CStock"
    },
+   "0xca520000000000000000002caa12651254aa7777": {
+    "launchpad": "flap_pve",
+    "peak": 133670,
+    "symbol": "\u5de8\u53d8"
+   },
    "0xca520000000000000000003f81784a7ecd027777": {
     "launchpad": "flap_pve",
     "peak": 182668,
@@ -905,6 +911,11 @@
     "launchpad": "flap_pve",
     "peak": 408132,
     "symbol": "SUMMER"
+   },
+   "0xca5200000000000000000063c7db9f24c9627777": {
+    "launchpad": "flap_pve",
+    "peak": 129796,
+    "symbol": "\u4f60"
    },
    "0xca5200000000000000000072d6bfed53c0c07777": {
     "launchpad": "flap_pve",
@@ -1002,7 +1013,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 40,
+  "samples": 42,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -1024,7 +1035,6 @@
    "dog": 2,
    "dollar": 2,
    "donor": 2,
-   "dragonfly": 1,
    "gmc": 2,
    "kuzuzangpo": 2,
    "leo": 2,
@@ -1043,6 +1053,7 @@
    "txt": 3,
    "usdx": 2,
    "xiv": 2,
+   "you": 2,
    "zkore": 2
   }
  }
