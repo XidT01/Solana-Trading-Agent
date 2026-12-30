@@ -3943,5 +3943,40 @@
   "usd": 135,
   "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
   "who": " (1 win, best 26.4x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T06:39:32+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "X handle renamed",
+   "X account reused by 9 coins"
+  ],
+  "grade": "A",
+  "mcap": 16975,
+  "reject": [],
+  "score": 98,
+  "symbol": "BIBI",
+  "token": "0xca5200000000000000000094cc320bbb7fee7777",
+  "type": "buy",
+  "usd": 141,
+  "wallet": "0x84ad9e194e35954d9202e8554cbeea720ae1ea6f",
+  "who": " (1 win, best 15.6x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-30T06:44:43+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 24693,
+  "reject": [],
+  "score": null,
+  "symbol": "\u5168\u7403\u6211\u6700\u5bcc\ud83d\udd25\ud83d\udd25\ud83d\udd25",
+  "token": "0xde635bc3a90340af4f60f9a1dd71560d938b7777",
+  "type": "buy",
+  "usd": 270,
+  "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
+  "who": " (1 win, best 13.1x \u00b7 WR 48%)"
  }
 ]
