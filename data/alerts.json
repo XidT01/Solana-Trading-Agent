@@ -4643,5 +4643,56 @@
   "usd": 119,
   "wallet": "EGLhxVyqRFF9gTMMhSJfN1n12mW31GJe1ZjZZnR9oxM2",
   "who": " (1 win, best 46.4x \u00b7 WR 49%)"
+ },
+ {
+  "at": "2026-12-30T18:44:19+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 6515,
+  "reject": [],
+  "score": null,
+  "symbol": "STATIONPAD",
+  "token": "EEiTPb6RcdxEmALNwjebi8EtJtDkurbcL2UVQUJcpump",
+  "type": "buy",
+  "usd": 213,
+  "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
+  "who": " (1 win, best 42.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-30T18:45:12+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 26%",
+   "X account launched 110 coins"
+  ],
+  "grade": "A",
+  "mcap": 596258,
+  "reject": [],
+  "score": 93,
+  "symbol": "AINN",
+  "token": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+  "type": "buy",
+  "usd": 301,
+  "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
+  "who": " (1 win, best 42.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-30T18:48:39+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 14469,
+  "reject": [],
+  "score": null,
+  "symbol": "SATP",
+  "token": "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump",
+  "type": "buy",
+  "usd": 100,
+  "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
+  "who": " (1 win, best 42.4x \u00b7 WR 30%)"
  }
 ]

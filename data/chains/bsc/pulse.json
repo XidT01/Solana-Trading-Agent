@@ -798,8 +798,8 @@
    "flap": 91,
    "fourmeme": 14
   },
-  "near_sum": 4080,
-  "new_sum": 4080,
+  "near_sum": 4200,
+  "new_sum": 4200,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -956,6 +956,11 @@
     "peak": 164534,
     "symbol": "\u91cf\u5b50\u7334"
    },
+   "0xca52000000000000000000422ea7dacdf6c17777": {
+    "launchpad": "flap_pve",
+    "peak": 351164,
+    "symbol": "SOCK"
+   },
    "0xca520000000000000000005e14e02907bd097777": {
     "launchpad": "flap_pve",
     "peak": 408132,
@@ -1067,7 +1072,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 68,
+  "samples": 70,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -1078,13 +1083,11 @@
    "bnbgoat": 2,
    "cas": 2,
    "cas20": 3,
-   "chains": 1,
    "china": 2,
    "chinese": 2,
    "croc": 3,
    "cstock": 2,
    "cuba": 4,
-   "czwave": 1,
    "daughter": 2,
    "dog": 2,
    "dollar": 2,
@@ -1103,6 +1106,8 @@
    "pqagents": 2,
    "quantum": 5,
    "sheep": 7,
+   "sock": 2,
+   "sockcoin": 2,
    "summer": 2,
    "txt": 3,
    "usdx": 2,
