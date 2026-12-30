@@ -4548,5 +4548,25 @@
   "usd": 110,
   "wallet": "0xdebe1c9f488c89982a75f88cf1463295710340a4",
   "who": " (1 win, best 14.7x \u00b7 WR 53%)"
+ },
+ {
+  "at": "2026-12-30T16:16:31+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 32%"
+  ],
+  "grade": null,
+  "mcap": 46649,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "Collective",
+  "token": "0x5c21f56c43caf54a99594518783eeef4c924972d",
+  "type": "buy",
+  "usd": 262,
+  "wallet": "0xfae9e5a545bea1f90e715165b002150d04a28c41",
+  "who": " (1 win, best 10.5x \u00b7 WR 36%)"
  }
 ]
