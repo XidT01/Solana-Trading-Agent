@@ -3769,5 +3769,20 @@
   "symbol": "\u661f\u4fa0",
   "token": "0xca5200000000000000000020f4a9c99832257777",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T02:53:33.845299+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 40%",
+   "X account launched 75 coins"
+  ],
+  "grade": "A",
+  "mcap": 27645,
+  "score": 80,
+  "smart": 5,
+  "symbol": "BEAR",
+  "token": "H8rwzmZNxcmtbEybwneZzjDQj7TmwZs4VsjgqcHfPKob",
+  "type": "scorecard"
  }
 ]
