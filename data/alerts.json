@@ -4394,5 +4394,37 @@
   "usd": 786,
   "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
   "who": " (1 win, best 12.2x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-30T13:36:04+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 13974,
+  "reject": [],
+  "score": null,
+  "symbol": "\u52bf\u4e0d\u53ef\u6321",
+  "token": "0x5bf8c4ffe3ebd01afe6cdb0e6b83c9debd017777",
+  "type": "buy",
+  "usd": 220,
+  "wallet": "0x3da6b459a0e575ae5f3d1cebf4d2b35228319afb",
+  "who": " (1 win, best 13.1x \u00b7 WR 48%)"
+ },
+ {
+  "at": "2026-12-30T13:48:39+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 26063,
+  "reject": [],
+  "score": null,
+  "symbol": "MANHATTAIN",
+  "token": "0x55f61523e78ae6da9082afe582bf561c5d91bba3",
+  "type": "buy",
+  "usd": 154,
+  "wallet": "0x8e507d9d796b5533d732d07f9e84e5203473276b",
+  "who": " (1 win, best 7.8x \u00b7 WR 56%)"
  }
 ]

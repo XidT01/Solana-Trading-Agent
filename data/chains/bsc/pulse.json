@@ -763,16 +763,17 @@
    "0x806b9779501c4da530e6800433a56084e0277777",
    "0xd59714013890e6615cc1a5eb1764d3223e0f7777",
    "0xb4729464cd9d0ae56a67801303d7392523da7777",
-   "0x8bcde2b51d2da621b8e7941cb90ab02517927777"
+   "0x8bcde2b51d2da621b8e7941cb90ab02517927777",
+   "0xe3e3c8402b2164daeb0e81eecfa19a6ecca87777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 76,
+   "flap": 77,
    "fourmeme": 2
   },
-  "near_sum": 2880,
-  "new_sum": 2880,
+  "near_sum": 3000,
+  "new_sum": 3000,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -979,6 +980,11 @@
     "peak": 143015,
     "symbol": "USDX"
    },
+   "0xca52000000000000000000e0dc65b0ade8c47777": {
+    "launchpad": "flap_pve",
+    "peak": 262513,
+    "symbol": "\u8715\u53d8"
+   },
    "0xca52000000000000000000f7d6a058da374e7777": {
     "launchpad": "flap_pve",
     "peak": 156359,
@@ -1020,7 +1026,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 48,
+  "samples": 50,
   "words": {
    "audacity": 2,
    "auspicious": 2,
