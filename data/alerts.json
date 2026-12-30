@@ -4604,5 +4604,44 @@
   "usd": 310,
   "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
   "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-30T17:59:15+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 31%"
+  ],
+  "grade": null,
+  "mcap": 159241,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "Collective",
+  "token": "0x5c21f56c43caf54a99594518783eeef4c924972d",
+  "type": "buy",
+  "usd": 154,
+  "wallet": "0xa6b37b6450a8d73a13097bb1cc2c450dddc76957",
+  "who": " (1 win, best 10.8x \u00b7 WR 35%)"
+ },
+ {
+  "at": "2026-12-30T18:13:50+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "bundlers 21%",
+   "X handle renamed"
+  ],
+  "grade": "A",
+  "mcap": 15223,
+  "reject": [],
+  "score": 85,
+  "symbol": "Neinhorn",
+  "token": "4LAf8x7NWoW4miCJwgCS2by6w5M2MEsfMEvbZFospump",
+  "type": "buy",
+  "usd": 119,
+  "wallet": "EGLhxVyqRFF9gTMMhSJfN1n12mW31GJe1ZjZZnR9oxM2",
+  "who": " (1 win, best 46.4x \u00b7 WR 49%)"
  }
 ]
