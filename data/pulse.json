@@ -6160,17 +6160,38 @@
    "FtcucfQaQyKNAr1EJ8tEGTAK8QYU8HXc8JMrUS47yc3A",
    "CnwmBJDj47BzW2vT2fx2JES2z9RauuFxbNnmwV9nyzNa",
    "FeaoJ4TM13y1RguvkwHH8TyD9u9s5VZxGkrpBbVdWytK",
-   "9z1MGn2wpMkBPCcSLV83UDGXoSQUFwMPS2N8La43pump"
+   "9z1MGn2wpMkBPCcSLV83UDGXoSQUFwMPS2N8La43pump",
+   "EWSi5fyaiukcPMZgwTvUQU1KuKytuMdPABMjWjua6Yqy",
+   "wvpXiwRKJ6GZGwz7yVx5rWjTTHFLvUCsQ3pjNNfwQdL",
+   "C7p6c1G3pyCSDZY1jqAYBCMNaJ2je8eEBydKU3YZwqRt",
+   "4JSB5jhw3BpRSUqSEZqTW1DiNA6bQvwxbAeyEEaDpump",
+   "CKCGMwqPbpBuMjQWjNxA9xEotNeSsGqinb9DdoaGe9H1",
+   "EktMWMZ9wiPNRUGy73cZ8Z5cgYA8u8Xk5D8mKqQDkeLA",
+   "5oqZeWofgBhjfBgv7RvKm4pAnosjN2QLKbrv1Ao6dxTf",
+   "CkvwPo5PfV8DYbp6Y21TL3i2pm1kCbeDwN4fMbvKqrC9",
+   "6n8UaFjD2fzZudno86wnHSU2JUfCwNJLbRNiNQbo3r5E",
+   "9Z1ZmQP95L1eenoV3Rcj9ZBk8f1D7yhhTBgSU5GgKfD4",
+   "4JML6DjGNzD5hy4Smkzc4FyzU9FxUAPWhauShLrTs4Gx",
+   "B4TDyXQ5614LLGoEocv52rhTTrfCEsBuffv6hSeXDFDb",
+   "67BvezHmQczymiTQxKdxK5NiuGKxS9JXDKgzmxRChQWT",
+   "EpWtpT31HsAtqHhkaA7nBha4D2MErqprt7FYCnWsKumU",
+   "9ShSoXV6YfjizgrMv6aMhxCFPc7Z2AHUWuUiA8mutgiF",
+   "DYY7mCTUSH7SoX7hLnUQUMQswB7xeJSGhU33SKzt9hSh",
+   "7tXVvKQwCC147u7WSdJ1qAce3x8v8ffTosBG5Jaspump",
+   "G62FksqVD21Rj7H4SyZ3iMBqtwuHp2LNFVhCePSbFEYJ",
+   "5yFwTQSk6nM9o3HzcsWucY7JmE8kxj9Z5LgPJhV6RgFW",
+   "9sLC6k4aiSvku5HoZMZchanbVSngHwBZqcYZc4Nipump",
+   "NBRJz5WfYvjXuArDEKQuwWxKULxnq981UzVrLG8W7kQ"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 144,
-   "meteora_virtual_curve": 466,
-   "pump_mayhem": 78
+   "Pump.fun": 147,
+   "meteora_virtual_curve": 483,
+   "pump_mayhem": 79
   },
-  "near_sum": 1740,
-  "new_sum": 1740,
+  "near_sum": 1800,
+  "new_sum": 1800,
   "runners": {
    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
     "launchpad": "Pump.fun",
@@ -6222,6 +6243,11 @@
     "peak": 1024582,
     "symbol": "Snape"
    },
+   "54XPNsstD7vv8TozX6cJQAnZMNyo36GpJy382ngapump": {
+    "launchpad": "Pump.fun",
+    "peak": 462355,
+    "symbol": "MAX"
+   },
    "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
     "launchpad": "meteora_virtual_curve",
     "peak": 1219179,
@@ -6236,6 +6262,11 @@
     "launchpad": "Pump.fun",
     "peak": 705517,
     "symbol": "PCT"
+   },
+   "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+    "launchpad": "Pump.fun",
+    "peak": 693854,
+    "symbol": "ZECT"
    },
    "6HYrjth4ppii1ifswUgrXh7o879PZXZa4RxqM84apump": {
     "launchpad": "Pump.fun",
@@ -6507,16 +6538,21 @@
     "peak": 839530,
     "symbol": "HOGWARTS"
    },
+   "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
+    "launchpad": "stonkfun",
+    "peak": 376753,
+    "symbol": "Ultron"
+   },
    "s9BcNAm8saG41gBTJJguMZHaghvHaiTg3YrT6tCpump": {
     "launchpad": "Pump.fun",
     "peak": 124241,
     "symbol": "Dittmann"
    }
   },
-  "samples": 29,
+  "samples": 30,
   "words": {
    "accounts": 14,
-   "ainn": 50,
+   "ainn": 52,
    "alien": 19,
    "ball": 15,
    "before": 50,
@@ -6527,16 +6563,16 @@
    "drop": 15,
    "elon": 16,
    "gen": 6,
-   "help": 8,
+   "help": 9,
    "leo": 16,
    "live": 52,
-   "max": 20,
+   "max": 22,
    "maximus": 14,
    "meme": 8,
-   "memes": 11,
+   "memes": 14,
    "ncash": 6,
-   "network": 54,
-   "news": 54,
+   "network": 56,
+   "news": 56,
    "nigga": 6,
    "oracle": 14,
    "pontifex": 10,
@@ -6546,11 +6582,11 @@
    "quanthedge": 8,
    "quantum": 7,
    "real": 7,
+   "riftbreaker": 8,
    "risk": 10,
    "riskbets": 10,
-   "rush": 12,
-   "selora": 6,
-   "somebody": 8,
+   "rush": 15,
+   "somebody": 9,
    "until": 43,
    "white": 10,
    "xiv": 16,
