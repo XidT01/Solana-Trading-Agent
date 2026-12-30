@@ -412,6 +412,36 @@
    }
   ]
  },
+ "2Fb9anBVdPLeocsT1EDVsiFGbAv77KDj9erTzDTwj4b5": {
+  "hits": [
+   {
+    "avg_entry_mcap": 18623,
+    "first_buy_time": 1798663744,
+    "first_entry_mcap": 18623,
+    "found_at": "2026-12-30T21:21:59.923411+00:00",
+    "funder": "",
+    "funder_name": null,
+    "mint": "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
+    "multiple": 5.05,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 91.38,
+    "qualified": true,
+    "realised_multiple": 5.05,
+    "source": "gmgn",
+    "still_holding_pct": 21.1,
+    "symbol": "WIFYEAR",
+    "tier": "5x+",
+    "total_multiple": 5.75,
+    "transferred_out": false,
+    "unrealised_usd": 13.79,
+    "usd_in": 19.79,
+    "usd_out": 100.0,
+    "wallet": "2Fb9anBVdPLeocsT1EDVsiFGbAv77KDj9erTzDTwj4b5",
+    "wallet_tags": []
+   }
+  ]
+ },
  "2FrjvgfLR5neXF34byZxKU8koiyWfDc9JDR2ycV9xNoc": {
   "hits": [
    {
@@ -13804,6 +13834,36 @@
    }
   ]
  },
+ "DBzLcy67YErNeRESm5f8qjANjQjghU6ZSVY8kQrDXfT9": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9902,
+    "first_buy_time": 1798663784,
+    "first_entry_mcap": 9902,
+    "found_at": "2026-12-30T21:21:59.923411+00:00",
+    "funder": "Cc3bpPzUvgAzdW9Nv7dUQ8cpap8Xa7ujJgLdpqGrTCu6",
+    "funder_name": null,
+    "mint": "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
+    "multiple": 6.02,
+    "n_trades": 6,
+    "origin": "Pump.fun",
+    "pnl_usd": 128.89,
+    "qualified": true,
+    "realised_multiple": 6.02,
+    "source": "gmgn",
+    "still_holding_pct": 23.7,
+    "symbol": "WIFYEAR",
+    "tier": "5x+",
+    "total_multiple": 7.49,
+    "transferred_out": false,
+    "unrealised_usd": 36.16,
+    "usd_in": 24.58,
+    "usd_out": 147.88,
+    "wallet": "DBzLcy67YErNeRESm5f8qjANjQjghU6ZSVY8kQrDXfT9",
+    "wallet_tags": []
+   }
+  ]
+ },
  "DC9PnRMCU2Vtb7Z49MEKzbvCE9Q65GagxeCRyZ4vR9PH": {
   "hits": [
    {
@@ -15131,6 +15191,38 @@
     "wallet": "EC7Cp1Vqe9u3qDvWL5uQef9Ls6uoi3qjEHrunWp9jQP7",
     "wallet_tags": [
      "gmgn"
+    ]
+   }
+  ]
+ },
+ "ECcJC5z9LQgFthMeCtva2DPFem7MiGgfLtufMjAujgiE": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7804,
+    "first_buy_time": 1798663698,
+    "first_entry_mcap": 7804,
+    "found_at": "2026-12-30T21:21:59.923411+00:00",
+    "funder": "3VePLnbJnh9wqHMgtNEhmWyhLTQf6o44KAukpkbuZZjM",
+    "funder_name": null,
+    "mint": "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
+    "multiple": 6.21,
+    "n_trades": 25,
+    "origin": "Pump.fun",
+    "pnl_usd": 146.74,
+    "qualified": true,
+    "realised_multiple": 6.21,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "WIFYEAR",
+    "tier": "5x+",
+    "total_multiple": 6.21,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 28.73,
+    "usd_out": 178.34,
+    "wallet": "ECcJC5z9LQgFthMeCtva2DPFem7MiGgfLtufMjAujgiE",
+    "wallet_tags": [
+     "photon"
     ]
    }
   ]
