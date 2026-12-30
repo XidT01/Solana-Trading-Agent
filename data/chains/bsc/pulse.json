@@ -755,16 +755,17 @@
    "0xde635bc3a90340af4f60f9a1dd71560d938b7777",
    "0x3d5af123e65b7d92f09889cb939436ac7c1f7777",
    "0xbc67db649027445101b91a188de469b751557777",
-   "0xa41b4dab169ba9019098111cb19b238888887777"
+   "0xa41b4dab169ba9019098111cb19b238888887777",
+   "0x527764ad2d5ce277cd79adcba75e6322b54effff"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "flap": 69,
-   "fourmeme": 1
+   "fourmeme": 2
   },
-  "near_sum": 2040,
-  "new_sum": 2040,
+  "near_sum": 2160,
+  "new_sum": 2160,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -987,7 +988,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 34,
+  "samples": 36,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -1022,7 +1023,7 @@
    "pope": 2,
    "pqa": 2,
    "pqagents": 2,
-   "quantum": 2,
+   "quantum": 3,
    "sheep": 7,
    "summer": 2,
    "txt": 3,
