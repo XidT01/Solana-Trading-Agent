@@ -4147,5 +4147,89 @@
   "usd": 196,
   "wallet": "0x48138f98cbd6e958a9606075db045a8dba682d59",
   "who": " (1 win, best 7.8x \u00b7 WR 44%)"
+ },
+ {
+  "at": "2026-12-30T11:12:34+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 15979,
+  "reject": [],
+  "score": null,
+  "symbol": "testosterone",
+  "token": "AhXUagGEMQcpVSjtVKesLEGyognRhAA37tBAYrfspump",
+  "type": "buy",
+  "usd": 416,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-30T11:18:18+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 3700,
+  "reject": [],
+  "score": null,
+  "symbol": "PQD",
+  "token": "4VJym9NU2xFh3tJwCWV24D11co6AqKw7h92REyrKpump",
+  "type": "buy",
+  "usd": 200,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-30T11:18:18+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "mint not renounced"
+  ],
+  "grade": null,
+  "mcap": 974130,
+  "reject": [
+   "mint_not_renounced"
+  ],
+  "score": null,
+  "symbol": "DOGE",
+  "token": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+  "type": "buy",
+  "usd": 202,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-30T11:26:15+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 21618,
+  "reject": [],
+  "score": null,
+  "symbol": "bSOL",
+  "token": "HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump",
+  "type": "buy",
+  "usd": 347,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-30T11:23:55+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4893,
+  "reject": [],
+  "score": null,
+  "symbol": "\u8715\u53d8",
+  "token": "0x1b9b57290204431d923f4d57e6af179460fe4444",
+  "type": "buy",
+  "usd": 136,
+  "wallet": "0xe7ef47d37d61f9505f5b696926e6c9e2aa79570b",
+  "who": " (1 win, best 26.4x \u00b7 WR 33%)"
  }
 ]
