@@ -1393,15 +1393,25 @@
    "0x4d05f446cef746271f6bc98f34d6e4c9799c441d",
    "0x89ea69b19b787750f9b4e1db89ba2f4c5b335e21",
    "0x0fe6471572f117e0fb2567cd54d02afc09a9534f",
-   "0x2363c9f1505171ae82e40888c8ae2a1e70330ba0"
+   "0x2363c9f1505171ae82e40888c8ae2a1e70330ba0",
+   "0xf8e8a95ad35890b2c8ae9e81964aadad72a7cc65",
+   "0xec8abcaf2784205635d29255c9b8051f499dc6a1",
+   "0x3fd1c72c7c907a925a6787e7232fcd2ea17e3906",
+   "0xa990ab3ef2f8c587de965dcea05f2a950ed8445e",
+   "0x5bdc7e7b39e30adf4cda24137386962ffb13089f",
+   "0x5f42d3844ce288e12ec2ee5ee990d2ff3702e284",
+   "0xba4dbbefb02d596d84189418bf85dc97f5542d38",
+   "0x135e5b9903a639df6ae20cc93890aa604833c3aa",
+   "0x4f5331031fdc894906ffaae0eda7f425d70a5cba",
+   "0x5725288bb256eccfe0d8f07f3d22877871926ab4"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 131
+   "zora": 141
   },
-  "near_sum": 1139,
-  "new_sum": 1140,
+  "near_sum": 1259,
+  "new_sum": 1260,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1419,26 +1429,27 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 19,
+  "samples": 21,
   "words": {
    "accounts": 2,
    "ainn": 13,
-   "before": 6,
-   "buddy": 1,
-   "carecoin": 1,
+   "before": 7,
    "crypto": 3,
-   "dittmann": 3,
+   "dittmann": 4,
    "eden": 2,
    "elon": 4,
    "fcr": 2,
    "federal": 2,
-   "fund": 3,
+   "fucking": 5,
+   "fund": 4,
    "gen": 6,
    "generative": 6,
+   "hours": 5,
    "intelligence": 6,
-   "live": 12,
+   "live": 13,
    "lucky": 2,
    "memes": 3,
+   "million": 3,
    "monero": 7,
    "network": 20,
    "new": 2,
@@ -1458,8 +1469,7 @@
    "slr": 4,
    "staffa": 2,
    "supertrump": 2,
-   "trc20": 2,
-   "until": 12,
+   "until": 13,
    "xmr": 7
   }
  }
