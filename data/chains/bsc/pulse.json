@@ -753,8 +753,8 @@
    "flap": 59,
    "fourmeme": 1
   },
-  "near_sum": 120,
-  "new_sum": 120,
+  "near_sum": 240,
+  "new_sum": 240,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -908,11 +908,11 @@
    },
    "0xf95dc0892aa93254d4d2613f3814480184417777": {
     "launchpad": "flap_pool_launch",
-    "peak": 144391,
+    "peak": 151223,
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 2,
+  "samples": 4,
   "words": {
    "audacity": 2,
    "auspicious": 2,

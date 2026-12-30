@@ -3566,5 +3566,35 @@
   "usd": 176,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 51%)"
+ },
+ {
+  "at": "2026-12-30T00:38:34.048803+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 34%",
+   "X account launched 35 coins"
+  ],
+  "grade": "A",
+  "mcap": 29446,
+  "score": 83,
+  "smart": 12,
+  "symbol": "oracle",
+  "token": "7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-30T00:53:33.945835+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 23%",
+   "X account launched 32 coins"
+  ],
+  "grade": "A",
+  "mcap": 123197,
+  "score": 93,
+  "smart": 5,
+  "symbol": "AI",
+  "token": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+  "type": "scorecard"
  }
 ]

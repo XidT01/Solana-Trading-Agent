@@ -1324,15 +1324,17 @@
    "0x35e500ae125126d7b2cb1e15091d59d1663a4cd4",
    "0x8372f5c1da522f9fad33959f3ff01efad993823a",
    "0xd328d1f36bf0ce5ecf4c5df68c25ffa3cc182395",
-   "0x8963386d44b3f10a5b2140e384327931a022f916"
+   "0x8963386d44b3f10a5b2140e384327931a022f916",
+   "0x3a7d6ba46ea203922f1169f9d3f6af7085c39ab9",
+   "0x921a637aa01a33841f557bcb7a78dac905769598"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 62
+   "zora": 64
   },
-  "near_sum": 120,
-  "new_sum": 120,
+  "near_sum": 240,
+  "new_sum": 240,
   "runners": {
    "0x91bfd7025306c77170ed002c92f6a4716758fba3": {
     "launchpad": "bankr",
@@ -1350,7 +1352,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 2,
+  "samples": 4,
   "words": {
    "buddy": 1,
    "carecoin": 1,
@@ -1372,7 +1374,7 @@
    "midnight": 1,
    "monero": 5,
    "mythosfarm": 1,
-   "network": 2,
+   "network": 3,
    "new": 2,
    "neweden": 2,
    "night": 1,
