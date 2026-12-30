@@ -4073,38 +4073,6 @@
    }
   ]
  },
- "0x7da60cdc97f5beef72b61ec2c2fb0e00679c0fc0": {
-  "hits": [
-   {
-    "avg_entry_mcap": 10770,
-    "first_buy_time": 1798444281,
-    "first_entry_mcap": 10770,
-    "found_at": "2026-12-28T12:21:45.293257+00:00",
-    "funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
-    "funder_name": null,
-    "mint": "0xca520000000000000000002369a2fb014f367777",
-    "multiple": 6.11,
-    "n_trades": 3,
-    "origin": "flap_pve",
-    "pnl_usd": 627.51,
-    "qualified": true,
-    "realised_multiple": 6.11,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "CAS20",
-    "tier": "5x+",
-    "total_multiple": 6.11,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 123.23,
-    "usd_out": 753.12,
-    "wallet": "0x7da60cdc97f5beef72b61ec2c2fb0e00679c0fc0",
-    "wallet_tags": [
-     "fresh_wallet"
-    ]
-   }
-  ]
- },
  "0x7e26098a323df2c45bff405befa6fa04951777c9": {
   "hits": [
    {

@@ -4318,5 +4318,81 @@
   "usd": 100,
   "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
   "who": " (1 win, best 13.4x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-30T09:47:18+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 31%"
+  ],
+  "grade": null,
+  "mcap": 30626,
+  "reject": [],
+  "score": null,
+  "symbol": "KM",
+  "token": "0x0f52e35ae09e4a4478669f6645b6402d9ad07777",
+  "type": "buy",
+  "usd": 196,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-30T10:24:19+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 16512,
+  "reject": [],
+  "score": null,
+  "symbol": "\u80d6\u4e94",
+  "token": "0x880d732e10841beda38f8b7e3376331080f17777",
+  "type": "buy",
+  "usd": 397,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-30T12:10:31+00:00",
+  "chain": "bsc",
+  "cluster": 2,
+  "flags": [
+   "bundlers 50%",
+   "X account reused by 69 coins",
+   "X account launched 5774 coins"
+  ],
+  "grade": "D",
+  "mcap": 157811,
+  "reject": [
+   "bundled_50%"
+  ],
+  "score": 40,
+  "symbol": "\u98de\u7f8a",
+  "token": "0xca520000000000000000003912ca67a7ce977777",
+  "type": "buy",
+  "usd": 1986,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 37%)"
+ },
+ {
+  "at": "2026-12-30T12:22:24+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 22%",
+   "X account reused by 37 coins",
+   "X account launched 2801 coins"
+  ],
+  "grade": "A",
+  "mcap": 596307,
+  "reject": [],
+  "score": 88,
+  "symbol": "GMC",
+  "token": "0xdbef02ee0459439a3fddd113ea997b34ce0a7777",
+  "type": "buy",
+  "usd": 786,
+  "wallet": "0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d",
+  "who": " (1 win, best 12.2x \u00b7 WR 37%)"
  }
 ]
