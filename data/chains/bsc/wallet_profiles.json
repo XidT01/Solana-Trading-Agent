@@ -93,18 +93,18 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 373,
-  "losses": 104,
+  "coins_traded": 344,
+  "losses": 96,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
-  "realised_pnl_usd": -844.75,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -731.87,
   "source": "gmgn",
-  "swaps": 614,
+  "swaps": 585,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.235,
-  "wins": 269
+  "win_rate": 0.238,
+  "wins": 248
  },
  "0x05a5941cf2e10a50411a8f3d502ecae1927cb377": {
   "big_wins": 1,
@@ -127,19 +127,19 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 483,
-  "losses": 144,
+  "coins_traded": 376,
+  "losses": 105,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": 7462.66,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": 6041.52,
   "source": "gmgn",
-  "swaps": 715,
+  "swaps": 515,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
-  "win_rate": 0.45,
-  "wins": 339
+  "win_rate": 0.444,
+  "wins": 271
  },
  "0x074e84898a4c2badaafc3cca68260c8b7f53b860": {
   "big_wins": 0,
@@ -229,19 +229,19 @@
   "big_wins": 2,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 369,
-  "losses": 171,
+  "coins_traded": 398,
+  "losses": 193,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
-  "realised_pnl_usd": 5093.72,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": 4219.3,
   "source": "gmgn",
-  "swaps": 1572,
+  "swaps": 1784,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
   "win_rate": 0.188,
-  "wins": 198
+  "wins": 205
  },
  "0x0cf543ad8fd33bac53bd21a23967e3cebba5931c": {
   "big_wins": 0,
@@ -327,18 +327,18 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 193,
-  "losses": 33,
+  "coins_traded": 199,
+  "losses": 35,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:49:19.038808+00:00",
-  "realised_pnl_usd": 103.67,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": 5266.64,
   "source": "gmgn",
-  "swaps": 288,
+  "swaps": 362,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.333,
-  "wins": 160
+  "win_rate": 0.357,
+  "wins": 164
  },
  "0x11e0290cf30c4a7aa4f041b2660470c9bf1fb7b4": {
   "big_wins": 6,
@@ -910,7 +910,7 @@
   "coins_traded": 61,
   "losses": 6,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
   "realised_pnl_usd": -104.76,
   "source": "gmgn",
   "swaps": 6,
@@ -1027,19 +1027,19 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 548,
-  "losses": 250,
+  "coins_traded": 502,
+  "losses": 230,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -1082.24,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -1069.03,
   "source": "gmgn",
-  "swaps": 1163,
+  "swaps": 1104,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
   "win_rate": 0.223,
-  "wins": 298
+  "wins": 272
  },
  "0x39aecc4f9c175c282a043a3d0bc17d5fc162b204": {
   "big_wins": 0,
@@ -1180,19 +1180,19 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 131,
-  "losses": 41,
+  "coins_traded": 39,
+  "losses": 3,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:19:18.597881+00:00",
-  "realised_pnl_usd": -41.17,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": -26.48,
   "source": "gmgn",
-  "swaps": 26,
+  "swaps": 3,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
-  "win_rate": 0.196,
-  "wins": 90
+  "win_rate": 0.0,
+  "wins": 36
  },
  "0x3f4fa89ca626c36040f26dd33acb21e6ed4f5484": {
   "big_wins": 1,
@@ -1474,21 +1474,21 @@
   "wins": 19
  },
  "0x4f55cb15805ce098bdde722d49d1c464b51cc222": {
-  "big_wins": 1,
+  "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 523,
-  "losses": 232,
+  "coins_traded": 374,
+  "losses": 154,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -4491.71,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -4670.42,
   "source": "gmgn",
-  "swaps": 808,
+  "swaps": 646,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.194,
-  "wins": 291
+  "win_rate": 0.176,
+  "wins": 220
  },
  "0x502d2ccd0479d82057c2bdb20b3057b2b74216b5": {
   "big_wins": 1,
@@ -2003,7 +2003,7 @@
   "coins_traded": 69,
   "losses": 6,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
   "realised_pnl_usd": 129.37,
   "source": "gmgn",
   "swaps": 22,
@@ -2014,22 +2014,22 @@
   "wins": 63
  },
  "0x66b15e912c6ae60068d1cdde5e93b34fdef7ea78": {
-  "big_wins": 1,
+  "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 277,
-  "losses": 146,
+  "coins_traded": 1,
+  "losses": 0,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -328.26,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": 0.0,
   "source": "gmgn",
-  "swaps": 108,
+  "swaps": 0,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
-  "win_rate": 0.146,
-  "wins": 131
+  "win_rate": 0.0,
+  "wins": 1
  },
  "0x66e7d1fc6e7ee7ef3aeae9413f6dee0bbb14c843": {
   "big_wins": 1,
@@ -2055,10 +2055,10 @@
   "coins_traded": 242,
   "losses": 81,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -86.78,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -27.52,
   "source": "gmgn",
-  "swaps": 146,
+  "swaps": 79,
   "tags": [],
   "win_rate": 0.445,
   "wins": 161
@@ -2212,19 +2212,19 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 244,
-  "losses": 90,
+  "coins_traded": 177,
+  "losses": 59,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
-  "realised_pnl_usd": 303.69,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": -544.16,
   "source": "gmgn",
-  "swaps": 450,
+  "swaps": 275,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
-  "win_rate": 0.29,
-  "wins": 154
+  "win_rate": 0.235,
+  "wins": 118
  },
  "0x6d86d1fe995938b6237860840a1b050372acd5bc": {
   "big_wins": 0,
@@ -2365,10 +2365,10 @@
   "coins_traded": 326,
   "losses": 165,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -484.7,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -307.45,
   "source": "gmgn",
-  "swaps": 225,
+  "swaps": 62,
   "tags": [],
   "win_rate": 0.236,
   "wins": 161
@@ -2888,10 +2888,10 @@
   "coins_traded": 472,
   "losses": 179,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
-  "realised_pnl_usd": -259.64,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -282.8,
   "source": "gmgn",
-  "swaps": 942,
+  "swaps": 878,
   "tags": [
    "gmgn"
   ],
@@ -3122,19 +3122,19 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 210,
-  "losses": 64,
+  "coins_traded": 96,
+  "losses": 15,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
-  "realised_pnl_usd": 257.05,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": 189.45,
   "source": "gmgn",
-  "swaps": 179,
+  "swaps": 68,
   "tags": [
    "gmgn",
    "gmgn_go"
   ],
-  "win_rate": 0.362,
-  "wins": 146
+  "win_rate": 0.4,
+  "wins": 81
  },
  "0x982a42b0a260e950969ceabd043d8fc8190f3601": {
   "big_wins": 0,
@@ -3307,7 +3307,7 @@
   "coins_traded": 88,
   "losses": 9,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
   "realised_pnl_usd": -315.62,
   "source": "gmgn",
   "swaps": 35,
@@ -3686,18 +3686,18 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 144,
-  "losses": 64,
+  "coins_traded": 161,
+  "losses": 88,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:49:19.038808+00:00",
-  "realised_pnl_usd": 5120.8,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": -12863.4,
   "source": "gmgn",
-  "swaps": 1046,
+  "swaps": 1205,
   "tags": [
    "pumpfun"
   ],
-  "win_rate": 0.374,
-  "wins": 80
+  "win_rate": 0.311,
+  "wins": 73
  },
  "0xb1a09235bc06f82d39ef004d5fc0329670efde61": {
   "big_wins": 1,
@@ -4392,18 +4392,18 @@
   "big_wins": 2,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 1024,
-  "losses": 588,
+  "coins_traded": 974,
+  "losses": 562,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
-  "realised_pnl_usd": 459.16,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": 751.12,
   "source": "gmgn",
-  "swaps": 4389,
+  "swaps": 4281,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.236,
-  "wins": 436
+  "win_rate": 0.235,
+  "wins": 412
  },
  "0xcfa8f426fd42b559e5493906bcd64742d2857de9": {
   "big_wins": 0,
@@ -4459,18 +4459,18 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 440,
-  "losses": 218,
+  "coins_traded": 393,
+  "losses": 196,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -2262.84,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -1849.56,
   "source": "gmgn",
-  "swaps": 620,
+  "swaps": 561,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.251,
-  "wins": 222
+  "win_rate": 0.243,
+  "wins": 197
  },
  "0xd36f9f5f572a8e963794d0a5e7a0d9488cfec8cc": {
   "big_wins": 0,
@@ -4643,18 +4643,18 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 30,
-  "losses": 18,
+  "coins_traded": 33,
+  "losses": 19,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:49:19.038808+00:00",
-  "realised_pnl_usd": 811.17,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": 651.96,
   "source": "gmgn",
-  "swaps": 95,
+  "swaps": 97,
   "tags": [
    "pumpfun"
   ],
-  "win_rate": 0.182,
-  "wins": 12
+  "win_rate": 0.174,
+  "wins": 14
  },
  "0xd9f7622b9b3713547900106dc22f41fbb2fe954f": {
   "big_wins": 0,
@@ -4663,7 +4663,7 @@
   "coins_traded": 74,
   "losses": 10,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:04:18.481909+00:00",
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
   "realised_pnl_usd": -87.32,
   "source": "gmgn",
   "swaps": 5,
@@ -4709,18 +4709,18 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 67,
-  "losses": 13,
+  "coins_traded": 71,
+  "losses": 25,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": 118.89,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": 172.94,
   "source": "gmgn",
-  "swaps": 85,
+  "swaps": 155,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.435,
-  "wins": 54
+  "win_rate": 0.324,
+  "wins": 46
  },
  "0xdc64c436fccfd09676ea8691557216b1b3519153": {
   "big_wins": 3,
@@ -4808,18 +4808,18 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 635,
-  "losses": 226,
+  "coins_traded": 636,
+  "losses": 234,
   "period": "30d",
-  "profiled_at": "2026-12-29T16:49:18.432636+00:00",
-  "realised_pnl_usd": -7149.39,
+  "profiled_at": "2026-12-30T17:34:19.490876+00:00",
+  "realised_pnl_usd": -7219.5,
   "source": "gmgn",
-  "swaps": 1650,
+  "swaps": 1732,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.386,
-  "wins": 409
+  "win_rate": 0.383,
+  "wins": 402
  },
  "0xdfb6c7adb4d4e383e2d06a9f745513acb8e7358e": {
   "big_wins": 1,
@@ -5045,18 +5045,18 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 51,
-  "losses": 19,
+  "coins_traded": 56,
+  "losses": 23,
   "period": "30d",
-  "profiled_at": "2026-12-29T17:49:19.038808+00:00",
-  "realised_pnl_usd": 4221.72,
+  "profiled_at": "2026-12-30T17:49:19.928967+00:00",
+  "realised_pnl_usd": 4093.44,
   "source": "gmgn",
-  "swaps": 114,
+  "swaps": 129,
   "tags": [
    "gmgn"
   ],
-  "win_rate": 0.13,
-  "wins": 32
+  "win_rate": 0.077,
+  "wins": 33
  },
  "0xecee11e95562abe149c926bdaa44241d4a04ffeb": {
   "big_wins": 0,
