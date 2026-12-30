@@ -6294,17 +6294,40 @@
    "DZX6NiCLUqtqtwA7PEeR7S4SvNuSgLxnEJbNrPfcFJWL",
    "EMLGn41HyqUvzQc3HMu83AmUo6t2wHrNKWtUNSf9pump",
    "J7m9h1vq94wuWsEz3ZpW3B4FD3fbcdAdBuzoPEGPfHfk",
-   "HVz5oTK4CjNRza7QAVSjY56QYd3fqdM4AEnVz4Sa69w"
+   "HVz5oTK4CjNRza7QAVSjY56QYd3fqdM4AEnVz4Sa69w",
+   "Aaz6n8dyMtvN72XYA81zboRpNxk69xmRoZxuU1LkEKDS",
+   "EEbEqdJxBVKAFfEAmUKAsVgXL5NTvSC2QBXjUAbhpump",
+   "22dmj9ymCMqtnn6QwuXBFsYzBceUqsDhurDDHoAcJvap",
+   "BRMvYVEN1KswWJJNKFyn9yzFcDLrJA8DA4yu9xYRRkGT",
+   "4dw5mzdqrKzcDjSXnSHsPiMzks6ZNiz9932sfZkgz3wM",
+   "L3v1QGEjWegXn23i9EydBJgeXna9FDQW2Uth24z7Vcj",
+   "4mQ5sXJ7ZuKKenkH961CJMDs3P4K27uHRrpbPggDrAZt",
+   "C9HrwpGby3EPcKqU6FbAhgso7emMF1dgdjBZQ9Ytpump",
+   "GxdDY1nKzLd2KcXBEeX9QVwKzZQJ2QvDgZWpnNYAmKhc",
+   "68cwX6gzV3cVoKfKxbnoUPMZHmKXCf1sMdmFs6u36pcc",
+   "7zF3jcFDenfvbc7YQxebKHHfCu9epiKL7TioZUdBEGTw",
+   "Jbj4VXHFj7WbZD4XCtP4jTzxkLB7JJRhsHtktSfocrj",
+   "H5794sRZFstJkfk7kZTeH75nWnfE4bUznTbTV2bhpump",
+   "GGYuqdXQwH8cZoMVbUu94MfDmVooMraadqanrnDyJqd1",
+   "87D2QSSYoT7JhBZS5RJc6V71KgPWDCtoSsYjqNNHpump",
+   "2huwQpTp4mmH8WhGwSA8gWyzFR7TpAEGy71jWuqWdBKo",
+   "4KAU16gSUXGBkZ2HU3DMStkvHezq8k6hMmacCeHpmjpM",
+   "CsJhWq9FQhJfk5sBPDNG7fSjbhcpMhEEPoc8CLRuEZdR",
+   "EEKXjzcRXNydVnsQkWgjsE3VMnYYijV6GLrQDwDnr6AG",
+   "Cm9P6hCszp53TVDtqG18YcuRSp7GJWLjkrrmVw175bP6",
+   "8VTDu4E2ZyLkRYthq8adLh4ViVNrJng5e6u6GKiSpump",
+   "6cN6yT6E9nigMbKVx71Tj3oko2CMPxdqaAVnNtK8ukUe",
+   "GU5bwrqYoQDR8TgfEUyHVLUzYXpyrFMAXJa4nxggk39k"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 168,
-   "meteora_virtual_curve": 572,
-   "pump_mayhem": 82
+   "Pump.fun": 172,
+   "meteora_virtual_curve": 589,
+   "pump_mayhem": 84
   },
-  "near_sum": 2160,
-  "new_sum": 2160,
+  "near_sum": 2280,
+  "new_sum": 2280,
   "runners": {
    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
     "launchpad": "Pump.fun",
@@ -6363,7 +6386,7 @@
    },
    "54XPNsstD7vv8TozX6cJQAnZMNyo36GpJy382ngapump": {
     "launchpad": "Pump.fun",
-    "peak": 681297,
+    "peak": 821323,
     "symbol": "MAX"
    },
    "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": {
@@ -6420,6 +6443,11 @@
     "launchpad": "Pump.fun",
     "peak": 421042,
     "symbol": "MEME2027"
+   },
+   "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump": {
+    "launchpad": "Pump.fun",
+    "peak": 130839,
+    "symbol": "VERITY"
    },
    "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": {
     "launchpad": "Pump.fun",
@@ -6663,7 +6691,7 @@
    },
    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
     "launchpad": "Pump.fun",
-    "peak": 691129,
+    "peak": 720347,
     "symbol": "AINN"
    },
    "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": {
@@ -6687,7 +6715,7 @@
     "symbol": "BBBD"
    }
   },
-  "samples": 36,
+  "samples": 38,
   "words": {
    "accounts": 14,
    "ainn": 59,
@@ -6703,14 +6731,14 @@
    "gen": 6,
    "help": 9,
    "leo": 16,
-   "live": 52,
-   "max": 27,
+   "live": 54,
+   "max": 28,
    "maximus": 14,
    "meme": 8,
    "memes": 21,
    "ncash": 6,
-   "network": 63,
-   "news": 63,
+   "network": 64,
+   "news": 64,
    "nigga": 6,
    "oracle": 14,
    "pontifex": 10,
@@ -6725,7 +6753,7 @@
    "riskbets": 10,
    "rush": 22,
    "somebody": 9,
-   "until": 43,
+   "until": 45,
    "white": 10,
    "xiv": 16,
    "year": 13
