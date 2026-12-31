@@ -6258,5 +6258,77 @@
   "usd": 476,
   "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
   "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T20:10:46+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 36%"
+  ],
+  "grade": null,
+  "mcap": 4368,
+  "reject": [],
+  "score": null,
+  "symbol": "\u5c0f\u9e4f IRON",
+  "token": "0xd9c8e13d462d2b7164087f69c3ff66e0bf107777",
+  "type": "buy",
+  "usd": 156,
+  "wallet": "0xf4e6528f5588fc8f7fa13162bc5ade28278dde11",
+  "who": " (1 win, best 17.4x \u00b7 WR 30%)"
+ },
+ {
+  "at": "2026-12-31T20:12:39+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 28462,
+  "reject": [],
+  "score": null,
+  "symbol": "Optimi",
+  "token": "6gvupBxDPRXhgyzspA3a4Mw4JDoLuLTE5X9TbhNhpump",
+  "type": "buy",
+  "usd": 245,
+  "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
+  "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T20:12:39+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "mint not renounced",
+   "can freeze wallets"
+  ],
+  "grade": null,
+  "mcap": 992834,
+  "reject": [
+   "mint_not_renounced",
+   "can_freeze_wallets"
+  ],
+  "score": null,
+  "symbol": "TSLA",
+  "token": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+  "type": "buy",
+  "usd": 230,
+  "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
+  "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T20:32:43+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 15961,
+  "reject": [],
+  "score": null,
+  "symbol": "2026",
+  "token": "CzFWET18ktDPYZpEbJX5X7RnQojiU2uaeFgKQjjpump",
+  "type": "buy",
+  "usd": 246,
+  "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
+  "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
  }
 ]
