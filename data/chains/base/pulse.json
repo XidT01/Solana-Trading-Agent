@@ -1934,24 +1934,32 @@
    "0x863b1bd641a7fefdb463dbefcb07614f49d57299",
    "0x7a7493869281f9c0ad069002478d9b13fddd9be2",
    "0x17ba3782fc0de3a452c81f37a2f6f5e0f39526c8",
-   "0x962308b91f4d08a693391b0bf6bd7b3bb616a6c1"
+   "0x962308b91f4d08a693391b0bf6bd7b3bb616a6c1",
+   "0x24e7f7ce33f53b90e2f519cb88f56fefefedf4c4",
+   "0xff08afd074ddb02dad97537b1466567ed9b33083",
+   "0xedc1c3fdf1f012ed3565e37d0eaf97323abcc3e2",
+   "0xe5835ac0f30250ef15dd8ea5ec03439fe09fadeb",
+   "0xfcef475713c1d31b28971706a59b8d89f7c7daae",
+   "0x1f5ce9c86fd951fa46f353046179a232a431293d",
+   "0x09783b86081738cb0f527e83dd400d36b073f9b1",
+   "0xdd638ad6847e423161c6964d9a5864811b907f1e"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 114
+   "zora": 122
   },
-  "near_sum": 660,
-  "new_sum": 660,
+  "near_sum": 780,
+  "new_sum": 780,
   "runners": {
    "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3": {
     "launchpad": "bankr",
-    "peak": 515862,
+    "peak": 523125,
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 11,
+  "samples": 13,
   "words": {
    "aiai": 2,
    "aihall": 2,
@@ -1969,13 +1977,11 @@
    "eden": 2,
    "erc20": 1,
    "hall": 2,
-   "institute": 2,
+   "institute": 3,
    "intelligence": 1,
    "kit": 1,
    "leo": 1,
-   "lil": 1,
-   "ludlow": 2,
-   "maker": 1,
+   "ludlow": 3,
    "market": 2,
    "memecoiner": 2,
    "network": 9,
@@ -1992,7 +1998,9 @@
    "three": 2,
    "two": 2,
    "viren": 2,
-   "white": 2
+   "white": 2,
+   "yuto": 2,
+   "yutocoin": 2
   }
  }
 }
