@@ -2336,16 +2336,26 @@
    "0xd943d3102832d8c800c689e64b357840474f82bc",
    "0x7d21753ac057a5e5e650d2988b7f194bcde78034",
    "0x8ab8063294461ecddbcb6fc08c320d6e059d334a",
-   "0x9b9779c68f98018298ff6d92d839c7ff4ca288f6"
+   "0x9b9779c68f98018298ff6d92d839c7ff4ca288f6",
+   "0x0b5446b47bb7cdd9496e5c680cb2e1b5084f441b",
+   "0xd07001e0339418cce4c25167373016438613fe3c",
+   "0xd641e80da3fcb31eba094dc3dd845b9f5711351f",
+   "0x855ee6e576e537e1f5fb72eeaedd054ba1e6b46f",
+   "0x073790fe078e9533f835dc878d0493e285890418",
+   "0x6cf763eea34caf1e549c1aee4527341ef0bfc6ac",
+   "0xd6c77af31f5c8769a6c79c8515737993227bc777",
+   "0x959a8e17dbeea7a32d6b54ba11f007a59a1a520d",
+   "0xf195d5a2e49ccc7b8db9ae1cf497f8ebd17174fe",
+   "0x9ab815e98840cb9e3f55cd4eb2cf98b52ddfb095"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 515
+   "zora": 525
   },
-  "near_sum": 4315,
-  "new_sum": 4320,
+  "near_sum": 4435,
+  "new_sum": 4440,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2363,7 +2373,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 72,
+  "samples": 74,
   "words": {
    "ainn": 7,
    "american": 5,
