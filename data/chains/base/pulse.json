@@ -2500,16 +2500,42 @@
    "0x9d4bd823149d1dcbe43498ef1e33dcad4bcf6a0f",
    "0xe367e254fb93e432dc09fbff40c97ceade90be07",
    "0x8e50a960205a9169a340396a7889b6410bae5de3",
-   "0x390b9bcecc7bb0d1ac81121a9fb9cafbce5dfe12"
+   "0x390b9bcecc7bb0d1ac81121a9fb9cafbce5dfe12",
+   "0x68282f6dab9acb86b73cdd63bb9ea500d8bbaaa7",
+   "0xb5635c611dd06ad71b913196a4b6db6e25ebaebe",
+   "0xc7a7077346cd6a1364575912c7073dfbdfc19cc9",
+   "0xef472ef37e9e57fa8285230c43219a36f06152de",
+   "0xf107402bff7b84d8b9ff0e8d64ed686452196957",
+   "0x1415b5396cc2dff9d5ea9a971bad999965d34968",
+   "0x7eb06184b94e0651df4c389cae4d434634923552",
+   "0x28a5630b186338eb20c0ce649b1a47effdb759b5",
+   "0xbf8f6f106406742da65d3be683e491a8e1614c06",
+   "0x08cc6e5de5d174e909f58b39ec59eb2854363fe1",
+   "0xd863271007a94184460faadaa12d28546d1e612c",
+   "0xcf55f8fefdbbe248ed0a52a9d8c84892fc8c66ed",
+   "0xfaee544e5df9d816039e6efaf2d7881b8be430ba",
+   "0x77ca462a11bd0850f1fcf4abf461aa90741b42f8",
+   "0x93fc95d9a12361863d24d5b95df0b6b4036ad0e8",
+   "0x266861cf578f7251485c2e31db7e18e90e59acd8",
+   "0xac231e105ac4363d472eb418832ec207747e9879",
+   "0x89d956e37575843e107edcc98aaca20ca0b0de31",
+   "0x5fb201ac940998b3c9a433111682f51e35291e93",
+   "0x5ae0648ae4ca7e7e71c5e69d79fa7a994f0f38f0",
+   "0x6f0a7668b4e966785526cde0c645a1063ab604c9",
+   "0x682dd78fbfd01227aaf36c5cc32249d06c433f49",
+   "0x4fd3fa3f2e27ee7c0f12ce241a9563d8eb389333",
+   "0xfcb63855e7052068011c950a8e0791f731229726",
+   "0xf93967142d9f8e6649fea70ad7d2618399e96cd1",
+   "0x71936383108c37f0595e6ffb6e4e9144ec0751c4"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 679
+   "zora": 705
   },
-  "near_sum": 5274,
-  "new_sum": 5280,
+  "near_sum": 5394,
+  "new_sum": 5400,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2527,7 +2553,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 88,
+  "samples": 90,
   "words": {
    "ainn": 7,
    "american": 5,
@@ -2548,7 +2574,7 @@
    "gold": 5,
    "gtfs": 5,
    "hold": 7,
-   "leanboy": 8,
+   "leanboy": 9,
    "market": 10,
    "memecoin": 5,
    "million": 22,
@@ -2559,7 +2585,7 @@
    "play": 8,
    "replicating": 23,
    "reserve": 33,
-   "self": 39,
+   "self": 40,
    "soar": 5,
    "sock": 5,
    "states": 14,
