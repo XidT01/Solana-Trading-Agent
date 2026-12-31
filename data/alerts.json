@@ -5201,5 +5201,35 @@
   "usd": 498,
   "wallet": "AkCckJHuEpcRoW2vFGXNd5m3HcdAkUHsoHcd8oivsTa1",
   "who": " (1 win, best 23.1x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T03:53:54.637281+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 37%"
+  ],
+  "grade": "A",
+  "mcap": 263025,
+  "score": 88,
+  "smart": 5,
+  "symbol": "YUTO",
+  "token": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T04:11:50+00:00",
+  "chain": "robinhood",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 13484,
+  "reject": [],
+  "score": null,
+  "symbol": "GOLD",
+  "token": "0x82ab209c8bde1fdf6d4d825677e445d3da348915",
+  "type": "buy",
+  "usd": 155,
+  "wallet": "0x734ceefdb6f3a7768ab79d8b3580be10549b6d02",
+  "who": " (1 win, best 14.3x \u00b7 WR 31%)"
  }
 ]
