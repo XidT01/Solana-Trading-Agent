@@ -5324,5 +5324,19 @@
   "usd": 223,
   "wallet": "0x134b7cc33c401aaadb128a6e61dc300ceefdd945",
   "who": " (1 win, best 37.8x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T06:40:49.805483+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 24%"
+  ],
+  "grade": "A",
+  "mcap": 57473,
+  "score": 95,
+  "smart": 8,
+  "symbol": "LUNARIANS",
+  "token": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
+  "type": "scorecard"
  }
 ]
