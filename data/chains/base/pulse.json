@@ -2303,16 +2303,30 @@
    "0x40ebf3c8d1c8c3464735a91a77df212c450b3e85",
    "0xf2071286b58d9a51d3bae31f9d451914ae6db337",
    "0xaf17a5d8f2af1808dd8033e2b2ae990b8e704bdf",
-   "0x2e0f08434ff5356d14730e90de7f5cb10b5bb6b5"
+   "0x2e0f08434ff5356d14730e90de7f5cb10b5bb6b5",
+   "0xbb9a1fcba7515a7905144f910f44a3f3f1cf0931",
+   "0x5c06118a3f86424157b3e7c3b575df03fa0d29bd",
+   "0x4c8a8f857fd9e4bc2277f9aba69ccced623baa16",
+   "0x4914ead14470302165655b343bbaf3e2caaaa2c9",
+   "0x6699d113cce47e3f2759ccc59a49096b9c1a6edd",
+   "0x4653b0abc747ac401db94c5ee59c3476c31a1a45",
+   "0x1083b510dd3eb7e1ff7deb0d4d2aa78cbd806f90",
+   "0xd259a0f99590942150a213b3f1f1792036035b7e",
+   "0xb0281873d7ad28ab59cd11ac4d7116a4aaec855f",
+   "0x4c38db0dfa7c585feb8f1b2e7c021a118965ecf2",
+   "0x1e160e609095be66b018cd1b4a1948d3a1518e25",
+   "0xc8eea3653f7557dc71c2de18343861f4860aa6ab",
+   "0x5f40b8d6285cc0a87c56d538c63447049bc4f691",
+   "0xf68d50d5d262009a73d6cbf934ef3589365b380a"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 482
+   "zora": 496
   },
-  "near_sum": 3956,
-  "new_sum": 3960,
+  "near_sum": 4075,
+  "new_sum": 4080,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2330,7 +2344,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 66,
+  "samples": 68,
   "words": {
    "ainn": 7,
    "american": 5,
@@ -2353,7 +2367,7 @@
    "gold": 5,
    "gtfs": 5,
    "market": 7,
-   "network": 15,
+   "network": 16,
    "news": 10,
    "oil": 48,
    "replicating": 23,
