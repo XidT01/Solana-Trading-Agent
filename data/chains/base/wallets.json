@@ -233,6 +233,36 @@
    }
   ]
  },
+ "0x1cf88fe906df0a922580b65785cf2ac8855a12b7": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6198,
+    "first_buy_time": 1798608493,
+    "first_entry_mcap": 6198,
+    "found_at": "2026-12-31T12:28:06.830538+00:00",
+    "funder": null,
+    "funder_name": null,
+    "mint": "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc",
+    "multiple": 6.37,
+    "n_trades": 4,
+    "origin": "clanker",
+    "pnl_usd": 128.57,
+    "qualified": true,
+    "realised_multiple": 6.37,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "KIT",
+    "tier": "5x+",
+    "total_multiple": 6.37,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 24.46,
+    "usd_out": 155.75,
+    "wallet": "0x1cf88fe906df0a922580b65785cf2ac8855a12b7",
+    "wallet_tags": []
+   }
+  ]
+ },
  "0x26fa249807732ca7e9066b454e7b3277689aa58e": {
   "hits": [
    {
@@ -243,21 +273,21 @@
     "funder": "0x246d6ed73ec5bb3893ec78281892109a9c428037",
     "funder_name": null,
     "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
-    "multiple": 5.15,
-    "n_trades": 55,
+    "multiple": 5.2,
+    "n_trades": 56,
     "origin": "clanker",
-    "pnl_usd": 741.85,
+    "pnl_usd": 740.2,
     "qualified": true,
-    "realised_multiple": 5.15,
+    "realised_multiple": 5.2,
     "source": "gmgn",
-    "still_holding_pct": 5.4,
+    "still_holding_pct": 0.0,
     "symbol": "STAFFA",
     "tier": "5x+",
-    "total_multiple": 5.23,
+    "total_multiple": 5.2,
     "transferred_out": false,
-    "unrealised_usd": 13.95,
+    "unrealised_usd": 0.0,
     "usd_in": 183.74,
-    "usd_out": 946.82,
+    "usd_out": 955.48,
     "wallet": "0x26fa249807732ca7e9066b454e7b3277689aa58e",
     "wallet_tags": [
      "fresh_wallet"
@@ -292,7 +322,6 @@
     "usd_out": 282.72,
     "wallet": "0x28f789bb90dd9503a6056b98735eb7e59efa18cb",
     "wallet_tags": [
-     "fresh_wallet",
      "gmgn"
     ]
    }
@@ -735,6 +764,38 @@
    }
   ]
  },
+ "0x6cb01efeee4d52aeec86dc74e2d37af7c7fa8a11": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5621,
+    "first_buy_time": 1798578818,
+    "first_entry_mcap": 5621,
+    "found_at": "2026-12-31T12:28:06.830538+00:00",
+    "funder": null,
+    "funder_name": null,
+    "mint": "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc",
+    "multiple": 8.81,
+    "n_trades": 2,
+    "origin": "clanker",
+    "pnl_usd": 354.21,
+    "qualified": true,
+    "realised_multiple": 8.81,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "KIT",
+    "tier": "5x+",
+    "total_multiple": 8.81,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 46.83,
+    "usd_out": 412.5,
+    "wallet": "0x6cb01efeee4d52aeec86dc74e2d37af7c7fa8a11",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x70413e38c277ca83d88000950b4d33caa267833e": {
   "hits": [
    {
@@ -1003,21 +1064,21 @@
     "funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
     "funder_name": null,
     "mint": "0xa27fcf47e2fbf82c342f10ce57de7dee3c6bcccc",
-    "multiple": 5.56,
-    "n_trades": 55,
+    "multiple": 5.61,
+    "n_trades": 56,
     "origin": "clanker",
-    "pnl_usd": 814.88,
+    "pnl_usd": 814.03,
     "qualified": true,
-    "realised_multiple": 5.56,
+    "realised_multiple": 5.61,
     "source": "gmgn",
-    "still_holding_pct": 5.4,
+    "still_holding_pct": 0.0,
     "symbol": "STAFFA",
     "tier": "5x+",
-    "total_multiple": 5.64,
+    "total_multiple": 5.61,
     "transferred_out": false,
-    "unrealised_usd": 15.07,
+    "unrealised_usd": 0.0,
     "usd_in": 183.74,
-    "usd_out": 1021.95,
+    "usd_out": 1031.43,
     "wallet": "0x8fe0c3124d66df032a23033521336b2f08d12abb",
     "wallet_tags": []
    }
@@ -1101,7 +1162,7 @@
     "tier": "5x+",
     "total_multiple": 5.38,
     "transferred_out": false,
-    "unrealised_usd": 2.81,
+    "unrealised_usd": 2.42,
     "usd_in": 72.2,
     "usd_out": 385.72,
     "wallet": "0x981eadd847cc0ae26d663c2705918adc2ae3358c",
