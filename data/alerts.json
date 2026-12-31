@@ -5292,5 +5292,37 @@
   "symbol": "COIN",
   "token": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T06:06:06+00:00",
+  "chain": "bsc",
+  "cluster": 2,
+  "flags": [],
+  "grade": null,
+  "mcap": 390593,
+  "reject": [],
+  "score": null,
+  "symbol": "\u706b\u7f8a",
+  "token": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
+  "type": "buy",
+  "usd": 103,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-31T06:14:07+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4007,
+  "reject": [],
+  "score": null,
+  "symbol": "bStock",
+  "token": "0xe4960daa06b2cf2ed2d443fe9222f269a3b67777",
+  "type": "buy",
+  "usd": 223,
+  "wallet": "0x134b7cc33c401aaadb128a6e61dc300ceefdd945",
+  "who": " (1 win, best 37.8x \u00b7 WR 31%)"
  }
 ]
