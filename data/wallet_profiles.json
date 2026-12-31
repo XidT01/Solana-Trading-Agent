@@ -7154,18 +7154,18 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 29,
-  "losses": 11,
+  "coins_traded": 32,
+  "losses": 12,
   "period": "30d",
-  "profiled_at": "2026-12-30T06:45:33.441046+00:00",
-  "realised_pnl_usd": 2437.46,
+  "profiled_at": "2026-12-31T06:55:49.932012+00:00",
+  "realised_pnl_usd": 2518.48,
   "source": "gmgn",
-  "swaps": 159,
+  "swaps": 169,
   "tags": [
    "proxima"
   ],
-  "win_rate": 0.538,
-  "wins": 18
+  "win_rate": 0.552,
+  "wins": 20
  },
  "B6d6aLbzTn6Tbk11QwFhgokLfXBLACvoh9ukQdS6VMV7": {
   "big_wins": 1,
@@ -11319,10 +11319,10 @@
   "coins_traded": 203,
   "losses": 137,
   "period": "30d",
-  "profiled_at": "2026-12-30T06:45:33.441046+00:00",
-  "realised_pnl_usd": 1330.38,
+  "profiled_at": "2026-12-31T06:55:49.932012+00:00",
+  "realised_pnl_usd": 1263.04,
   "source": "gmgn",
-  "swaps": 622,
+  "swaps": 654,
   "tags": [
    "arbitrager",
    "padre"
@@ -13315,10 +13315,10 @@
   "coins_traded": 28,
   "losses": 13,
   "period": "30d",
-  "profiled_at": "2026-12-30T06:45:33.441046+00:00",
-  "realised_pnl_usd": 67.84,
+  "profiled_at": "2026-12-31T06:55:49.932012+00:00",
+  "realised_pnl_usd": 77.44,
   "source": "gmgn",
-  "swaps": 52,
+  "swaps": 49,
   "tags": [],
   "win_rate": 0.35,
   "wins": 15
