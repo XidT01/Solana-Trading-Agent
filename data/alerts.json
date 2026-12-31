@@ -5452,5 +5452,25 @@
   "usd": 102,
   "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
   "who": " (1 win, best 13.4x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-31T11:46:45+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "bundlers 22%",
+   "X account reused by 37 coins",
+   "X account launched 2802 coins"
+  ],
+  "grade": "A",
+  "mcap": 394101,
+  "reject": [],
+  "score": 88,
+  "symbol": "GMC",
+  "token": "0xdbef02ee0459439a3fddd113ea997b34ce0a7777",
+  "type": "buy",
+  "usd": 232,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
  }
 ]

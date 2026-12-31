@@ -1207,16 +1207,18 @@
    "0x6b2210e633fd0cdad6fd880cf6e2737168d67777",
    "0x2e3a82a26303e0b2a64edb2dfda1b47f3f5d7777",
    "0xd316c3070ea91676e2a9b169b615e93f0dc87777",
-   "0xb46bc0b16f84d87685f727bdabd572000e057777"
+   "0xb46bc0b16f84d87685f727bdabd572000e057777",
+   "0x31a29a0be2bcbb9ff6d04144f250001f1a757777",
+   "0x35cc020a0895cf50071d5de729d3f0bfbe367777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 66,
+   "flap": 68,
    "fourmeme": 14
   },
-  "near_sum": 2820,
-  "new_sum": 2820,
+  "near_sum": 2940,
+  "new_sum": 2940,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -1328,6 +1330,11 @@
     "peak": 2386463,
     "symbol": "\u5168\u7403\u6211\u6700\u5bcc"
    },
+   "0xca520000000000000000001a268623715ae87777": {
+    "launchpad": "flap_pve",
+    "peak": 120887,
+    "symbol": "\u559c\u6c14\u7f8a\u7f8a"
+   },
    "0xca52000000000000000000208a4f120a1f1c7777": {
     "launchpad": "flap_pve",
     "peak": 170134,
@@ -1434,7 +1441,7 @@
     "symbol": "\u9886\u5934\u7f8a"
    }
   },
-  "samples": 47,
+  "samples": 49,
   "words": {
    "audacity": 2,
    "auspicious": 2,
