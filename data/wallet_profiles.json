@@ -703,7 +703,7 @@
   "coins_traded": 33,
   "losses": 14,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
   "realised_pnl_usd": 6762.04,
   "source": "gmgn",
   "swaps": 89,
@@ -1296,20 +1296,20 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 168,
-  "losses": 105,
+  "coins_traded": 151,
+  "losses": 91,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 104.26,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": 729.49,
   "source": "gmgn",
-  "swaps": 612,
+  "swaps": 575,
   "tags": [
    "arbitrager",
    "axiom",
    "padre"
   ],
-  "win_rate": 0.335,
-  "wins": 63
+  "win_rate": 0.35,
+  "wins": 60
  },
  "3ZugXopFXrkoY3xijv7AKbhkU3SbNmdnVS8pMw3RbVDE": {
   "big_wins": 0,
@@ -1349,19 +1349,19 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 127,
-  "losses": 90,
+  "coins_traded": 120,
+  "losses": 85,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": -17088.89,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": -16508.02,
   "source": "gmgn",
-  "swaps": 499,
+  "swaps": 494,
   "tags": [
    "arbitrager",
    "fomo"
   ],
-  "win_rate": 0.182,
-  "wins": 37
+  "win_rate": 0.175,
+  "wins": 35
  },
  "3jqE9jGy6dC72fPrrn6aSKFubWvVyj6Pd34DgMRAw9Uv": {
   "big_wins": 1,
@@ -1622,7 +1622,7 @@
   "coins_traded": 2,
   "losses": 0,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:32:26.505320+00:00",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
   "realised_pnl_usd": 12128.77,
   "source": "gmgn",
   "swaps": 20,
@@ -1806,19 +1806,19 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 61,
-  "losses": 37,
+  "coins_traded": 70,
+  "losses": 44,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 609.03,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": -248.28,
   "source": "gmgn",
-  "swaps": 174,
+  "swaps": 195,
   "tags": [
    "arbitrager",
    "axiom"
   ],
-  "win_rate": 0.339,
-  "wins": 24
+  "win_rate": 0.302,
+  "wins": 26
  },
  "4Kd1FY2KT6vT72npBZsgq75AcXrAq6G73g2N3RZDCQkp": {
   "big_wins": 1,
@@ -1977,6 +1977,23 @@
   ],
   "win_rate": 0.227,
   "wins": 148
+ },
+ "4WKN5ieJzXzmP6ZT4HUMfupCUzKAc7oaFikxN8YUn1yW": {
+  "big_wins": 2,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 1210,
+  "losses": 646,
+  "period": "30d",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": 5651.57,
+  "source": "gmgn",
+  "swaps": 5801,
+  "tags": [
+   "pumpfun"
+  ],
+  "win_rate": 0.458,
+  "wins": 564
  },
  "4WKRrJ2LnVEZgnQhkX2dnu8DJKRQ2SnhLy9q96CodoyL": {
   "big_wins": 1,
@@ -2278,20 +2295,20 @@
   "big_wins": 2,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 366,
-  "losses": 214,
+  "coins_traded": 350,
+  "losses": 196,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 11242.53,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": 11979.01,
   "source": "gmgn",
-  "swaps": 2258,
+  "swaps": 2213,
   "tags": [
    "arbitrager",
    "padre",
    "pumpfun"
   ],
-  "win_rate": 0.369,
-  "wins": 152
+  "win_rate": 0.386,
+  "wins": 154
  },
  "4yR2DDP8YViZBwHFB6LiudtVCcDh8yfiB123wzSQ2KNz": {
   "big_wins": 4,
@@ -2315,7 +2332,7 @@
   "coins_traded": 17,
   "losses": 9,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:32:26.505320+00:00",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
   "realised_pnl_usd": 943.81,
   "source": "gmgn",
   "swaps": 79,
@@ -3230,6 +3247,23 @@
   "win_rate": 0.419,
   "wins": 221
  },
+ "62hzK5qqYZPzuNoPCoqk25pFiiqoeNZNaddnQCLQGbaZ": {
+  "big_wins": 0,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 71,
+  "losses": 41,
+  "period": "30d",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": 249.95,
+  "source": "gmgn",
+  "swaps": 250,
+  "tags": [
+   "pumpfun"
+  ],
+  "win_rate": 0.333,
+  "wins": 30
+ },
  "63uVd16fSvbdyURk2yZRcdYDko3jDNfAhSCjboy5E1kK": {
   "big_wins": 0,
   "bot": false,
@@ -3470,10 +3504,10 @@
   "coins_traded": 54,
   "losses": 25,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 565.79,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": 564.99,
   "source": "gmgn",
-  "swaps": 193,
+  "swaps": 198,
   "tags": [
    "pumpfun"
   ],
@@ -3730,10 +3764,10 @@
   "coins_traded": 76,
   "losses": 35,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 1986.84,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": 1927.26,
   "source": "gmgn",
-  "swaps": 211,
+  "swaps": 210,
   "tags": [
    "pumpfun"
   ],
@@ -4297,18 +4331,18 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 87,
-  "losses": 63,
+  "coins_traded": 92,
+  "losses": 65,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": -1643.75,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": -2317.47,
   "source": "gmgn",
-  "swaps": 320,
+  "swaps": 352,
   "tags": [
    "arbitrager"
   ],
-  "win_rate": 0.16,
-  "wins": 24
+  "win_rate": 0.156,
+  "wins": 27
  },
  "791nSZedQibcEppZe95rZz8VmgZFWgbnhqCChBBYF99F": {
   "big_wins": 0,
@@ -4453,16 +4487,16 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 41,
+  "coins_traded": 42,
   "losses": 23,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 176.68,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": 226.6,
   "source": "gmgn",
   "swaps": 329,
   "tags": [],
   "win_rate": 0.41,
-  "wins": 18
+  "wins": 19
  },
  "7MZ41GeaR9VySmiPGvRnafBrHJTv3boSPcTFAxg2LYig": {
   "big_wins": 0,
@@ -4536,19 +4570,19 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 115,
+  "coins_traded": 116,
   "losses": 78,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": 194.5,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": 218.61,
   "source": "gmgn",
-  "swaps": 495,
+  "swaps": 498,
   "tags": [
    "arbitrager",
    "axiom"
   ],
-  "win_rate": 0.291,
-  "wins": 37
+  "win_rate": 0.297,
+  "wins": 38
  },
  "7TFFwVMWvRDMVf6bH41xt94A424Qw5ab2g5x7cTiaL3V": {
   "big_wins": 0,
@@ -4771,18 +4805,18 @@
   "big_wins": 2,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 511,
-  "losses": 457,
+  "coins_traded": 524,
+  "losses": 468,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": -6186.55,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": -7348.96,
   "source": "gmgn",
-  "swaps": 3629,
+  "swaps": 3724,
   "tags": [
    "axiom"
   ],
-  "win_rate": 0.095,
-  "wins": 54
+  "win_rate": 0.096,
+  "wins": 56
  },
  "7bwGevcZDG2nKueEUkQQCLjmGNQ5W59KC8tFaLYAHayQ": {
   "big_wins": 7,
@@ -4942,10 +4976,10 @@
   "coins_traded": 155,
   "losses": 121,
   "period": "30d",
-  "profiled_at": "2026-12-30T13:02:26.262623+00:00",
-  "realised_pnl_usd": -2270.92,
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": -1896.21,
   "source": "gmgn",
-  "swaps": 566,
+  "swaps": 511,
   "tags": [
    "gmgn",
    "gmgn_go"
@@ -5492,18 +5526,18 @@
   "big_wins": 3,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 151,
-  "losses": 107,
+  "coins_traded": 150,
+  "losses": 111,
   "period": "30d",
-  "profiled_at": "2026-12-30T13:02:26.262623+00:00",
-  "realised_pnl_usd": 1021.56,
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": 930.26,
   "source": "gmgn",
-  "swaps": 349,
+  "swaps": 352,
   "tags": [
    "axiom"
   ],
-  "win_rate": 0.227,
-  "wins": 44
+  "win_rate": 0.215,
+  "wins": 39
  },
  "8VWn2JpbVZmV1NgSDTgntAHehM881W3sMxkLY6kiMcHi": {
   "big_wins": 0,
@@ -6170,6 +6204,24 @@
   "tags": [],
   "win_rate": 0.225,
   "wins": 10
+ },
+ "9PSNbMK6xTkyJzkCiNTVHYVp5JDLuxPKJYVLdUmYf1JG": {
+  "big_wins": 0,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 161,
+  "losses": 122,
+  "period": "30d",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": -1722.38,
+  "source": "gmgn",
+  "swaps": 388,
+  "tags": [
+   "axiom",
+   "photon"
+  ],
+  "win_rate": 0.192,
+  "wins": 39
  },
  "9QDjrLfR5PU85TxVygoyT5TsQtzuTAEgq2MNA2Si6Qx2": {
   "big_wins": 1,
@@ -7900,20 +7952,20 @@
   "big_wins": 1,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 67,
-  "losses": 47,
+  "coins_traded": 68,
+  "losses": 48,
   "period": "30d",
-  "profiled_at": "2026-12-30T12:47:27.073503+00:00",
-  "realised_pnl_usd": -1804.49,
+  "profiled_at": "2026-12-31T12:58:06.402134+00:00",
+  "realised_pnl_usd": -1841.05,
   "source": "gmgn",
-  "swaps": 496,
+  "swaps": 521,
   "tags": [
    "arbitrager",
    "gmgn",
    "gmgn_go",
    "pumpfun"
   ],
-  "win_rate": 0.175,
+  "win_rate": 0.172,
   "wins": 20
  },
  "BgXJ9i4yefM14sjSjyGQd9YqSMQ4TcoCb18XrjyC5EEV": {
@@ -11108,6 +11160,23 @@
   "win_rate": 0.229,
   "wins": 49
  },
+ "FEmikCdAq7RC9m7BgZQj8uu8T7CP7tWFiJCEXYazNGU1": {
+  "big_wins": 0,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 481,
+  "losses": 358,
+  "period": "30d",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": -7972.4,
+  "source": "gmgn",
+  "swaps": 1204,
+  "tags": [
+   "pumpfun"
+  ],
+  "win_rate": 0.225,
+  "wins": 123
+ },
  "FKDo3SKF1zzHsmhZeLB9qo2TnnRwgaqEDFGQRAfiTFrJ": {
   "big_wins": 1,
   "bot": false,
@@ -13568,6 +13637,24 @@
   ],
   "win_rate": 0.667,
   "wins": 2
+ },
+ "SsxHXKCfUBuxhtUXtMaYgzUWXjKnvoQBZ7sLAjXVigi": {
+  "big_wins": 3,
+  "bot": false,
+  "bot_tagged": false,
+  "coins_traded": 686,
+  "losses": 513,
+  "period": "30d",
+  "profiled_at": "2026-12-31T13:13:06.473061+00:00",
+  "realised_pnl_usd": -11974.14,
+  "source": "gmgn",
+  "swaps": 4014,
+  "tags": [
+   "arbitrager",
+   "axiom"
+  ],
+  "win_rate": 0.231,
+  "wins": 173
  },
  "UxRfXxPHZFJiyvEd5fmvjiAY9tK34QxsUzXnuEvR3B8": {
   "big_wins": 1,
