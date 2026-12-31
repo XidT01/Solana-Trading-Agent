@@ -2092,16 +2092,25 @@
    "0xd2a54ef7cd79aa751c99489beb4d9c0afca9d17d",
    "0xfdf7ecd5e3801a57950280c96f16aebc57a564b9",
    "0x1442ee0be01a3ea6dc6e31a486b2d42215eb6f2d",
-   "0xa2757f0f231e8bf3400ff23262b563ca5828b2aa"
+   "0xa2757f0f231e8bf3400ff23262b563ca5828b2aa",
+   "0x52442ad33aebf8655c6d3be83cae15ee2a88692d",
+   "0x18113dae02b638d3f9d8afd938d24ab7d7483885",
+   "0x86df589057e68abd1aa5c05df6920a14d35b889d",
+   "0x80ce8407c1fe7276074dc3ccfc809fcc5f96b85f",
+   "0x738998884f74bf2f539171a595a0a217983f2721",
+   "0x515b0da62442ca53374795998dcbfa79442f8cfe",
+   "0x6eb853af1ab8f53604c48dfdf7c9d87b3debdc5c",
+   "0x4de097b5ce1a6c2725ae95361a67b0f1e85d0f55",
+   "0x23da0d33b03c8ee71aac090affc8671e3ab5d9ea"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 271
+   "zora": 280
   },
-  "near_sum": 1859,
-  "new_sum": 1860,
+  "near_sum": 1979,
+  "new_sum": 1980,
   "runners": {
    "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3": {
     "launchpad": "bankr",
@@ -2109,7 +2118,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 31,
+  "samples": 33,
   "words": {
    "ainn": 7,
    "american": 4,
@@ -2122,7 +2131,7 @@
    "digital": 4,
    "dof": 4,
    "exchange": 4,
-   "faucet": 12,
+   "faucet": 17,
    "fcr": 5,
    "federal": 8,
    "final": 4,
@@ -2135,9 +2144,9 @@
    "network": 12,
    "news": 10,
    "oil": 30,
-   "replicating": 12,
+   "replicating": 17,
    "reserve": 16,
-   "self": 15,
+   "self": 20,
    "soar": 4,
    "sock": 5,
    "sockcoin": 4,

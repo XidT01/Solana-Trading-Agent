@@ -5356,5 +5356,20 @@
   "usd": 183,
   "wallet": "0xf5faeb06f4737fdfd2a3557b25b6ff9d7b7a0e6a",
   "who": " (2 wins, best 27.7x \u00b7 WR 33%)"
+ },
+ {
+  "at": "2026-12-31T07:55:50.994090+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 35%",
+   "X account reused by 6 coins"
+  ],
+  "grade": "A",
+  "mcap": 26512,
+  "score": 83,
+  "smart": 13,
+  "symbol": "7777",
+  "token": "0xca52000000000000000000562e3f4a27a2f37777",
+  "type": "scorecard"
  }
 ]
