@@ -1187,16 +1187,17 @@
    "0x2eb6b2a626883507d3a64e93dc0ce712a7a97777",
    "0x88ac2188bf44786c09fa2e5405c2b87a64267777",
    "0xa3018b13523746db6508cfd2aef21e3bb4277777",
-   "0x9bea65bca20d0400fbb8e904501725b6f3d77777"
+   "0x9bea65bca20d0400fbb8e904501725b6f3d77777",
+   "0x692609f8fc5a83c5e427c90ed4a99e39edfe7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 46,
+   "flap": 47,
    "fourmeme": 14
   },
-  "near_sum": 60,
-  "new_sum": 60,
+  "near_sum": 180,
+  "new_sum": 180,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -1268,10 +1269,20 @@
     "peak": 211879,
     "symbol": "\u9f99\u5934"
    },
+   "0xa17e1169e8a1013f3b4f6ed725851c545ea67777": {
+    "launchpad": "flap",
+    "peak": 103126,
+    "symbol": "\u71c3\u70e7\u738b"
+   },
    "0xba93d4edb16c703be08ad85b80fd4bb583407777": {
     "launchpad": "flap_pool_launch",
     "peak": 416702,
     "symbol": "FOX"
+   },
+   "0xbcd92f8ad39aac4af21e000e0c44143d07127777": {
+    "launchpad": "flap",
+    "peak": 189415,
+    "symbol": "\u9996\u5bcc\u8774\u8776"
    },
    "0xc3fe544ffeab552d926e13c34a5083e5964d7777": {
     "launchpad": "flap",
@@ -1365,11 +1376,11 @@
    },
    "0xe6013abc2afedfa1846af1efe3ee4dbe63047777": {
     "launchpad": "flap",
-    "peak": 274842,
+    "peak": 276737,
     "symbol": "\u9886\u5934\u7f8a"
    }
   },
-  "samples": 1,
+  "samples": 3,
   "words": {
    "audacity": 2,
    "auspicious": 2,
