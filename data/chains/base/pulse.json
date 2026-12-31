@@ -2256,16 +2256,21 @@
    "0x644c129a100061116af961c84e596bfa21ffb9d2",
    "0xf795c1697b62813172609e522f1dd4f014ff61ed",
    "0xfeb758b45d1859c255b9914c8653f5bf4223aa62",
-   "0xf263e3771b32bf527f32d84bec9a8c732b5fe09f"
+   "0xf263e3771b32bf527f32d84bec9a8c732b5fe09f",
+   "0xed0cdfbcd8ffd76b948a1ff9f6f76eab75178c9a",
+   "0x1c0dc846b3471edccdc2ecb24bd96acd7fb35fbb",
+   "0x8ca342c75e50667e14d70cd70a35c20d97998176",
+   "0x2eba9f1bd2c4df7416d1d2db74b4685039f885de",
+   "0x90843ea01f3559fc40eca9dbac7c89e62cb61fda"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 435
+   "zora": 440
   },
-  "near_sum": 3416,
-  "new_sum": 3420,
+  "near_sum": 3476,
+  "new_sum": 3480,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2283,7 +2288,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 57,
+  "samples": 58,
   "words": {
    "ainn": 7,
    "american": 5,
