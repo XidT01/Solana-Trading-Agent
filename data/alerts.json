@@ -5338,5 +5338,23 @@
   "symbol": "LUNARIANS",
   "token": "HeopnBMzG1T6WWDrTQu1P4jP2645TeNCCadb7npmpump",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T07:27:39+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 95%"
+  ],
+  "grade": null,
+  "mcap": 981672,
+  "reject": [],
+  "score": null,
+  "symbol": "\u4e5d\u7f8a\u542f\u6cf0",
+  "token": "0x45271c99f0600efcd70adbc57138a8f0e21d7777",
+  "type": "buy",
+  "usd": 183,
+  "wallet": "0xf5faeb06f4737fdfd2a3557b25b6ff9d7b7a0e6a",
+  "who": " (2 wins, best 27.7x \u00b7 WR 33%)"
  }
 ]
