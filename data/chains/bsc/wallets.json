@@ -2015,6 +2015,38 @@
    }
   ]
  },
+ "0x3e0edec48ac94defe4fe142618cbe66028b9b2e3": {
+  "hits": [
+   {
+    "avg_entry_mcap": 20299,
+    "first_buy_time": 1798592629,
+    "first_entry_mcap": 20299,
+    "found_at": "2026-12-31T01:23:54.588914+00:00",
+    "funder": "0x3c783c21a0383057d128bae431894a5c19f9cf06",
+    "funder_name": "Binance 47",
+    "mint": "0xca520000000000000000005e14e02907bd097777",
+    "multiple": 5.49,
+    "n_trades": 8,
+    "origin": "flap_pve",
+    "pnl_usd": 1604.6,
+    "qualified": true,
+    "realised_multiple": 5.49,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SUMMER",
+    "tier": "5x+",
+    "total_multiple": 5.49,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 359.6,
+    "usd_out": 1972.95,
+    "wallet": "0x3e0edec48ac94defe4fe142618cbe66028b9b2e3",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ]
+ },
  "0x3e297e979021929b70714961ef9e2d0b5e4f3711": {
   "hits": [
    {
