@@ -445,9 +445,9 @@
  "2Fb9anBVdPLeocsT1EDVsiFGbAv77KDj9erTzDTwj4b5": {
   "hits": [
    {
-    "avg_entry_mcap": 25719,
+    "avg_entry_mcap": 25718,
     "first_buy_time": 1798663744,
-    "first_entry_mcap": 25719,
+    "first_entry_mcap": 25718,
     "found_at": "2026-12-30T21:21:59.923411+00:00",
     "funder": "",
     "funder_name": null,
@@ -468,7 +468,9 @@
     "usd_in": 29.75,
     "usd_out": 163.36,
     "wallet": "2Fb9anBVdPLeocsT1EDVsiFGbAv77KDj9erTzDTwj4b5",
-    "wallet_tags": []
+    "wallet_tags": [
+     "fresh_wallet"
+    ]
    }
   ]
  },
