@@ -1198,8 +1198,8 @@
    "flap": 49,
    "fourmeme": 14
   },
-  "near_sum": 540,
-  "new_sum": 540,
+  "near_sum": 660,
+  "new_sum": 660,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -1210,6 +1210,11 @@
     "launchpad": "flap",
     "peak": 805418,
     "symbol": "\u91cf\u5b50\u72d7"
+   },
+   "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
+    "launchpad": "flap",
+    "peak": 398486,
+    "symbol": "POPCZ"
    },
    "0x1d10bdc0cc93e3f1b548c38ff17cfcea764d7777": {
     "launchpad": "flap",
@@ -1382,7 +1387,7 @@
     "symbol": "\u9886\u5934\u7f8a"
    }
   },
-  "samples": 9,
+  "samples": 11,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -1407,6 +1412,7 @@
    "nora": 2,
    "peace": 1,
    "pofd": 1,
+   "popcz": 2,
    "pope": 2,
    "pqa": 2,
    "pqagents": 2,
@@ -1421,7 +1427,6 @@
    "spacexsico": 1,
    "summer": 2,
    "super": 1,
-   "world": 1,
    "xiv": 2,
    "zkore": 2
   }

@@ -5106,5 +5106,36 @@
   "symbol": "7\u98de",
   "token": "0xca520000000000000000002baee3283a19ff7777",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T02:23:55.140036+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 36%",
+   "X handle renamed"
+  ],
+  "grade": "A",
+  "mcap": 24626,
+  "score": 83,
+  "smart": 5,
+  "symbol": "Serengueti",
+  "token": "fvfBHRjkoxF9EAEbyzGA3qhHv8XRV9s8ZbSUmcNpump",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T02:46:41+00:00",
+  "chain": "robinhood",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 10493,
+  "reject": [],
+  "score": null,
+  "symbol": "LILVLAD",
+  "token": "0x4d0d40cb969cfc50c53061d967166defa1c6d516",
+  "type": "buy",
+  "usd": 162,
+  "wallet": "0x734ceefdb6f3a7768ab79d8b3580be10549b6d02",
+  "who": " (1 win, best 14.3x \u00b7 WR 31%)"
  }
 ]
