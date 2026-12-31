@@ -1887,16 +1887,33 @@
    "0x4384a1dd2eab421593dc7d3c513bf6e22ff946d1",
    "0xf8f826dabb8852a8cdfd314dace5807397c8e8b6",
    "0x6edcf7f139de8a93e6fe5aef94d4d10f27e42240",
-   "0xc32ea063c09e8d8f0c6c75b38a7376f72b802e37"
+   "0xc32ea063c09e8d8f0c6c75b38a7376f72b802e37",
+   "0x68afe6d82dd7e47e4f5ca6f41508bfd8dc278f21",
+   "0xca1c5cc2c879b334fddbd52fe20403057bbdb715",
+   "0x63efefa4943822c1e207d1d42657e65900e338ab",
+   "0xa1a2d0cf9ce0926e4625328f40ef8a86e6ce7453",
+   "0x2d3962b4cb2a7ecbe8d4839fe439ff41d4719d45",
+   "0xf48dd70ed12f4acd80e93d8e34f6741190218ae8",
+   "0xc1ea6af70d993433b4632bac77a6301a0cf45e0c",
+   "0x57d0e0a355bf0f818a45e3e604b9018b53639215",
+   "0x5f6f999abb6977634ba65aa60c45ba9045ab9b6d",
+   "0x05772479aa774c19d0938044e6e070a9ad3105fd",
+   "0x001283e3a7c3c4d165450a9f7e07106c95aff2fb",
+   "0xc08597d22896dd94f49b1ecd5070d74f620e09fb",
+   "0x8f87da86adba71e187c896175adc763e98cf8c01",
+   "0xa68d30041eb5bab16bb242e7d0d99a2e5498048b",
+   "0x1fa44afdcbf062a5432c6223af80fa7bc9cd2d55",
+   "0xcc5b5c75cc393087d610ce30f17ae9207fc2f740",
+   "0x71cdc46276be7f6b1d6e180b39ba5e9ac48a7b57"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 67
+   "zora": 84
   },
-  "near_sum": 180,
-  "new_sum": 180,
+  "near_sum": 300,
+  "new_sum": 300,
   "runners": {
    "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3": {
     "launchpad": "bankr",
@@ -1904,14 +1921,16 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 3,
+  "samples": 5,
   "words": {
+   "aiai": 2,
    "aihall": 2,
    "ainn": 2,
+   "anon": 3,
    "baby": 2,
    "babymax": 2,
    "bonding": 2,
-   "coinbase": 2,
+   "coinbase": 3,
    "contextkit": 1,
    "cryptok": 1,
    "curve": 2,
@@ -1942,9 +1961,7 @@
    "sock": 5,
    "sockcoin": 4,
    "three": 2,
-   "trump": 1,
    "two": 2,
-   "vect": 1,
    "white": 2
   }
  }
