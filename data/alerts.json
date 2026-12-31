@@ -5405,5 +5405,20 @@
   "usd": 103,
   "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
   "who": " (1 win, best 13.4x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-31T09:25:50.976929+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 22%",
+   "X account reused by 20 coins"
+  ],
+  "grade": "A",
+  "mcap": 60395,
+  "score": 93,
+  "smart": 9,
+  "symbol": "\u5e01\u5b89\u6545\u4e8b",
+  "token": "0xca5200000000000000000010583d7c63f40a7777",
+  "type": "scorecard"
  }
 ]
