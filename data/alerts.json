@@ -5371,5 +5371,20 @@
   "symbol": "7777",
   "token": "0xca52000000000000000000562e3f4a27a2f37777",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T08:40:50.416230+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 23%",
+   "X account reused by 31 coins"
+  ],
+  "grade": "A",
+  "mcap": 108167,
+  "score": 93,
+  "smart": 8,
+  "symbol": "ss",
+  "token": "0xca52000000000000000000f040c79bc7d96f7777",
+  "type": "scorecard"
  }
 ]
