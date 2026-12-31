@@ -2146,16 +2146,28 @@
    "0x95bfdd593a8a8a7279441c98f2e891ea819541b8",
    "0xce3b98148d6844b0a4c8db6aeb793fd4f6a46f01",
    "0x87cffdef92d0c7ce856ae4f6f97cba305a252319",
-   "0xddd27579c62bfb9a271c30e0ea867863ffd359f1"
+   "0xddd27579c62bfb9a271c30e0ea867863ffd359f1",
+   "0xaad34868352faf2bd2c4035117b1532fe678f862",
+   "0xc7e3ebf2e9ddf3ee45dc4b1479e28bfe03263449",
+   "0x7647c4e566d736aca1373f657002fdc06d17ee1e",
+   "0x5d3b1c8ba673601b912939a37c1d5654628190f6",
+   "0xce8bdecb7b0f872585a4f687d7fadce3db8c88f8",
+   "0x76a2b761ed3c3d0aa9870985541d649b4de95c51",
+   "0xf7e95a35f6bbc7cf9eb9602b93762d59db5aef26",
+   "0x3e524cb042acd3e227990a22f28b13a35cc6515c",
+   "0xea7e6b075aa28d0ea7650760f34b1be58fac9cb2",
+   "0xe19884a8fd6f68d927b11d03e001ba8fc0c5c1d5",
+   "0x2705562a67ecbe82d47e7a62ba5e0dd75cd710ac",
+   "0xdc1b6021fcd21e8c553f3e00b76db74bc00751d9"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 325
+   "zora": 337
   },
-  "near_sum": 2456,
-  "new_sum": 2460,
+  "near_sum": 2576,
+  "new_sum": 2580,
   "runners": {
    "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3": {
     "launchpad": "bankr",
@@ -2163,7 +2175,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 41,
+  "samples": 43,
   "words": {
    "ainn": 7,
    "american": 4,
@@ -2180,7 +2192,7 @@
    "fcr": 7,
    "federal": 8,
    "final": 4,
-   "fund": 21,
+   "fund": 22,
    "global": 9,
    "gof": 6,
    "gold": 5,
@@ -2188,10 +2200,10 @@
    "market": 7,
    "network": 12,
    "news": 10,
-   "oil": 31,
+   "oil": 32,
    "replicating": 21,
    "reserve": 17,
-   "self": 24,
+   "self": 25,
    "soar": 4,
    "sock": 5,
    "sockcoin": 4,
@@ -2199,7 +2211,7 @@
    "strategic": 4,
    "system": 4,
    "trust": 4,
-   "united": 16,
+   "united": 17,
    "uox": 4,
    "usov": 6,
    "ventures": 4,

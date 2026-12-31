@@ -5420,5 +5420,21 @@
   "symbol": "\u5e01\u5b89\u6545\u4e8b",
   "token": "0xca5200000000000000000010583d7c63f40a7777",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T10:42:26+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 18351,
+  "reject": [],
+  "score": null,
+  "symbol": "\u8682\u8681\u96ea\u7403",
+  "token": "0x2e3a82a26303e0b2a64edb2dfda1b47f3f5d7777",
+  "type": "buy",
+  "usd": 190,
+  "wallet": "0xdebe1c9f488c89982a75f88cf1463295710340a4",
+  "who": " (1 win, best 14.7x \u00b7 WR 53%)"
  }
 ]
