@@ -2550,16 +2550,39 @@
    "0x4b10d57ae12fafddf463f4d05570b23a72d9ec5b",
    "0xef837ae8247961858c6c95bbff6eb3d5982efed9",
    "0x6625c1b81141a6879f4d9578e94b0aeafde7073a",
-   "0x31333d3bc7ff6a1abbdffe9d38a6cc07bb4b5001"
+   "0x31333d3bc7ff6a1abbdffe9d38a6cc07bb4b5001",
+   "0xb0d2e9be295a5774e5087124d82fbdff17f81e06",
+   "0x6c01d38301a41e225a2556ed03b3930f9cf3685b",
+   "0x8c2fe50ad1ee49aa004a5f640d2a05b4835d26c6",
+   "0xf5d3a9653adaa928bf8b1fead76b4bbecbfa7a07",
+   "0x7b6f9fb42b8e40dd6b4a9c9084b27b444a0ec7ac",
+   "0x282a97ed3e61671e7ca17189bdeb6f07c16822f3",
+   "0xe0bfd8b21ea29180a4ed4c6fe6521bf0a1409acb",
+   "0x14ef581d1e45786c507dc8dae5e427d5887c69d0",
+   "0x2104ff2852b00ad6f6e964566505d4de53031671",
+   "0xcee3dfa6857bb2aff8e1b39f2067c35bb9781fcd",
+   "0x9ce6c7e0a492736e83269695d932f7be71613bd6",
+   "0xe129a1243088ad2258774d8d04347d2fe84e1d5e",
+   "0x22ccfd156bf6660725cd998ef7fe12779494a109",
+   "0x3dc38d33b3cbbdf9e90d39dba4f066dbbc650928",
+   "0x48f23cbafd6c9e287d2c4d06d0d483d3d0457523",
+   "0x6984a8cd78d7504e4be3cf5896e0d734bf861c24",
+   "0xeaa0afa8cf3cd59a83cfad9e2814987249b5b245",
+   "0x7d84cac8432301d6781b46ad71d84649cd8061ef",
+   "0xda4b6fe9df4108cba4fbc05a939e0ee490d655dc",
+   "0x21611aa6b5c368d554d8b8269e5976f986543666",
+   "0xb3c65e1ff9db29bb5a94e6737e4ef051298c68b9",
+   "0x04faccac4e4d4061005bc8cddc27a2fdf16ca963",
+   "0x70837afb4ec095103f89a215b08b8db566174c54"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 729
+   "zora": 752
   },
-  "near_sum": 5514,
-  "new_sum": 5520,
+  "near_sum": 5634,
+  "new_sum": 5640,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2577,7 +2600,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 92,
+  "samples": 94,
   "words": {
    "ainn": 7,
    "american": 5,
@@ -2598,7 +2621,7 @@
    "gold": 5,
    "gtfs": 5,
    "hold": 7,
-   "leanboy": 9,
+   "leanboy": 10,
    "market": 10,
    "memecoin": 5,
    "million": 22,
@@ -2609,7 +2632,7 @@
    "play": 8,
    "replicating": 24,
    "reserve": 33,
-   "self": 41,
+   "self": 43,
    "soar": 5,
    "sock": 5,
    "states": 14,
