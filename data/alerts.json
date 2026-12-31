@@ -5231,5 +5231,36 @@
   "usd": 155,
   "wallet": "0x734ceefdb6f3a7768ab79d8b3580be10549b6d02",
   "who": " (1 win, best 14.3x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T04:55:49.395076+00:00",
+  "chain": "solana",
+  "flags": [
+   "bundlers 32%",
+   "X account reused by 5 coins"
+  ],
+  "grade": "A",
+  "mcap": 36824,
+  "score": 80,
+  "smart": 7,
+  "symbol": "PCM",
+  "token": "FeFDV25UmYL4tJEBYEiSUVuYoQQy2fJ6FUyu8CGRGzEW",
+  "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T05:15:09+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 3449,
+  "reject": [],
+  "score": null,
+  "symbol": "\u706b\u7f8a",
+  "token": "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
+  "type": "buy",
+  "usd": 884,
+  "wallet": "0xd82270935df0f46521a86f67b7a7438e53784732",
+  "who": " (1 win, best 31.0x \u00b7 WR 31%)"
  }
 ]
