@@ -5386,5 +5386,24 @@
   "symbol": "ss",
   "token": "0xca52000000000000000000f040c79bc7d96f7777",
   "type": "scorecard"
+ },
+ {
+  "at": "2026-12-31T09:01:59+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [
+   "X account reused by 30 coins",
+   "X account launched 594 coins"
+  ],
+  "grade": "A",
+  "mcap": 53343,
+  "reject": [],
+  "score": 98,
+  "symbol": "\u5b89\u5c0f\u961f",
+  "token": "0xca520000000000000000007c846be936a8527777",
+  "type": "buy",
+  "usd": 103,
+  "wallet": "0x2a0f83d1af04ba754b9529104069533bd36ae858",
+  "who": " (1 win, best 13.4x \u00b7 WR 32%)"
  }
 ]
