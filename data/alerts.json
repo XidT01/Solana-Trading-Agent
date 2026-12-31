@@ -4814,5 +4814,125 @@
   "usd": 171,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2026-12-30T23:49:29+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5505,
+  "reject": [],
+  "score": null,
+  "symbol": "\u9038\u54c1",
+  "token": "4Q8nZe1w9nmch87pvAjxxWsq9UYD7TRzTxcGiEecpump",
+  "type": "buy",
+  "usd": 238,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2026-12-30T23:51:19+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 33%"
+  ],
+  "grade": "A",
+  "mcap": 274934,
+  "reject": [],
+  "score": 93,
+  "symbol": "NEWEDEN",
+  "token": "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3",
+  "type": "buy",
+  "usd": 418,
+  "wallet": "0x7f7c73aad4d210ec65bccb341df090cd63d49aaa",
+  "who": " (1 win, best 7.1x \u00b7 WR 32%)"
+ },
+ {
+  "at": "2026-12-30T23:57:17+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 5233,
+  "reject": [],
+  "score": null,
+  "symbol": "CREDITS",
+  "token": "4dmhzEJuJZejYtcyaisWBkpQuSP4WoDMhvbbkcbSpump",
+  "type": "buy",
+  "usd": 139,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2026-12-31T00:04:40+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 31%"
+  ],
+  "grade": null,
+  "mcap": 234449,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "Collective",
+  "token": "0x5c21f56c43caf54a99594518783eeef4c924972d",
+  "type": "buy",
+  "usd": 474,
+  "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
+  "who": " (1 win, best 11.1x \u00b7 WR 43%)"
+ },
+ {
+  "at": "2026-12-31T00:08:33+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4483,
+  "reject": [],
+  "score": null,
+  "symbol": "bob",
+  "token": "8R4thLtC4afLzU1hQcGJNm6rMARrKSM3Q45P2Jmpump",
+  "type": "buy",
+  "usd": 126,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2026-12-31T00:05:43+00:00",
+  "chain": "base",
+  "cluster": 2,
+  "flags": [
+   "top 10 hold 33%"
+  ],
+  "grade": "A",
+  "mcap": 275803,
+  "reject": [],
+  "score": 93,
+  "symbol": "NEWEDEN",
+  "token": "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3",
+  "type": "buy",
+  "usd": 311,
+  "wallet": "0x2e27296db73efa090c33823b0b637f031d1a1f97",
+  "who": " (1 win, best 11.1x \u00b7 WR 43%)"
+ },
+ {
+  "at": "2026-12-31T00:12:08+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 9128,
+  "reject": [],
+  "score": null,
+  "symbol": "LUDLOW",
+  "token": "FTxbtTeG3Vy1eniawtiYSULqQTRPJwyFGWUb2443pump",
+  "type": "buy",
+  "usd": 238,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
  }
 ]
