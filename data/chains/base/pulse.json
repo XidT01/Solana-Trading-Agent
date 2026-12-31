@@ -1961,16 +1961,31 @@
    "0xebcd7b80e97186685739b7a587710b2573a78a80",
    "0xcd3aa5cd06ef6e317388e8684e7ca5a3433d4176",
    "0x9f236d9410c7a96f7b8b36fa72c9a52372675b68",
-   "0x740f0448fbdd9ecaf3811931bd7dedf4d5da209c"
+   "0x740f0448fbdd9ecaf3811931bd7dedf4d5da209c",
+   "0x54c8b1917f50e98580318f49f7e037b0dd47f58c",
+   "0x26fa6f57d1a295c771ef7c0c2aba979de9aeea43",
+   "0x38d0e4e4be9283b7e333c21da2c46ba97af189c7",
+   "0xa46e125c5eb29c7772e2dc7e8e8723aed60ee94e",
+   "0xce983b42016e5d080f2b699f7f4f84ca82ba29c7",
+   "0x40956f86256450c70cd4b7bafb4bcbdd921a1aaa",
+   "0x35011efe35892970c3978fdb1e67d93988db4d7a",
+   "0xbbc3bad04a8dc5b8cabb8e518196b943735ea9b3",
+   "0x3113c45fc3f3f3c729dbd8638ddbe1a8783ba350",
+   "0x6c8f0852ba2483b6a0cf9c19fe3f26ad37754709",
+   "0x461a321c9445a80583e5ca419876495e54b82683",
+   "0x4fc5d836b5d6a13a04cccf30f3340bd9411d4080",
+   "0xfdae39797979342e755b3febb8fa1c49c57073be",
+   "0x4691a63f369c25aa4833d7c612546e6bd4bcaac6",
+   "0x000e45af8ca4901f64e86b0eea99d2df29e7f8f0"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 141
+   "zora": 156
   },
-  "near_sum": 1020,
-  "new_sum": 1020,
+  "near_sum": 1140,
+  "new_sum": 1140,
   "runners": {
    "0xdda61bac2d5b5ba5c43230213f6360ccf89b2ba3": {
     "launchpad": "bankr",
@@ -1978,28 +1993,26 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 17,
+  "samples": 19,
   "words": {
    "aiai": 2,
    "aihall": 2,
    "ainn": 7,
    "aircoin": 2,
    "anon": 4,
+   "asset": 4,
    "baby": 2,
    "babymax": 2,
    "bonding": 2,
    "coinbase": 4,
-   "contextkit": 1,
-   "cryptok": 1,
    "curve": 2,
-   "danny": 1,
-   "dog": 1,
+   "daizu": 2,
+   "daizucoin": 2,
    "eden": 2,
-   "erc20": 1,
+   "final": 2,
+   "fund": 4,
    "hall": 2,
    "institute": 3,
-   "intelligence": 1,
-   "kit": 1,
    "ludlow": 3,
    "market": 2,
    "memecoiner": 2,
@@ -2007,6 +2020,7 @@
    "new": 2,
    "neweden": 2,
    "news": 9,
+   "oil": 4,
    "pumployed": 2,
    "rat": 2,
    "room": 2,
@@ -2016,10 +2030,11 @@
    "sockcoin": 4,
    "three": 2,
    "two": 2,
+   "united": 4,
    "viren": 2,
    "white": 2,
-   "yuto": 17,
-   "yutocoin": 14
+   "yuto": 18,
+   "yutocoin": 15
   }
  }
 }

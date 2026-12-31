@@ -319,9 +319,14 @@
    "o1": 3,
    "pons": 2
   },
-  "near_sum": 674,
-  "new_sum": 1020,
+  "near_sum": 750,
+  "new_sum": 1140,
   "runners": {
+   "0x82ab209c8bde1fdf6d4d825677e445d3da348915": {
+    "launchpad": "pons_v3",
+    "peak": 101536,
+    "symbol": "GOLD"
+   },
    "0x8accf7fc603585775b6703be1077ccdc8aa645a9": {
     "launchpad": "pons_v2",
     "peak": 185956,
@@ -333,11 +338,12 @@
     "symbol": "PYTHIA"
    }
   },
-  "samples": 17,
+  "samples": 19,
   "words": {
    "bhutan": 1,
    "bstr": 1,
    "dong": 1,
+   "gold": 2,
    "heyrobin": 2,
    "hollyhood": 1,
    "irkvia": 1,

@@ -8910,17 +8910,42 @@
    "EaEvj7f2eh5J6BbxEMtiHNgLQUBJzBPz4ADdnSxMZowY",
    "67oefo3LdQKDjvs8LRkfwCTqPZfqj9Cghb74srt3omQi",
    "Bdbd5xkU1Efz9QdpBSaZ1wCHtmk4eYJ23tDcGWFAGgBh",
-   "FMnVMwxkCq5L9SGYx9BC93iT5evB3jYYcy1sNUaQVtbR"
+   "FMnVMwxkCq5L9SGYx9BC93iT5evB3jYYcy1sNUaQVtbR",
+   "7S7Yc5boky8tMqhtGxc2N4NHRWtGcyMUaLN9srB6TH9h",
+   "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump",
+   "H7EnzhoC8uSx2cj1P7xWgCAwcMky3RKFezPPwCH12hSr",
+   "49rDqU9Fa1mgBoab3CNiQBMbJwCrC3CqHoJXWz67Ja1A",
+   "GfgQ9NwA5jmWbgjWu8r7VUdZhRKSXvRt5mzUtrH7pump",
+   "2H7iSdPdACvevoiUH42XYUn6i4UHXpq5UW6NoDCT2Dj8",
+   "9Bepoy3WWzLzGkuiPq4siC55APJzWnUBemRgNkyvqTmd",
+   "3WKqSia8vAZZw9Cyrad9tqyL6R43NhHBGpBA6Re7KhnL",
+   "BNrDgzGLAoHLM55A52D6ukNSbUCSfMnGHyYyRLw74upf",
+   "CiGgBddcTtbi5voU1yAL3PGFRfpf9eaam7e6LQWcznXm",
+   "64neSPfNdyGL8Q2wExFy7c2BZjYqcxykimzkokBcPEss",
+   "2gXmhLoKXXCxcdyMhjAV2vc3rScJH3oE4vYKPKXTpump",
+   "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump",
+   "Ddfq85a7eLnMJejxjwMuiCoYYBwkgWqFo3JuDnQGRnQG",
+   "CYGhxKV82rjECPK4xqhGbmXypZQJCQ1jgGWV9x4pump",
+   "HYakNJDLihMZXf1hqyfdzM32cP8he63QhVNtSCrbHiwV",
+   "Bctd6BfjpGrpdgd9PmVBDp8sSq2c3ePGdx9NE4yHvyRU",
+   "JVHAFR8dd6tJfkF5pP1pMo7WgFxCJevHWV1thZGnCSD",
+   "Fem73SKZVUEdvzo711VjoK4T8MMRqyQkiiM1ecWEUVYs",
+   "FnbfGeWSwYZAAAaQGpoeu5uQSQfugDB63sxfgCH9KXmr",
+   "7Gnmqvk5TnCBYjnzN2Zj8JNZRDMFbosW73dN9ggANgdz",
+   "E48gX3VLZhS9PTzouRpf1v3z411pgff3aPw2eCUruWPZ",
+   "EoGrqmdkAifMpqDitScTouwyrZzLNXouxVU6MCNrvMeT",
+   "E2HtBdKdkACtmFtScdvd2P5bxVK33j5pBKkMBYWGwTrS",
+   "F7w2aVzAiP1c6UqnqvbrASxtAZBBdNXXrp9JcEHnDoxW"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 109,
-   "meteora_virtual_curve": 299,
-   "pump_mayhem": 33
+   "Pump.fun": 116,
+   "meteora_virtual_curve": 316,
+   "pump_mayhem": 34
   },
-  "near_sum": 1020,
-  "new_sum": 1020,
+  "near_sum": 1140,
+  "new_sum": 1140,
   "runners": {
    "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump": {
     "launchpad": "Pump.fun",
@@ -9036,6 +9061,11 @@
     "launchpad": "Pump.fun",
     "peak": 3634914,
     "symbol": "2027"
+   },
+   "8Q2GxR8EqCRBtXQydsHYpZ41UpseasHX4tMX5XBppump": {
+    "launchpad": "Pump.fun",
+    "peak": 387172,
+    "symbol": "PEPE2027"
    },
    "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump": {
     "launchpad": "Pump.fun",
@@ -9203,11 +9233,11 @@
     "symbol": "AINN"
    }
   },
-  "samples": 17,
+  "samples": 19,
   "words": {
-   "acc": 6,
+   "acc": 7,
    "aiai": 12,
-   "ainn": 7,
+   "ainn": 8,
    "anon": 7,
    "bot": 6,
    "bottom": 5,
@@ -9217,16 +9247,16 @@
    "elon": 15,
    "got": 5,
    "holdyear": 5,
-   "institute": 43,
+   "institute": 45,
    "leo": 10,
    "live": 9,
    "loria": 7,
-   "ludlow": 47,
+   "ludlow": 49,
    "market": 5,
    "max": 16,
    "maximus": 6,
-   "network": 22,
-   "news": 22,
+   "network": 23,
+   "news": 23,
    "pension": 5,
    "person": 15,
    "pete": 5,
@@ -9235,7 +9265,7 @@
    "pontifex": 6,
    "pope": 19,
    "potato": 7,
-   "priv": 6,
+   "priv": 7,
    "project": 8,
    "rat": 12,
    "rosie": 8,
@@ -9244,7 +9274,7 @@
    "talent": 5,
    "viren": 13,
    "year": 15,
-   "yuto": 18
+   "yuto": 21
   }
  }
 }
