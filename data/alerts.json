@@ -5904,5 +5904,55 @@
   "usd": 148,
   "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
   "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T15:16:55+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 22384,
+  "reject": [],
+  "score": null,
+  "symbol": "LEANBOY",
+  "token": "5ZSfGpzVFxnLP25X3C38XoEGfRh6pPL4eNpD3McLqyGG",
+  "type": "buy",
+  "usd": 340,
+  "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
+  "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T15:26:46+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 8251,
+  "reject": [],
+  "score": null,
+  "symbol": "swarm",
+  "token": "13ibvRnxFZwhvU4AtNdbt2oX7iBXjCoKszFc2ePEpump",
+  "type": "buy",
+  "usd": 244,
+  "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
+  "who": " (2 wins, best 8.0x \u00b7 WR 31%)"
+ },
+ {
+  "at": "2026-12-31T15:40:14+00:00",
+  "chain": "base",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 12066,
+  "reject": [
+   "honeypot"
+  ],
+  "score": null,
+  "symbol": "L2G",
+  "token": "0x6a39e26621726c1b7afaf2a740012ef048decccc",
+  "type": "buy",
+  "usd": 102,
+  "wallet": "0xd4b1e720df1cf7ddb6af428088cc3d77a5dc4a61",
+  "who": " (1 win, best 6.9x \u00b7 WR 34%)"
  }
 ]

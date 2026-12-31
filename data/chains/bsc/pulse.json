@@ -1219,16 +1219,18 @@
    "0x6b38ba3860c437c64938dae7191df39bacf67777",
    "0xfdc1694ed014b38372ee54a854371a7581157777",
    "0xf7a09d3bdb9634c5a4db6a7320a5bacb4a4e7777",
-   "0xf11aba85a4209beed51fdcc91f229e757c3f7777"
+   "0xf11aba85a4209beed51fdcc91f229e757c3f7777",
+   "0x11036c3cc8263ad0805b3c106e217a4f440c7777",
+   "0xa73c1416151434a60ecd6e16d2bae1e5b6817777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 78,
+   "flap": 80,
    "fourmeme": 14
   },
-  "near_sum": 3597,
-  "new_sum": 3600,
+  "near_sum": 3716,
+  "new_sum": 3720,
   "runners": {
    "0x0dc7c94a5e0d912613682c10bb7183aecb137777": {
     "launchpad": "flap",
@@ -1372,7 +1374,7 @@
    },
    "0xca520000000000000000005d9f4c8f525aaa7777": {
     "launchpad": "flap_pve",
-    "peak": 153029,
+    "peak": 210311,
     "symbol": "Druk"
    },
    "0xca520000000000000000005e14e02907bd097777": {
@@ -1466,7 +1468,7 @@
     "symbol": "\u9886\u5934\u7f8a"
    }
   },
-  "samples": 60,
+  "samples": 62,
   "words": {
    "audacity": 2,
    "auspicious": 2,
@@ -1504,7 +1506,7 @@
    "summer": 2,
    "super": 3,
    "thunder": 2,
-   "wfai": 4,
+   "wfai": 5,
    "xiv": 2,
    "you": 2,
    "zkore": 2
