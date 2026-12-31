@@ -5078,5 +5078,33 @@
   "usd": 385,
   "wallet": "0xadeb48351d22b9a2e01bb977ceb04c797cce48c0",
   "who": " (1 win, best 17.0x \u00b7 WR 63%)"
+ },
+ {
+  "at": "2026-12-31T01:52:23+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 19403,
+  "reject": [],
+  "score": null,
+  "symbol": "Serengueti",
+  "token": "fvfBHRjkoxF9EAEbyzGA3qhHv8XRV9s8ZbSUmcNpump",
+  "type": "buy",
+  "usd": 400,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2026-12-31T01:53:54.169631+00:00",
+  "chain": "bsc",
+  "flags": [],
+  "grade": "A",
+  "mcap": 27010,
+  "score": 100,
+  "smart": 7,
+  "symbol": "7\u98de",
+  "token": "0xca520000000000000000002baee3283a19ff7777",
+  "type": "scorecard"
  }
 ]
