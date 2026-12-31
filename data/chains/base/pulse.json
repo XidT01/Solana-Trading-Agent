@@ -2364,16 +2364,31 @@
    "0xaeb4b11c836fb7626f04f3d66d8fb5a040037c83",
    "0x07d33a507379b0ccc2909972c9ecec5a950b7f47",
    "0x4b9a4de84200350e0fc650935f7ba6033db841ef",
-   "0x22c6e2ecb5861e364f4a32901819106b0091b0bb"
+   "0x22c6e2ecb5861e364f4a32901819106b0091b0bb",
+   "0xe76a41dd58147d33bd30800f7320fd5f3da75756",
+   "0xf9d3a7bd53e78ef05714b3da48945f11caac4391",
+   "0x055cbc115e6808dd024ed55c59ab39d2c55940bf",
+   "0x3ddf871e0d855f4949e547666afa52441973675f",
+   "0x8d67d36379be12afa053bf415b723bd9278dfa8b",
+   "0xbcc3d7f74c64777e8db4a796824211a70a5b59d4",
+   "0xd56a575d4bcb98d916f4636d298667eaa7f56c0c",
+   "0xadc00dce0c6032b87bb2f8d9a025875b0bf04d72",
+   "0x0512cf5569b60e6d56d28906b82c2f0868953fc0",
+   "0xd6b239c21e38baba1625809766a40a17f38eb226",
+   "0x68fa09c594a38f4c20b6b8d96a745fb349e87701",
+   "0xfe4bcb341b73db1924654bc4f49abca6c46e0895",
+   "0x54b59cb23847720254dfb7d96558bdadf0e11bad",
+   "0x634c8529c8f8d96eadabc6a2bf0520c4083939d1",
+   "0x47b33ec799e1b64273551b22a1db3565e22da936"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 543
+   "zora": 558
   },
-  "near_sum": 4555,
-  "new_sum": 4560,
+  "near_sum": 4675,
+  "new_sum": 4680,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2391,13 +2406,13 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 76,
+  "samples": 78,
   "words": {
    "ainn": 7,
    "american": 5,
    "anon": 4,
    "asset": 9,
-   "before": 5,
+   "before": 19,
    "canton": 4,
    "claude": 4,
    "coinbase": 4,
@@ -2416,6 +2431,7 @@
    "gold": 5,
    "gtfs": 5,
    "market": 7,
+   "million": 14,
    "network": 16,
    "news": 10,
    "oil": 48,
@@ -2425,7 +2441,6 @@
    "self": 39,
    "soar": 5,
    "sock": 5,
-   "sockcoin": 4,
    "states": 14,
    "strategic": 5,
    "united": 30,
