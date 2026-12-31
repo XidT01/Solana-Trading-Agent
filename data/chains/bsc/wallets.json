@@ -6181,34 +6181,6 @@
  "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b": {
   "hits": [
    {
-    "avg_entry_mcap": 17143,
-    "first_buy_time": 1798205468,
-    "first_entry_mcap": 17143,
-    "found_at": "2026-12-28T17:08:48.740333+00:00",
-    "funder": "0xeb2d2f1b8c558a40207669291fda468e50c8a0bb",
-    "funder_name": "Binance: Hot Wallet 10",
-    "mint": "0x9af78837546d1c72784ea2a170268ad4087cffff",
-    "multiple": 40.9,
-    "n_trades": 8,
-    "origin": "fourmeme",
-    "pnl_usd": 676.72,
-    "qualified": true,
-    "realised_multiple": 40.9,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "\u9886\u5934\u7f8a",
-    "tier": "10x+",
-    "total_multiple": 40.9,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 17.76,
-    "usd_out": 726.21,
-    "wallet": "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b",
-    "wallet_tags": [
-     "gmgn"
-    ]
-   },
-   {
     "avg_entry_mcap": 17384,
     "first_buy_time": 1798131736,
     "first_entry_mcap": 17384,
@@ -6231,6 +6203,34 @@
     "unrealised_usd": 0.0,
     "usd_in": 147.1,
     "usd_out": 3525.04,
+    "wallet": "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   },
+   {
+    "avg_entry_mcap": 17143,
+    "first_buy_time": 1798205468,
+    "first_entry_mcap": 17143,
+    "found_at": "2026-12-28T17:08:48.740333+00:00",
+    "funder": "0xeb2d2f1b8c558a40207669291fda468e50c8a0bb",
+    "funder_name": "Binance: Hot Wallet 10",
+    "mint": "0x9af78837546d1c72784ea2a170268ad4087cffff",
+    "multiple": 40.9,
+    "n_trades": 8,
+    "origin": "fourmeme",
+    "pnl_usd": 676.72,
+    "qualified": true,
+    "realised_multiple": 40.9,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u9886\u5934\u7f8a",
+    "tier": "10x+",
+    "total_multiple": 40.9,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 17.76,
+    "usd_out": 726.21,
     "wallet": "0x9b824e6a3daad94a7e6d00e9ab1062037b50e08b",
     "wallet_tags": [
      "gmgn"
@@ -9330,9 +9330,9 @@
     "still_holding_pct": 8.0,
     "symbol": "\u9886\u5934\u7f8a",
     "tier": "5x+",
-    "total_multiple": 6.85,
+    "total_multiple": 6.58,
     "transferred_out": false,
-    "unrealised_usd": 546.59,
+    "unrealised_usd": 462.93,
     "usd_in": 312.14,
     "usd_out": 1590.79,
     "wallet": "0xe766c18a338a929eb539c571670ac76445a9b5bd",

@@ -4994,6 +4994,36 @@
    }
   ]
  },
+ "5mEGogpB5xWTWMNGiSJZ6T7YA5qKsjHLrNftxdgiokWn": {
+  "hits": [
+   {
+    "avg_entry_mcap": 15120,
+    "first_buy_time": 1798702374,
+    "first_entry_mcap": 15120,
+    "found_at": "2026-12-31T17:15:03.034823+00:00",
+    "funder": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
+    "funder_name": null,
+    "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+    "multiple": 8.27,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 305.55,
+    "qualified": true,
+    "realised_multiple": 8.27,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "VIRUS",
+    "tier": "5x+",
+    "total_multiple": 8.27,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 42.12,
+    "usd_out": 348.2,
+    "wallet": "5mEGogpB5xWTWMNGiSJZ6T7YA5qKsjHLrNftxdgiokWn",
+    "wallet_tags": []
+   }
+  ]
+ },
  "5pFfysapiHWnodMQQ8j14b8ayhniQX7mDndzkycNNfRk": {
   "hits": [
    {
@@ -10774,6 +10804,38 @@
    }
   ]
  },
+ "9gggA18wcwJi52BAJozfSY5qsXRnDQomzb2d4mNaiSAd": {
+  "hits": [
+   {
+    "avg_entry_mcap": 25374,
+    "first_buy_time": 1798702558,
+    "first_entry_mcap": 25374,
+    "found_at": "2026-12-31T17:15:03.034823+00:00",
+    "funder": "H8sMJSCQxfKiFTCfDR3DUMLPwcRbM61LGFJ8N4dK3WjS",
+    "funder_name": "Coinbase 2",
+    "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+    "multiple": 5.09,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 145.27,
+    "qualified": true,
+    "realised_multiple": 5.09,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "VIRUS",
+    "tier": "5x+",
+    "total_multiple": 5.09,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 36.17,
+    "usd_out": 183.98,
+    "wallet": "9gggA18wcwJi52BAJozfSY5qsXRnDQomzb2d4mNaiSAd",
+    "wallet_tags": [
+     "padre"
+    ]
+   }
+  ]
+ },
  "9gxJC8t4mAoLP1oaiLo9JK6mBDNSe3YZHX5avDeivqdL": {
   "hits": [
    {
@@ -13905,11 +13967,11 @@
  "C884rk5Hea1r9PdpH8y1fRxUgPS27MfwfbBmee7JLzuY": {
   "hits": [
    {
-    "avg_entry_mcap": 2847,
+    "avg_entry_mcap": 2846,
     "first_buy_time": 1798701486,
-    "first_entry_mcap": 2847,
+    "first_entry_mcap": 2846,
     "found_at": "2026-12-31T11:13:06.124646+00:00",
-    "funder": null,
+    "funder": "",
     "funder_name": null,
     "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
     "multiple": 5.28,
@@ -13922,15 +13984,14 @@
     "still_holding_pct": 50.0,
     "symbol": "VIRUS",
     "tier": "5x+",
-    "total_multiple": 22.5,
+    "total_multiple": 10.66,
     "transferred_out": false,
-    "unrealised_usd": 416.85,
+    "unrealised_usd": 130.24,
     "usd_in": 24.2,
     "usd_out": 127.7,
     "wallet": "C884rk5Hea1r9PdpH8y1fRxUgPS27MfwfbBmee7JLzuY",
     "wallet_tags": [
-     "fomo",
-     "fresh_wallet"
+     "fomo"
     ]
    }
   ]
@@ -20002,35 +20063,6 @@
  "GA94ZiFYooYayFEdge6HSy3Wpr5QjcuTS2njiLf9vGpR": {
   "hits": [
    {
-    "avg_entry_mcap": 2870,
-    "first_buy_time": 1798701491,
-    "first_entry_mcap": 2870,
-    "found_at": "2026-12-31T11:13:06.124646+00:00",
-    "funder": "BswHDbAD4E6hdjLbwzRnchbYcbQiNzxu1qbAg1KP6PBd",
-    "funder_name": null,
-    "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
-    "multiple": 5.3,
-    "n_trades": 2,
-    "origin": "Pump.fun",
-    "pnl_usd": 184.06,
-    "qualified": true,
-    "realised_multiple": 5.3,
-    "source": "gmgn",
-    "still_holding_pct": 50.0,
-    "symbol": "VIRUS",
-    "tier": "5x+",
-    "total_multiple": 22.39,
-    "transferred_out": false,
-    "unrealised_usd": 661.73,
-    "usd_in": 38.72,
-    "usd_out": 205.1,
-    "wallet": "GA94ZiFYooYayFEdge6HSy3Wpr5QjcuTS2njiLf9vGpR",
-    "wallet_tags": [
-     "fomo",
-     "fresh_wallet"
-    ]
-   },
-   {
     "avg_entry_mcap": 7791,
     "first_buy_time": 1798697622,
     "first_entry_mcap": 7791,
@@ -20053,6 +20085,35 @@
     "unrealised_usd": 0.0,
     "usd_in": 64.28,
     "usd_out": 390.35,
+    "wallet": "GA94ZiFYooYayFEdge6HSy3Wpr5QjcuTS2njiLf9vGpR",
+    "wallet_tags": [
+     "fomo",
+     "fresh_wallet"
+    ]
+   },
+   {
+    "avg_entry_mcap": 2869,
+    "first_buy_time": 1798701491,
+    "first_entry_mcap": 2869,
+    "found_at": "2026-12-31T11:13:06.124646+00:00",
+    "funder": "BswHDbAD4E6hdjLbwzRnchbYcbQiNzxu1qbAg1KP6PBd",
+    "funder_name": null,
+    "mint": "4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ",
+    "multiple": 5.3,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 184.06,
+    "qualified": true,
+    "realised_multiple": 5.3,
+    "source": "gmgn",
+    "still_holding_pct": 50.0,
+    "symbol": "VIRUS",
+    "tier": "5x+",
+    "total_multiple": 10.64,
+    "transferred_out": false,
+    "unrealised_usd": 206.74,
+    "usd_in": 38.72,
+    "usd_out": 205.1,
     "wallet": "GA94ZiFYooYayFEdge6HSy3Wpr5QjcuTS2njiLf9vGpR",
     "wallet_tags": [
      "fomo",
