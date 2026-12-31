@@ -2475,16 +2475,41 @@
    "0x8ffdc532539f5c5c42de13ad66c71b75b8e43ccb",
    "0x583c94bae810b74118fc1ef793a08a3ab4bb50f0",
    "0xf2d535c42c9a4148f3fd96bb421089fe16c719a3",
-   "0xb057fd93f8d455ffee221a8dddbe0d1f77df505a"
+   "0xb057fd93f8d455ffee221a8dddbe0d1f77df505a",
+   "0x0e2b023f1fd5e59e448f346f7bc4bed6765cc0c4",
+   "0xda930d0649143f05a90a584ab86104228d3b0b9b",
+   "0xb7541536801874d081d539b31ff44c5aa1aed58f",
+   "0x1d6d63e54fd1709fb60b0dbf535a3c9ec88dab07",
+   "0x4424292efcf08dc9fe368f309adc4cfbd9a75edc",
+   "0x129a0feaca066d0a4cb4d311b649e54bdaebbedd",
+   "0xfcf5cf117c3bf4eaa70578d2b5898f0945c713a7",
+   "0x0b87c5476ea20426bd43c8c01ea59e15815afb46",
+   "0xc1d7b78956fc66378c1d04e9d87228f9a0add811",
+   "0x7b7ee5f1ce6675870b104b839ad45b3f6d2f3f72",
+   "0xa4c13e97dcc9636d4c896e4fa36c48d08db7fe06",
+   "0xacfac1faaf2569f876fcbea65b0da8cac3bc0eea",
+   "0x530a8309e93b6fc25b75d67a1f20c1c739dd0b8d",
+   "0xe9f37d2bc23295885d1c4612e0a5fa6e1b304a50",
+   "0xc5562428f9654bb35cbdd46f3634af7cd2d1c368",
+   "0x007d4dac3316042ae2898e0725ffc9bc9ade795b",
+   "0xa218cc4650cd9541bd5161d4aa117e5709852fe3",
+   "0x3d37671048afd52b4f7961118bf3887cd9a46ee7",
+   "0xbd409dcd7ff8ea3a159d25ec89078fb5effe1128",
+   "0x0a76df5d03d70b9e33e6e7a16619999319a1efab",
+   "0xb8769e1fd3c341e21d76748e888faf2f2f444a22",
+   "0x9d4bd823149d1dcbe43498ef1e33dcad4bcf6a0f",
+   "0xe367e254fb93e432dc09fbff40c97ceade90be07",
+   "0x8e50a960205a9169a340396a7889b6410bae5de3",
+   "0x390b9bcecc7bb0d1ac81121a9fb9cafbce5dfe12"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
-   "zora": 654
+   "zora": 679
   },
-  "near_sum": 5154,
-  "new_sum": 5160,
+  "near_sum": 5274,
+  "new_sum": 5280,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2502,7 +2527,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 86,
+  "samples": 88,
   "words": {
    "ainn": 7,
    "american": 5,
@@ -2523,12 +2548,12 @@
    "gold": 5,
    "gtfs": 5,
    "hold": 7,
-   "leanboy": 7,
+   "leanboy": 8,
    "market": 10,
    "memecoin": 5,
    "million": 22,
-   "network": 16,
-   "news": 10,
+   "network": 17,
+   "news": 11,
    "oil": 48,
    "optimi": 11,
    "play": 8,
@@ -2538,10 +2563,10 @@
    "soar": 5,
    "sock": 5,
    "states": 14,
-   "strategic": 5,
    "twoboy": 7,
    "united": 30,
    "usov": 7,
+   "vnx": 12,
    "yuto": 18,
    "yutocoin": 15
   }
