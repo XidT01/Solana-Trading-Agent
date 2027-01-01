@@ -1606,16 +1606,17 @@
    "0xae220b9679637ea2489c9d20b1716d6999217777",
    "0x0573baaf45e23c343ec21b6dc1c907df0c457777",
    "0xe233f71da18808f06e3b2203f8b4c4d1cd407777",
-   "0x9f46c7e5f1e9273e822a0bb54beb3d8d35587777"
+   "0x9f46c7e5f1e9273e822a0bb54beb3d8d35587777",
+   "0xbff139a69de4f9981d7252b5891e7b37a42b7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 63,
+   "flap": 64,
    "fourmeme": 11
   },
-  "near_sum": 3418,
-  "new_sum": 3420,
+  "near_sum": 3538,
+  "new_sum": 3540,
   "runners": {
    "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
     "launchpad": "flap",
@@ -1808,7 +1809,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 57,
+  "samples": 59,
   "words": {
    "aid": 1,
    "audacity": 2,
