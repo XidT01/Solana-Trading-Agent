@@ -6846,6 +6846,38 @@
    }
   ]
  },
+ "BFpHMRN8ZtEcFpcKbyi2jSE7WtogpqqKKBs5Lyt9qeLm": {
+  "hits": [
+   {
+    "avg_entry_mcap": 11469,
+    "first_buy_time": 1798795443,
+    "first_entry_mcap": 11469,
+    "found_at": "2027-01-01T19:23:23.354214+00:00",
+    "funder": "2PrA9PTN3ziJmVAdWBabtqAX8FZi7eNDYSERga2y9GbA",
+    "funder_name": null,
+    "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "multiple": 15.88,
+    "n_trades": 17,
+    "origin": "Pump.fun",
+    "pnl_usd": 1333.38,
+    "qualified": true,
+    "realised_multiple": 15.88,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "DIABLO",
+    "tier": "10x+",
+    "total_multiple": 15.88,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 89.99,
+    "usd_out": 1428.89,
+    "wallet": "BFpHMRN8ZtEcFpcKbyi2jSE7WtogpqqKKBs5Lyt9qeLm",
+    "wallet_tags": [
+     "fomo"
+    ]
+   }
+  ]
+ },
  "BKWHviokVNmQFwhZKNgSQNmHkF35JTxvzJUmPTRswFkx": {
   "hits": [
    {
@@ -9482,6 +9514,38 @@
    }
   ]
  },
+ "EZKN2jU2u3ocDn6cr7kfoiLHGJxd2pd3WTjn6XmgPE49": {
+  "hits": [
+   {
+    "avg_entry_mcap": 25755,
+    "first_buy_time": 1798782499,
+    "first_entry_mcap": 25755,
+    "found_at": "2027-01-01T19:23:23.354214+00:00",
+    "funder": "is6MTRHEgyFLNTfYcuV4QBWLjrZBfmhVNYR6ccgr8KV",
+    "funder_name": "OKX: Hot Wallet",
+    "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+    "multiple": 5.32,
+    "n_trades": 43,
+    "origin": "Pump.fun",
+    "pnl_usd": 966.17,
+    "qualified": true,
+    "realised_multiple": 5.32,
+    "source": "gmgn",
+    "still_holding_pct": 7.0,
+    "symbol": "GG",
+    "tier": "5x+",
+    "total_multiple": 5.98,
+    "transferred_out": false,
+    "unrealised_usd": 142.35,
+    "usd_in": 216.04,
+    "usd_out": 1149.09,
+    "wallet": "EZKN2jU2u3ocDn6cr7kfoiLHGJxd2pd3WTjn6XmgPE49",
+    "wallet_tags": [
+     "fresh_wallet"
+    ]
+   }
+  ]
+ },
  "EaJW6g2ytqAh3TPKeZUZugYNS6jyCj8f81gdeiFAFXt8": {
   "hits": [
    {
@@ -10188,38 +10252,6 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "FNiAHJ6bRJ1QVSBzLy1C7vrqUDQ1wopPHSs4wFB54Qfj"
-   }
-  ]
- },
- "FPb7UGb77aujvsXKaCGgGp9MmaB1vNhqstrjdRRH3Emm": {
-  "hits": [
-   {
-    "avg_entry_mcap": 21016,
-    "first_buy_time": 1798569540,
-    "first_entry_mcap": 21016,
-    "found_at": "2026-12-29T19:21:35.129810+00:00",
-    "funder": "8XawpZsRA8ttDGTVzX6Fnh8prtc1wcX8Pm9PCAUc15Pz",
-    "funder_name": null,
-    "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
-    "multiple": 6.58,
-    "n_trades": 22,
-    "origin": "Pump.fun",
-    "pnl_usd": 320.4,
-    "qualified": true,
-    "realised_multiple": 6.58,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "2028",
-    "tier": "5x+",
-    "total_multiple": 6.58,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 58.23,
-    "usd_out": 383.24,
-    "wallet": "FPb7UGb77aujvsXKaCGgGp9MmaB1vNhqstrjdRRH3Emm",
-    "wallet_tags": [
-     "axiom"
-    ]
    }
   ]
  },
@@ -11479,9 +11511,9 @@
     "still_holding_pct": 42.2,
     "symbol": "DIABLO",
     "tier": "5x+",
-    "total_multiple": 9.01,
+    "total_multiple": 26.49,
     "transferred_out": false,
-    "unrealised_usd": 1117.15,
+    "unrealised_usd": 6370.67,
     "usd_in": 300.52,
     "usd_out": 1591.28,
     "wallet": "GogmXmFTHL5FVYoCW2US72ZpmWV8ysWYnyza3idvMd9o",
@@ -12453,6 +12485,36 @@
     "usd_in": 111.47,
     "usd_out": 1072.32,
     "wallet": "WwWB3KyFZRxZhu5yP4asLMSqMqBe9VpjGrT318k67w7",
+    "wallet_tags": []
+   }
+  ]
+ },
+ "X8YGzE9hAQaC2bzSn6P8BiAbUCsWpzNyvPoPaE8g6R3": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9426,
+    "first_buy_time": 1798776672,
+    "first_entry_mcap": 9426,
+    "found_at": "2027-01-01T19:23:23.354214+00:00",
+    "funder": "2YxEBdDEb6WDPb7JZ61uLxQ2x5iLMQSfbbRsZwuK7k4b",
+    "funder_name": null,
+    "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "multiple": 13.81,
+    "n_trades": 25,
+    "origin": "Pump.fun",
+    "pnl_usd": 1499.26,
+    "qualified": true,
+    "realised_multiple": 13.81,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "DIABLO",
+    "tier": "10x+",
+    "total_multiple": 13.81,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 117.24,
+    "usd_out": 1619.46,
+    "wallet": "X8YGzE9hAQaC2bzSn6P8BiAbUCsWpzNyvPoPaE8g6R3",
     "wallet_tags": []
    }
   ]
