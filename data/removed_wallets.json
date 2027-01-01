@@ -5919,6 +5919,43 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "8kXXpyo41xyafLoA7HZxrBqXemyPtZqithHShpHgKeWx": {
+  "hits": [
+   {
+    "avg_entry_mcap": 25510,
+    "first_buy_time": 1798430524,
+    "first_entry_mcap": 25510,
+    "found_at": "2026-12-28T12:46:14.999654+00:00",
+    "funder": "Ckr4qNib7vSy5Ac6QZgPhnopUthovYoocvBeKbXfhXG3",
+    "funder_name": null,
+    "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+    "multiple": 6.91,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 1609.58,
+    "qualified": true,
+    "realised_multiple": 6.91,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "2027",
+    "tier": "5x+",
+    "total_multiple": 6.91,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 272.55,
+    "usd_out": 1884.38,
+    "wallet": "8kXXpyo41xyafLoA7HZxrBqXemyPtZqithHShpHgKeWx",
+    "wallet_tags": [
+     "fomo",
+     "fresh_wallet"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T16:36:44.187097+00:00"
+ },
  "8nZ8j2Ld1sbB5N2V2Zj6HxxCBBtwwxfU7hNKqSnKfaWt": {
   "hits": [
    {
@@ -10772,6 +10809,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "E9eqDeiv358GvyfwpprnDoWXX2oS1zyUKsLN9NXgCgp3": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6590,
+    "first_buy_time": 1798803117,
+    "first_entry_mcap": 6590,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "FkLz4wZTyiHtvUw6cenwS99bnaxgNpEX1Vjn4A36jLZZ",
+    "funder_name": null,
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "multiple": 7.96,
+    "n_trades": 10,
+    "origin": "Pump.fun",
+    "pnl_usd": 431.31,
+    "qualified": true,
+    "realised_multiple": 7.96,
+    "source": "gmgn",
+    "still_holding_pct": 24.3,
+    "symbol": "Opium",
+    "tier": "5x+",
+    "total_multiple": 13.6,
+    "transferred_out": false,
+    "unrealised_usd": 338.89,
+    "usd_in": 60.0,
+    "usd_out": 477.37,
+    "wallet": "E9eqDeiv358GvyfwpprnDoWXX2oS1zyUKsLN9NXgCgp3",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-01T16:51:45.106083+00:00"
+ },
  "E9ereHpbe1zckkQMc1Wk2vy7DtZqm7MbufV1hzGAVjDY": {
   "hits": [
    {
@@ -11601,6 +11672,42 @@
    "rug_only"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "F8doMancQQRMiwU3zbSaekSTYMwTGZiVXmkyC7tPoapZ": {
+  "hits": [
+   {
+    "avg_entry_mcap": 14519,
+    "first_buy_time": 1798803151,
+    "first_entry_mcap": 14519,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "AxiomRXZAq1Jgjj9pHmNqVP7Lhu67wLXZJZbaK87TTSk",
+    "funder_name": null,
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "multiple": 9.8,
+    "n_trades": 6,
+    "origin": "Pump.fun",
+    "pnl_usd": 532.96,
+    "qualified": true,
+    "realised_multiple": 9.8,
+    "source": "gmgn",
+    "still_holding_pct": 28.9,
+    "symbol": "Opium",
+    "tier": "5x+",
+    "total_multiple": 12.85,
+    "transferred_out": false,
+    "unrealised_usd": 180.96,
+    "usd_in": 59.42,
+    "usd_out": 582.53,
+    "wallet": "F8doMancQQRMiwU3zbSaekSTYMwTGZiVXmkyC7tPoapZ",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-01T16:51:45.106083+00:00"
  },
  "F9XvYEZ225JbYyZtAqaEEwxAJnJP2hD86ELejfeNFa14": {
   "hits": [
