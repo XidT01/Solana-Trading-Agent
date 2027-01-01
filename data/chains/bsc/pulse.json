@@ -1604,9 +1604,14 @@
    "flap": 53,
    "fourmeme": 11
   },
-  "near_sum": 1799,
-  "new_sum": 1800,
+  "near_sum": 1919,
+  "new_sum": 1920,
   "runners": {
+   "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
+    "launchpad": "flap",
+    "peak": 398486,
+    "symbol": "POPCZ"
+   },
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
     "peak": 1120453,
@@ -1773,7 +1778,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 30,
+  "samples": 32,
   "words": {
    "aid": 1,
    "audacity": 2,
@@ -1796,6 +1801,7 @@
    "nora": 2,
    "peace": 1,
    "pluto": 1,
+   "popcz": 2,
    "qq1139763055": 1,
    "quantum": 2,
    "quantum4": 1,
@@ -1813,7 +1819,6 @@
    "uponly": 2,
    "wfai": 5,
    "world": 1,
-   "yang": 1,
    "zkore": 2
   }
  }
