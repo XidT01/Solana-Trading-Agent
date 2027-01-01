@@ -350,38 +350,6 @@
    }
   ]
  },
- "0xc9650c9a1da749cdc83b3c802d88227d426d9641": {
-  "hits": [
-   {
-    "avg_entry_mcap": 25600,
-    "first_buy_time": 1797958658,
-    "first_entry_mcap": 25600,
-    "found_at": "2026-12-28T12:21:45.293257+00:00",
-    "funder": "0x19d9d2bf8baae7350e9988eb64cd497086f599b6",
-    "funder_name": null,
-    "mint": "0xcc63147c67e2d7e1831422bd0ea399a786250d9b",
-    "multiple": 5.72,
-    "n_trades": 10,
-    "origin": "pons_v2",
-    "pnl_usd": 1175.78,
-    "qualified": true,
-    "realised_multiple": 5.72,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "OLWEN",
-    "tier": "5x+",
-    "total_multiple": 5.72,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 264.79,
-    "usd_out": 1514.07,
-    "wallet": "0xc9650c9a1da749cdc83b3c802d88227d426d9641",
-    "wallet_tags": [
-     "gmgn"
-    ]
-   }
-  ]
- },
  "0xd481cebeec9e947b47ea5dbe8585dfff58c1f497": {
   "hits": [
    {

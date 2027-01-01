@@ -1813,6 +1813,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "4WKN5ieJzXzmP6ZT4HUMfupCUzKAc7oaFikxN8YUn1yW": {
+  "hits": [
+   {
+    "avg_entry_mcap": 27679,
+    "first_buy_time": 1798719739,
+    "first_entry_mcap": 27679,
+    "found_at": "2026-12-31T13:13:06.473061+00:00",
+    "funder": "HVRcXaCFyUFG7iZLm3T1Qn8ZGDMHj3P3BpezUfWfRf2x",
+    "funder_name": null,
+    "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+    "multiple": 8.17,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 356.84,
+    "qualified": true,
+    "realised_multiple": 8.17,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "GABL",
+    "tier": "5x+",
+    "total_multiple": 8.17,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 49.78,
+    "usd_out": 406.65,
+    "wallet": "4WKN5ieJzXzmP6ZT4HUMfupCUzKAc7oaFikxN8YUn1yW",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "bot"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
+ },
  "4Z2U66mpZtJfLgZqVTqyTaAVWLwcp6uYwuk4W2n55DDn": {
   "hits": [
    {
@@ -1850,6 +1884,42 @@
    "big_30d_loser"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "4ZGxVJZSaMyjMfRR2rcT3Ky4jxV3mk3rTwzRXC54T3ga": {
+  "hits": [
+   {
+    "avg_entry_mcap": 16245,
+    "first_buy_time": 1798803159,
+    "first_entry_mcap": 16245,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "5F1seMKUqSNhv45f6FhB2cFmgJbk8U1avJw7M6TexUq1",
+    "funder_name": null,
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "multiple": 7.92,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 261.44,
+    "qualified": true,
+    "realised_multiple": 7.92,
+    "source": "gmgn",
+    "still_holding_pct": 42.2,
+    "symbol": "Opium",
+    "tier": "5x+",
+    "total_multiple": 11.9,
+    "transferred_out": false,
+    "unrealised_usd": 143.53,
+    "usd_in": 36.08,
+    "usd_out": 285.89,
+    "wallet": "4ZGxVJZSaMyjMfRR2rcT3Ky4jxV3mk3rTwzRXC54T3ga",
+    "wallet_tags": [
+     "gmgn"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
  },
  "4e7bAN1fwWBHvCV3owbDWhWrwV1mFjrDsaqcx8R7HXfd": {
   "hits": [
@@ -2196,6 +2266,42 @@
    "big_30d_loser"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "564FCmDVY8uwPZp2V9LiAbdVXS3QpQrxMxFPutEoWQnz": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7690,
+    "first_buy_time": 1798780187,
+    "first_entry_mcap": 7690,
+    "found_at": "2027-01-01T06:06:18.799983+00:00",
+    "funder": "5jpe7wnytQsVuJ7Puu99ggCzCAkkcfyj7TJwNDrAtbQK",
+    "funder_name": null,
+    "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
+    "multiple": 5.76,
+    "n_trades": 41,
+    "origin": "Pump.fun",
+    "pnl_usd": 210.56,
+    "qualified": true,
+    "realised_multiple": 5.76,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "FIRST2027",
+    "tier": "5x+",
+    "total_multiple": 5.76,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 46.89,
+    "usd_out": 269.94,
+    "wallet": "564FCmDVY8uwPZp2V9LiAbdVXS3QpQrxMxFPutEoWQnz",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
  },
  "57TckL6zBUenyqyEZRhuYkGjk7uX3dPoQrufzXY4GDZx": {
   "hits": [
@@ -3618,6 +3724,44 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "6jLynRbpY3hZi843ocda6txpJ6e2Y2CYEcYqWfdNhdjm": {
+  "hits": [
+   {
+    "avg_entry_mcap": 14669,
+    "first_buy_time": 1798806215,
+    "first_entry_mcap": 14669,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "84pQ9VKHRXYDtiXxouC1n629v1HM7bsDY2rkobTo9sG3",
+    "funder_name": null,
+    "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "multiple": 5.67,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 226.02,
+    "qualified": true,
+    "realised_multiple": 5.67,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "DIABLO",
+    "tier": "5x+",
+    "total_multiple": 5.67,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 48.75,
+    "usd_out": 276.33,
+    "wallet": "6jLynRbpY3hZi843ocda6txpJ6e2Y2CYEcYqWfdNhdjm",
+    "wallet_tags": [
+     "padre"
+    ]
+   }
+  ],
+  "reasons": [
+   "bot",
+   "near_bot",
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
+ },
  "6kP2VFYxy3qkzbeXCah5t488SAQbGdgpJ9SVGLptuJYv": {
   "hits": [
    {
@@ -4847,6 +4991,42 @@
    "losing_sprayer"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "7pzNGw2SAPHRbv73quWjDhm8gRzbxBjm7JqkRfgyh4jF": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9849,
+    "first_buy_time": 1798803320,
+    "first_entry_mcap": 9849,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+    "funder_name": "Binance",
+    "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "multiple": 6.65,
+    "n_trades": 8,
+    "origin": "Pump.fun",
+    "pnl_usd": 654.33,
+    "qualified": true,
+    "realised_multiple": 6.65,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "DIABLO",
+    "tier": "5x+",
+    "total_multiple": 6.65,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 117.11,
+    "usd_out": 779.31,
+    "wallet": "7pzNGw2SAPHRbv73quWjDhm8gRzbxBjm7JqkRfgyh4jF",
+    "wallet_tags": [
+     "fomo"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
  },
  "7qABRPS7WU4Zw9EhgtqowvHoc3QeRxoW75nkyUySugbi": {
   "hits": [
@@ -11470,6 +11650,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "FXBadbshiMuSDpsuLgCMzZNSPLXx7hRLiFt9e8YdDb7j": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8816,
+    "first_buy_time": 1798798723,
+    "first_entry_mcap": 8816,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "AWjbVKxdM91fmxTPNDdg7Puz6P5HewT45cLXeJy72ESp",
+    "funder_name": null,
+    "mint": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+    "multiple": 6.48,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 111.79,
+    "qualified": true,
+    "realised_multiple": 6.48,
+    "source": "gmgn",
+    "still_holding_pct": 25.0,
+    "symbol": "DIABLO",
+    "tier": "5x+",
+    "total_multiple": 9.06,
+    "transferred_out": false,
+    "unrealised_usd": 50.52,
+    "usd_in": 19.56,
+    "usd_out": 126.75,
+    "wallet": "FXBadbshiMuSDpsuLgCMzZNSPLXx7hRLiFt9e8YdDb7j",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "lottery_ticket"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
+ },
  "FappJut2ZPCUbfarD9sRv8DzQdAKBaRqCC1xbmkWsfGz": {
   "hits": [
    {
@@ -11995,6 +12209,41 @@
    "losing_sprayer"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "GFC6LQfDtKduYMyx49LdPsBEVT7pcFUpApbMGKMNkV95": {
+  "hits": [
+   {
+    "avg_entry_mcap": 17766,
+    "first_buy_time": 1798803131,
+    "first_entry_mcap": 17766,
+    "found_at": "2027-01-01T13:21:44.330266+00:00",
+    "funder": "4raqd4tCEnm2yGeUocVqPgN2MPB1W6A3EZfC8LoMChvf",
+    "funder_name": null,
+    "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+    "multiple": 6.45,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 488.72,
+    "qualified": true,
+    "realised_multiple": 6.45,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "Opium",
+    "tier": "5x+",
+    "total_multiple": 6.45,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 89.96,
+    "usd_out": 579.95,
+    "wallet": "GFC6LQfDtKduYMyx49LdPsBEVT7pcFUpApbMGKMNkV95",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "bot",
+   "near_bot"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
  },
  "GKd96q1ruY2uBRSDgLPSKFbfJiNGj2VBongmR7XDcGbU": {
   "hits": [

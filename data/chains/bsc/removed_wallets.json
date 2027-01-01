@@ -1442,6 +1442,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "0x52740ea04da96351631596121c87d3bd95f0746e": {
+  "hits": [
+   {
+    "avg_entry_mcap": 19192,
+    "first_buy_time": 1798365963,
+    "first_entry_mcap": 19192,
+    "found_at": "2026-12-28T13:23:48.459932+00:00",
+    "funder": "0x9e7f7d6cdfc0b98a4bb93aec5cb27e13206a00ff",
+    "funder_name": null,
+    "mint": "0x9c23a1850ae763d0f5fb80f1e2a846eaec5b7777",
+    "multiple": 5.09,
+    "n_trades": 3,
+    "origin": "flap",
+    "pnl_usd": 913.81,
+    "qualified": true,
+    "realised_multiple": 5.09,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u9f99\u5934",
+    "tier": "5x+",
+    "total_multiple": 5.09,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 228.21,
+    "usd_out": 1161.43,
+    "wallet": "0x52740ea04da96351631596121c87d3bd95f0746e",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-01T13:21:44.330266+00:00"
+ },
  "0x5645d14990cd43ab99e75060007dc9c82adf6d57": {
   "hits": [
    {
