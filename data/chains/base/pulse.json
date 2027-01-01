@@ -3132,15 +3132,39 @@
    "0xf965b65a2ebec9df975ded930936797b6aae4a57",
    "0x60f5a6801c0414f22ffd1f8f6c60821acd49606d",
    "0x58b4eed54d08dae844a75b3ddd71ce741579bb09",
-   "0xd0eb1a379037d43b017e1742448578f131b5f915"
+   "0xd0eb1a379037d43b017e1742448578f131b5f915",
+   "0x733354677a37cd26d2da8ab931e88aa7c79855f8",
+   "0x529c19598187ed8a3c1c9e58bfb7b86f51125e49",
+   "0x704a60eeba381bfbf80fd654204afb866373420d",
+   "0x84e3880e23c48bdb4453febaa1b55613dcd4d8d5",
+   "0x38ead98ce72503df0492683a4a7847f5a8347ea0",
+   "0x8cff057a616d81eff15d09cbb4f708ade92e2408",
+   "0xf3830472cad128099a4acd5efaba31e43a0bda42",
+   "0xfb4851d60b6cc1b0bad20ab7631158fff72f5217",
+   "0x6cead9846966da132d564c92ea71a89829572b12",
+   "0x8743062306e1c61afa4c7a9ccd81666460933eb5",
+   "0xff2cec09bdd9f47a3d8fcb0e12d8ce16e3b19351",
+   "0x62510cb1132e503440574b7e35460eada8ed8876",
+   "0x1f56e1273203430baeadd758be5a29e70e30972a",
+   "0x5dc8f094f0f36e46b8097da746cbdeaecd2b96f8",
+   "0xf82faccb5e3558a3bced17acac23c3b0ed0d089f",
+   "0x4ed363bdf459a87731c5e47c582f6687ef4dbe4b",
+   "0xe55e19217fbd9d026418d673d00d6396a3e3dc9e",
+   "0xa9c3c98ba420300326bf69113bd1b2951c2d5edc",
+   "0xf128ccf1b4797a6598dfb5d59e6d8baf83420c21",
+   "0x3538b8a6f0f1f444ed9756686e66769222d09b8d",
+   "0x76a7a38eea09f61aae9efcdecdeab9b4c0699061",
+   "0x4baddbdca03f16084d3311187bccb46dd281a6d5",
+   "0x003933ca069565b32df513be1919d3aef1c9e9af",
+   "0x60bb7c353681c71e4bcb3579a9720760df42f846"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 476
+   "zora": 500
   },
-  "near_sum": 2520,
-  "new_sum": 2520,
+  "near_sum": 2640,
+  "new_sum": 2640,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3153,18 +3177,19 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 42,
+  "samples": 44,
   "words": {
    "ajax": 5,
    "alive": 10,
    "ban": 5,
    "before": 5,
    "brenda": 5,
+   "bunny": 7,
    "cat": 8,
    "clav": 9,
    "comedian": 5,
    "curse": 39,
-   "dex": 19,
+   "dex": 20,
    "ekko": 11,
    "first": 21,
    "first2027": 19,
@@ -3183,18 +3208,17 @@
    "nite": 5,
    "peace": 14,
    "pirinolo": 10,
-   "pumpnite": 5,
    "racing": 33,
    "record": 12,
    "rest": 14,
    "riddle": 9,
    "rip": 6,
-   "self": 13,
+   "self": 23,
    "studio": 7,
    "sydney": 10,
+   "this": 7,
    "until": 6,
-   "world": 12,
-   "xqc": 5
+   "world": 12
   }
  }
 }
