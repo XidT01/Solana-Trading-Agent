@@ -2602,6 +2602,34 @@
     "wallet_tags": [
      "gmgn"
     ]
+   },
+   {
+    "avg_entry_mcap": 6052,
+    "first_buy_time": 1798774141,
+    "first_entry_mcap": 6052,
+    "found_at": "2027-01-01T04:49:30.967644+00:00",
+    "funder": "Cc3bpPzUvgAzdW9Nv7dUQ8cpap8Xa7ujJgLdpqGrTCu6",
+    "funder_name": null,
+    "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+    "multiple": 5.53,
+    "n_trades": 9,
+    "origin": "Pump.fun",
+    "pnl_usd": 366.7,
+    "qualified": true,
+    "realised_multiple": 5.53,
+    "source": "gmgn",
+    "still_holding_pct": 7.9,
+    "symbol": "Mogwarts",
+    "tier": "5x+",
+    "total_multiple": 7.49,
+    "transferred_out": false,
+    "unrealised_usd": 161.04,
+    "usd_in": 81.85,
+    "usd_out": 452.34,
+    "wallet": "3w7j53m6HAH9BbEsdWiBTFCyheg9YP1ugQdbFT7kRvxa",
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ]
  },
@@ -5498,6 +5526,38 @@
     "usd_out": 1345.71,
     "wallet": "653EgcNJHJHPZdugiTgUqFNqotkwQiVsBb3ZFTHgaV1s",
     "wallet_tags": []
+   }
+  ]
+ },
+ "66wpi3686x4PdwY2KyAXiVhw3TLvEwQNqkixZyZv4MPD": {
+  "hits": [
+   {
+    "avg_entry_mcap": 14377,
+    "first_buy_time": 1798755871,
+    "first_entry_mcap": 14377,
+    "found_at": "2027-01-01T05:04:31.121720+00:00",
+    "funder": "GKtcjSEway17aXKpCKsfdBZVYGqbY4Su15Qm5Bunt3L6",
+    "funder_name": null,
+    "mint": "2uzjcGz4XT3oZpTPYA7G4qQRYNthzoQqTDn1E69Mpump",
+    "multiple": 5.06,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 427.88,
+    "qualified": true,
+    "realised_multiple": 5.06,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\ud83d\ude80",
+    "tier": "5x+",
+    "total_multiple": 5.06,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 96.98,
+    "usd_out": 490.91,
+    "wallet": "66wpi3686x4PdwY2KyAXiVhw3TLvEwQNqkixZyZv4MPD",
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ]
  },
@@ -10997,6 +11057,36 @@
    }
   ]
  },
+ "9bREBjcx6de2d19FH2hFmgNP1cLukdBNWaXcVWVYPSzj": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8297,
+    "first_buy_time": 1798774587,
+    "first_entry_mcap": 8297,
+    "found_at": "2027-01-01T04:49:30.967644+00:00",
+    "funder": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+    "funder_name": "Binance",
+    "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+    "multiple": 5.22,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 226.16,
+    "qualified": true,
+    "realised_multiple": 5.22,
+    "source": "gmgn",
+    "still_holding_pct": 38.2,
+    "symbol": "Mogwarts",
+    "tier": "5x+",
+    "total_multiple": 12.16,
+    "transferred_out": false,
+    "unrealised_usd": 341.5,
+    "usd_in": 49.23,
+    "usd_out": 256.95,
+    "wallet": "9bREBjcx6de2d19FH2hFmgNP1cLukdBNWaXcVWVYPSzj",
+    "wallet_tags": []
+   }
+  ]
+ },
  "9d5EbCdvtdrZt1DaDKyRZ8j6bqMJfEBmnfk4adVG5jFm": {
   "hits": [
    {
@@ -11964,20 +12054,20 @@
     "funder_name": null,
     "mint": "2uzjcGz4XT3oZpTPYA7G4qQRYNthzoQqTDn1E69Mpump",
     "multiple": 10.74,
-    "n_trades": 37,
+    "n_trades": 38,
     "origin": "Pump.fun",
-    "pnl_usd": 11618.33,
+    "pnl_usd": 11619.15,
     "qualified": true,
     "realised_multiple": 10.74,
     "source": "gmgn",
-    "still_holding_pct": 0.7,
+    "still_holding_pct": 0.0,
     "symbol": "\ud83d\ude80",
     "tier": "10x+",
-    "total_multiple": 10.79,
+    "total_multiple": 10.74,
     "transferred_out": false,
-    "unrealised_usd": 62.26,
+    "unrealised_usd": 0.0,
     "usd_in": 1193.88,
-    "usd_out": 12818.96,
+    "usd_out": 12819.91,
     "wallet": "AT6HJoUQbCgz3DaDoZ8zqX1oPg96ft34JPqtEQUrpo1K",
     "wallet_tags": []
    }
