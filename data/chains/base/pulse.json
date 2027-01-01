@@ -3358,15 +3358,22 @@
    "0xc639034ca49bc07ed2e9014646d82d1c26026850",
    "0xf40d8e1485f03a774d78e1e31c7446c5e1e450f3",
    "0x40d19a10976c1d89522c29e44e7d1cc608351364",
-   "0xf439788a83aaa40154bb2b1dac28514672523521"
+   "0xf439788a83aaa40154bb2b1dac28514672523521",
+   "0x10e6932b7ded97a98eb22c50ffaf36ab76f901ca",
+   "0x44f4f6d9fa99fb3a3ad57b892cd4a5fab11faba9",
+   "0xee498b20de2c8a67d4c27c76bd3e5cf69664f104",
+   "0xba83eb93bde7df1c3e312fcba11b026cef7ba887",
+   "0x595575d076b80d37f1dcc09d88fbec7f6dcda86d",
+   "0x682e6a6d3133be4b79f5591004c3a0d3a121812d",
+   "0x314dc5eae2acf0cc7a0037e42b47a4797dbe0309"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 702
+   "zora": 709
   },
-  "near_sum": 3778,
-  "new_sum": 3780,
+  "near_sum": 3897,
+  "new_sum": 3899,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3379,7 +3386,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 63,
+  "samples": 65,
   "words": {
    "agenc": 13,
    "alive": 10,
@@ -3406,8 +3413,8 @@
    "ludlow": 9,
    "margaret": 15,
    "mogwarts": 9,
-   "opium": 18,
-   "opiumbird": 18,
+   "opium": 21,
+   "opiumbird": 21,
    "peace": 14,
    "pirinolo": 10,
    "racing": 33,

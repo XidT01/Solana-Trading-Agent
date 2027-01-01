@@ -2426,38 +2426,6 @@
    }
   ]
  },
- "5Gn7enbePsUZ3YVjRcAMkY6B52ZpQ48S3upqoqw7NsD4": {
-  "hits": [
-   {
-    "avg_entry_mcap": 7481,
-    "first_buy_time": 1798561716,
-    "first_entry_mcap": 7481,
-    "found_at": "2026-12-29T17:04:18.481909+00:00",
-    "funder": "ALpUXHw8v739Dkt4oS8sjew1V8ymm7Bb7UKpJ6S4VAb7",
-    "funder_name": null,
-    "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
-    "multiple": 8.58,
-    "n_trades": 3,
-    "origin": "Pump.fun",
-    "pnl_usd": 229.16,
-    "qualified": true,
-    "realised_multiple": 8.58,
-    "source": "gmgn",
-    "still_holding_pct": 25.0,
-    "symbol": "2028",
-    "tier": "5x+",
-    "total_multiple": 15.27,
-    "transferred_out": false,
-    "unrealised_usd": 195.86,
-    "usd_in": 29.3,
-    "usd_out": 251.43,
-    "wallet": "5Gn7enbePsUZ3YVjRcAMkY6B52ZpQ48S3upqoqw7NsD4",
-    "wallet_tags": [
-     "fresh_wallet"
-    ]
-   }
-  ]
- },
  "5HSSfK3rQpecMpaJ8DddoSwjvumXKoqHV2CLoK8rPT3z": {
   "hits": [
    {
@@ -2955,9 +2923,9 @@
  "62Eg7LNis2FqAWuuZMkdP8JiEuowR74rSfP4jNCPmpkn": {
   "hits": [
    {
-    "avg_entry_mcap": 14897,
+    "avg_entry_mcap": 14893,
     "first_buy_time": 1798561670,
-    "first_entry_mcap": 14897,
+    "first_entry_mcap": 14893,
     "found_at": "2026-12-29T23:08:34.090281+00:00",
     "funder": "5F1seMKUqSNhv45f6FhB2cFmgJbk8U1avJw7M6TexUq1",
     "funder_name": null,
@@ -3037,6 +3005,36 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "63uVd16fSvbdyURk2yZRcdYDko3jDNfAhSCjboy5E1kK"
+   }
+  ]
+ },
+ "64UTmp6168GW3YNAJH4fRKpUoTL7tebXAogz8ZrvGb5y": {
+  "hits": [
+   {
+    "avg_entry_mcap": 16160,
+    "first_buy_time": 1798307873,
+    "first_entry_mcap": 16160,
+    "found_at": "2027-01-01T17:06:45.814552+00:00",
+    "funder": "J9qckvNZjrxh6GbDC4XA9X3Cc17XvgMtWNLQshzWhwxC",
+    "funder_name": null,
+    "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+    "multiple": 5.49,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 1739.83,
+    "qualified": true,
+    "realised_multiple": 5.49,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "BABYZOGE",
+    "tier": "5x+",
+    "total_multiple": 5.49,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 388.43,
+    "usd_out": 2133.5,
+    "wallet": "64UTmp6168GW3YNAJH4fRKpUoTL7tebXAogz8ZrvGb5y",
+    "wallet_tags": []
    }
   ]
  },
@@ -4436,6 +4434,36 @@
     "usd_in": 57.4,
     "usd_out": 471.06,
     "wallet": "7pPU9dhzoK4agcregyWkc521ANeda1p1WoeTa2KgQutx",
+    "wallet_tags": []
+   }
+  ]
+ },
+ "7qT3UdMrRDRhFByxBUCWioFt99kMcHzvkAWTUaLBeYpq": {
+  "hits": [
+   {
+    "avg_entry_mcap": 16266,
+    "first_buy_time": 1798307881,
+    "first_entry_mcap": 16266,
+    "found_at": "2027-01-01T17:06:45.814552+00:00",
+    "funder": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+    "funder_name": "Kucoin Wallet",
+    "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+    "multiple": 6.24,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 1632.56,
+    "qualified": true,
+    "realised_multiple": 6.24,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "BABYZOGE",
+    "tier": "5x+",
+    "total_multiple": 6.24,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 312.48,
+    "usd_out": 1949.34,
+    "wallet": "7qT3UdMrRDRhFByxBUCWioFt99kMcHzvkAWTUaLBeYpq",
     "wallet_tags": []
    }
   ]
@@ -6667,6 +6695,36 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "Aqo5wvQwuXe8MjSb1g8YFapgcMhr4L7wybJMgaYgtPjF"
+   }
+  ]
+ },
+ "Ar7xq5bfTBkwu6UPvCfR3xh9TU6DxddBP96cPeb9CuVc": {
+  "hits": [
+   {
+    "avg_entry_mcap": 18223,
+    "first_buy_time": 1798307787,
+    "first_entry_mcap": 18223,
+    "found_at": "2027-01-01T17:06:45.814552+00:00",
+    "funder": "BmFdpraQhkiDQE6SnfG5omcA1VwzqfXrwtNYBwWTymy6",
+    "funder_name": "Kucoin Wallet",
+    "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+    "multiple": 5.38,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 1899.51,
+    "qualified": true,
+    "realised_multiple": 5.38,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "BABYZOGE",
+    "tier": "5x+",
+    "total_multiple": 5.38,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 434.87,
+    "usd_out": 2340.2,
+    "wallet": "Ar7xq5bfTBkwu6UPvCfR3xh9TU6DxddBP96cPeb9CuVc",
+    "wallet_tags": []
    }
   ]
  },
