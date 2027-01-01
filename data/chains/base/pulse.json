@@ -3156,15 +3156,41 @@
    "0x76a7a38eea09f61aae9efcdecdeab9b4c0699061",
    "0x4baddbdca03f16084d3311187bccb46dd281a6d5",
    "0x003933ca069565b32df513be1919d3aef1c9e9af",
-   "0x60bb7c353681c71e4bcb3579a9720760df42f846"
+   "0x60bb7c353681c71e4bcb3579a9720760df42f846",
+   "0x935abd024aa7ed1ea1ce3544d5bc57f7f8e1b915",
+   "0x9dd5a31b801a76e185e626af33f019e73bdc0a51",
+   "0x6f4f78329dfdd89e9b1fb3a0edaf63f14d05d5d1",
+   "0x4506c38f227ae12c8e378e79fd22510b59fb71a4",
+   "0x5291a2b3ebc2c28ab662176e1ba885bdfb2110a2",
+   "0x1d36684d0b39817fcdac248667114161b46948c2",
+   "0x715c547ff9eade2bd289b524b7c329dab0bc7f0c",
+   "0x9d7d71ce5bc864bcf82bc5883d4bdae350719bfc",
+   "0x9967e9f4d318979d7a3413475edbcd931e1bed92",
+   "0x058a3b87797fd6fea9c3f60ccf73640abd6cb8e1",
+   "0x8673ec5710caab885e0b53347df1c59e312b87fe",
+   "0x2282da3b4bdb42052698e09511aad6d345496043",
+   "0x15c70acf197d742ceb4d915c4991b185e1c7daf4",
+   "0x3e467d3fa6e7fef19178626e003044c93e99cac1",
+   "0x06d68145e11efaba56eba9a721ee98e01cad0cc9",
+   "0x73f152d5f5cf14d8d744d33610d8ca0beada1297",
+   "0x192299440594966dcc2b19cc211464732818518a",
+   "0x50c455b0c9b4d2d335c08eb724186cdcca98e64e",
+   "0x6c0e71f1f3c0e1d81e1820e10adde72ca092165e",
+   "0x425f7106e8e95445ca5a439c494d9b002bde31af",
+   "0x793430100f49d786f29d8b84da0a975818d7bb0a",
+   "0xed3850c1ec469d4b941a5cff6230c5470a1730a8",
+   "0x97b5854ffe70b6e3aed110e0712d1358ce7471d3",
+   "0xb4c07bf966e44ac260f59c75ee017ef228c0dda4",
+   "0xf9f5536465f01b332a9d22af76f9dd7ec5724d25",
+   "0xdb2c18216a4eae6f9c39697cebacf31a33f7e056"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 500
+   "zora": 526
   },
-  "near_sum": 2640,
-  "new_sum": 2640,
+  "near_sum": 2760,
+  "new_sum": 2760,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3177,7 +3203,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 44,
+  "samples": 46,
   "words": {
    "ajax": 5,
    "alive": 10,
@@ -3213,7 +3239,7 @@
    "rest": 14,
    "riddle": 9,
    "rip": 6,
-   "self": 23,
+   "self": 28,
    "studio": 7,
    "sydney": 10,
    "this": 7,
