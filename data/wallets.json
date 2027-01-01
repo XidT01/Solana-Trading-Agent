@@ -120,7 +120,9 @@
     "usd_in": 210.86,
     "usd_out": 1145.38,
     "wallet": "26b8Qf4Vm8u1frRuHWNXbFcH3GqDnoGYGQjjviCP4YMP",
-    "wallet_tags": []
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ]
  },
@@ -979,6 +981,39 @@
     "wallet": "2dKTyirZWBCo21X9WdN8YQb9HXdiMVpAtZ6bEfWGghvH",
     "wallet_tags": [
      "photon"
+    ]
+   }
+  ]
+ },
+ "2g8aywLfRYmCM9NZkizZxcmGy9WmifRVpoFphsJeVKc9": {
+  "hits": [
+   {
+    "avg_entry_mcap": 22545,
+    "first_buy_time": 1798522416,
+    "first_entry_mcap": 22545,
+    "found_at": "2027-01-01T06:51:19.731626+00:00",
+    "funder": "DoAsxPQgiyAxyaJNvpAAUb2ups6rbJRdYrCPyWxwRxBb",
+    "funder_name": null,
+    "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
+    "multiple": 5.68,
+    "n_trades": 12,
+    "origin": "Pump.fun",
+    "pnl_usd": 2841.19,
+    "qualified": true,
+    "realised_multiple": 5.68,
+    "source": "gmgn",
+    "still_holding_pct": 21.0,
+    "symbol": "BLOOD",
+    "tier": "5x+",
+    "total_multiple": 8.66,
+    "transferred_out": false,
+    "unrealised_usd": 1769.33,
+    "usd_in": 594.03,
+    "usd_out": 3374.49,
+    "wallet": "2g8aywLfRYmCM9NZkizZxcmGy9WmifRVpoFphsJeVKc9",
+    "wallet_tags": [
+     "axiom",
+     "padre"
     ]
    }
   ]
@@ -9675,6 +9710,36 @@
     "wallet_tags": [
      "gmgn"
     ]
+   }
+  ]
+ },
+ "8c2Zj3CeHFGsb3HQYypU8zyoPSsW35jtnNocYsxC1RW5": {
+  "hits": [
+   {
+    "avg_entry_mcap": 24056,
+    "first_buy_time": 1798424359,
+    "first_entry_mcap": 24056,
+    "found_at": "2027-01-01T06:51:19.731626+00:00",
+    "funder": "3jD8HgRfmRQpoLWgRaxpB8vRXJdy6hEfZjNsLYaHKpSL",
+    "funder_name": null,
+    "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
+    "multiple": 13.6,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 619.48,
+    "qualified": true,
+    "realised_multiple": 13.6,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "BLOOD",
+    "tier": "10x+",
+    "total_multiple": 13.6,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 49.21,
+    "usd_out": 669.31,
+    "wallet": "8c2Zj3CeHFGsb3HQYypU8zyoPSsW35jtnNocYsxC1RW5",
+    "wallet_tags": []
    }
   ]
  },
