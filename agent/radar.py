@@ -149,6 +149,16 @@ class Radar:
                 f"\n<code>{esc(row['address'])}</code>")
 
 
+def test_message() -> str:
+    """A sample alert in the real format (made-up coin), to check Telegram delivery."""
+    row = {"address": "TESTxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxpump", "symbol": "TEST", "launchpad_platform": "Pump.fun"}
+    last = {"mcap": 21_400, "holders": 142, "smart": 5, "kol": 1, "buys": 318, "sells": 141}
+    d = {"card": {"score": 88, "grade": "A", "flags": []}, "age_min": 24, "ratio": 318 / 141, "tracked": 1,
+         "mom": {"minutes": 10, "holders_pct": 0.31, "smart_added": 2, "mcap_pct": 0.6}}
+    return "🧪 <b>TEST ALERT</b> (sample coin, not real; this is what an early alert looks like)\n\n" + \
+        Radar.message(None, "solana", row, last, d)
+
+
 def _ts(iso: str) -> float:
     from datetime import datetime
     return datetime.fromisoformat(iso).timestamp()
@@ -159,9 +169,16 @@ def main(argv=None) -> int:
     ap.add_argument("--until", type=float, help="keep polling until this unix time (default: one poll)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--config")
+    ap.add_argument("--test", action="store_true", help="send one sample EARLY alert to Telegram and exit")
     args = ap.parse_args(argv)
     setup_logging()
     cfg = load_config(args.config)
+    if args.test:
+        text = test_message()
+        if args.dry_run:
+            print(text)
+            return 0
+        return 0 if send([text], None, what="test alert") else 1
     if not cfg["gmgn"]["radar"]["enabled"]:
         return 0
     gm = Gmgn(plan=cfg["gmgn"].get("plan", "free"))
