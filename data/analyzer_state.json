@@ -84,7 +84,7 @@
   "bsc:0x7cc4ec5d0e60c228a1691a4fab8d9903b3318fee": 1798733072,
   "bsc:0x7da60cdc97f5beef72b61ec2c2fb0e00679c0fc0": 1798468635,
   "bsc:0x80d120349d60eda644a229d8c903018e064790a1": 1798467017,
-  "bsc:0x84ad9e194e35954d9202e8554cbeea720ae1ea6f": 1798613740,
+  "bsc:0x84ad9e194e35954d9202e8554cbeea720ae1ea6f": 1798764143,
   "bsc:0x88904c5817eed868b3b698c13a94a5c4c9591e59": 1798462862,
   "bsc:0x88fb45ebf5c87f646c38b4038dce56feac8dc1c2": 1798463642,
   "bsc:0x8ce81a167c35cc8790ed81d67c70a1342108f03c": 1798282328,
@@ -102,7 +102,7 @@
   "bsc:0xa431148d19bc2eb4a374d83facf51cce036c0666": 1795876328,
   "bsc:0xa569cc6ebf4de2f5b5eef6703463f70beac40730": 1798458522,
   "bsc:0xa6042ce54d7edcdae3b8758fecd01125b40ef178": 1798464770,
-  "bsc:0xa61c172ef9bb6a747f3a131d915f15470fcb9daa": 1798729374,
+  "bsc:0xa61c172ef9bb6a747f3a131d915f15470fcb9daa": 1798765503,
   "bsc:0xaa30d214e22be82e9baa3b5a6854340c08c68f7a": 1798387029,
   "bsc:0xaa9a338d8a8c92a52371c2abe13b685d55f18154": 1798469124,
   "bsc:0xb187ac26ba1cfd946c1d5fc6d2ef07d07e3a692d": 1798634576,
@@ -241,7 +241,7 @@
   "solana:EGLhxVyqRFF9gTMMhSJfN1n12mW31GJe1ZjZZnR9oxM2": 1798763608,
   "solana:ET3cH9vdGpZZhcW5F7oNt1FhVWenhuh5ddQM7NHt6qpc": 1798372432,
   "solana:EXmDaRbCRKgvzMAAe5hXuvQg2h4xxqawb2DwcpwK3qPm": 1798136022,
-  "solana:EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu": 1798762508,
+  "solana:EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu": 1798765400,
   "solana:EdxZHeFMKvfVdTqDvjHH96oNqasNaocV2xHCVtixVYjG": 1798170140,
   "solana:FEEpegNuhEtjZnrW8VnhyAnGxFvdk6aH5jJfjroTCV7j": 1798214554,
   "solana:FaPWKVMipHRYXAioUc979LypvTuwUan9UiQ7ytsc9rD8": 1798589148,
@@ -265,7 +265,7 @@
   "solana:HfkUJqDF9mGRA4zS93goaxNvcJxJg2ZMAYVpzjzyzVAT": 1798470501,
   "solana:Hnw3fGdHGkbVwB8qhXiP9VDSEbSN7uPzgEyT61f1zWQV": 1798527253,
   "solana:SJjU72t15UUs81rLQyVdgLH9KYDDeeWXhpHumNdfPAe": 1798325024,
-  "solana:b8dvU5MRuRuqLpEBaPcmWcpvfvMucYzzN9yn1AQ4N5B": 1798762852,
+  "solana:b8dvU5MRuRuqLpEBaPcmWcpvfvMucYzzN9yn1AQ4N5B": 1798765275,
   "solana:ic1HwNRoMnzug8C8MSwxdYGE6GSoc4udHThvK4VvzxJ": 1798481286,
   "solana:mu4s2kbAAM7bNuqrPckNhGMo6Ws5gbY7wZ1Y2ZKprvi": 1798547165,
   "solana:wH3Wk5X7WLCScgSzDoZvSTG3n9SKvBivXGDn3k5h2gx": 1798470899,
@@ -663,7 +663,7 @@
   "solana:Hnw3fGdHGkbVwB8qhXiP9VDSEbSN7uPzgEyT61f1zWQV:J539dpJpRjbENSUKdeDBbNH3Snwa7c7E3zhgoazKpzPg": "2026-12-29T05:35:18.317015+00:00",
   "solana:Hnw3fGdHGkbVwB8qhXiP9VDSEbSN7uPzgEyT61f1zWQV:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": "2026-12-29T01:12:46.681594+00:00"
  },
- "last_discovery": "2027-01-01T00:32:18.293718+00:00",
+ "last_discovery": "2027-01-01T01:04:30.947243+00:00",
  "scorecard_alerts": {
   "bsc:2026-12-28": 3,
   "bsc:2026-12-29": 5,
@@ -673,6 +673,7 @@
   "solana:2026-12-28": 5,
   "solana:2026-12-29": 5,
   "solana:2026-12-30": 5,
-  "solana:2026-12-31": 5
+  "solana:2026-12-31": 5,
+  "solana:2027-01-01": 1
  }
 }
