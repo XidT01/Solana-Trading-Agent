@@ -3089,6 +3089,38 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "0x9f25bcd2b773b51668329afa4be92ed2de8e8192": {
+  "hits": [
+   {
+    "avg_entry_mcap": 4728,
+    "first_buy_sig": "0x57130e4804efebcace361b9b86a3ec45f7d7a2e90ed5085fecd4be4a942f7ba4",
+    "first_buy_time": 1796527917,
+    "first_entry_mcap": 4728,
+    "found_at": "2026-12-06T04:56:12.885648+00:00",
+    "hold_fraction_at_target": 0.211,
+    "mint": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
+    "multiple": 5.44,
+    "n_trades": 5,
+    "origin": "flap",
+    "pnl_usd": 604.71,
+    "qualified": true,
+    "realised_multiple": 5.44,
+    "still_holding_pct": 21.1,
+    "symbol": "ALM",
+    "tier": "5x+",
+    "total_multiple": 14.55,
+    "transferred_out": false,
+    "unrealised_usd": 406.49,
+    "usd_in": 44.62,
+    "usd_out": 242.84,
+    "wallet": "0x9f25bcd2b773b51668329afa4be92ed2de8e8192"
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T16:21:44.542074+00:00"
+ },
  "0x9fd81cafe93fa0c457d78ccfeb94cbefe08758f5": {
   "hits": [
    {
