@@ -5091,38 +5091,6 @@
    }
   ]
  },
- "0xe4a2d458db89f020e745d23d326f835a8409dfb3": {
-  "hits": [
-   {
-    "avg_entry_mcap": 13056,
-    "first_buy_time": 1798800046,
-    "first_entry_mcap": 13056,
-    "found_at": "2027-01-01T17:21:45.668797+00:00",
-    "funder": "0xd1d8e218550dd6c9cf3469305910bbc2b276cf4e",
-    "funder_name": null,
-    "mint": "0xca52000000000000000000bd5af5af691ce67777",
-    "multiple": 5.58,
-    "n_trades": 2,
-    "origin": "flap_pve",
-    "pnl_usd": 149.14,
-    "qualified": true,
-    "realised_multiple": 5.58,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "\u8d22\u8fd0\u98de\u7f8a",
-    "tier": "5x+",
-    "total_multiple": 5.58,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 32.65,
-    "usd_out": 182.2,
-    "wallet": "0xe4a2d458db89f020e745d23d326f835a8409dfb3",
-    "wallet_tags": [
-     "fresh_wallet"
-    ]
-   }
-  ]
- },
  "0xe682af206e73a085c94037d616525902480bede6": {
   "hits": [
    {
