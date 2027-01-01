@@ -3444,15 +3444,39 @@
    "0x6e18d0df6f04d41c21f79d60f96717c615f4380a",
    "0x718f191be34bc1d30e52bf97e487083432a4146e",
    "0x69431b81956234522ddb246b302b874191cd8165",
-   "0x4963dc0cec2476e4e5c81c6902657db2e25d487f"
+   "0x4963dc0cec2476e4e5c81c6902657db2e25d487f",
+   "0xf84fae779dd148ecc6a0460c182e65915bdcfc5e",
+   "0x25f828f5a135d83838bbe6c46107cdea06766a08",
+   "0x8f9d2fdd43759a7a92b421f579ed3058a22da406",
+   "0x35ca25147b35f69a387f0b77ba060cab65f3a0bd",
+   "0x969a7299277338e9537c081c6e2a8b86bf098157",
+   "0xc303c2b490a964ee204e33c7a42b8ec3be0f1919",
+   "0xf8fce455ab9db2755aaaf81406a8a76396ca021f",
+   "0x5ec4a09265edf971865310e0746df0444e8bf3f2",
+   "0xc27b38431499c789fff5a396e9eeedeacd6cbfba",
+   "0x50deb60c508367870d4fe18b0c4597e9dcae30f8",
+   "0xbafefb2c1b6323a54343458b104c894474ebcddf",
+   "0xdf16dcfab16df2687a00a255aeb70483ef12b000",
+   "0x44d064ef5c70d1cb89b039c4a2ad83638640d21c",
+   "0x66989db2bc5138b48ab97bcb7bfe1f0f4ff79147",
+   "0xb918f1d4fd1be91e96b825f00af6a64bc50c6b1f",
+   "0x6a3e9c16b6bb06a7c22b465c5973080586e0ee8f",
+   "0x0c4f58913343184bbbc61afe15e3c63641b54cbb",
+   "0xe50fb7030679f2c90575664d3163f56ad631b744",
+   "0x41dfa343d550da8e62aab4bffeb2a38ec02582ae",
+   "0x9df77d58d882b83d185f12f70228283a8a609c60",
+   "0x9285ff3a10ca9251b479fac0e5eaf1e9dd2c5832",
+   "0x0e29379aa422647e7b5edc77a74c5adeb586d9ff",
+   "0x53fc6ed7482de3ffbf5629ff4fc02fddd241bcaa",
+   "0x957e0ef8f2f6d9b4577a7fd136e8d723515311e2"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 788
+   "zora": 812
   },
-  "near_sum": 4555,
-  "new_sum": 4558,
+  "near_sum": 4675,
+  "new_sum": 4678,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3465,7 +3489,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 76,
+  "samples": 78,
   "words": {
    "agenc": 13,
    "alive": 10,
@@ -3480,9 +3504,8 @@
    "first2027": 19,
    "fly": 10,
    "free": 39,
-   "games": 7,
    "grok": 13,
-   "grok5": 25,
+   "grok5": 26,
    "holders": 9,
    "institute": 9,
    "ken": 9,
@@ -3496,6 +3519,8 @@
    "opiumbird": 21,
    "peace": 14,
    "pirinolo": 10,
+   "poop": 8,
+   "poopcoin": 8,
    "racing": 33,
    "record": 12,
    "replicating": 15,
@@ -3504,7 +3529,6 @@
    "rig": 8,
    "self": 52,
    "srf": 10,
-   "studio": 7,
    "sydney": 10,
    "world": 13
   }
