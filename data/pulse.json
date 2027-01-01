@@ -11988,18 +11988,40 @@
    "4pv8FvETn6P3gj3uuYp8UEyKtPWj9sFtDCaXZQubheCz",
    "CEgJgPSZ3BR8ZbCRAkej7YZ6LE4gr9WDSzMA2pju38Jy",
    "9MDBrR5MWHLtNKPYtJebDRhLezKGhyVqYg6T8k64aqpK",
-   "4y4jhMYeA3ShFzDDF9A7hiVQKKnQgLrukWYZuXAqykAo"
+   "4y4jhMYeA3ShFzDDF9A7hiVQKKnQgLrukWYZuXAqykAo",
+   "B64d2BAUESMNC95nFkD3XRr1qqg2nuH3PXso5STg9neT",
+   "9Bihy8L17Zkp9D5yeyW81ZgkSRzcVGuWgarhkka3NHwG",
+   "9jppZ1VsP9HGhwFMUa2ohebwy2hudStydYhwZeYmTFD5",
+   "8dgAixkNdGZsSVFGD5We8RfcLBAuzf2Bp9PSEPViin68",
+   "6Z4k7juuie1StUU8ie9KpMQFX5KPg3zGhsMxjEWtBZBd",
+   "FdaH3fBwzdcmN7DELrhKY4G49qT1fDEvv6b42ytMpump",
+   "7r2VwXiue8GmJHbsDXQGJ9Qt5WJCxqNzzHrhQeJ878sZ",
+   "FfrNPrdMhZDZh9v2eUS5WA36SL5haqNANi4J3Ge3Q87V",
+   "6fBvtr4oYmKfgRQM5hNPDVEsnkjvUdUUm5isSUfWpump",
+   "7w95TotEKMicDQJnUrjz8HGfosssc9tEwc3rZyPhLFmt",
+   "3p4xFQJD8jQWcmEwJHkZkZxhGAKnbAKBpcwZ5urN8sHZ",
+   "HsZ4b8ArA5aFwmiyJLFnq4wNF4168uXdExSq7Y6RCrPD",
+   "7195ZSYSBjWD2z3nJtnK97JmZU9gn4yCLqg7hnJBZ555",
+   "PN17QfLWM42mVNGxg4zDwLJycM62hFSBA1YGHZg9Lbp",
+   "93uioxWNvKHKR4jij3F7MZBCNHAHhzTqFWDuuEmPpump",
+   "Fqx7R5WX3CxAK5nDAhHEzgvU5uLNoavxLn4HXGNNJd11",
+   "6y9mS7VrjttXXdQ6F22heqf1cVwxKhGgEizzQUbLwpZ1",
+   "9M7L76qaDaetx4jGCWz3FwDwFT5cp6ZKzK3Z6S6CC5MN",
+   "35pyFMoq5VECNoFxwbDXg1hJy1VMcJYnwUDgtvYgzztE",
+   "CPQr44euAxUSB6ymBgtvMCr7zLgKuwnjY5ZMACt9Q8Lq",
+   "AcMfQbEJXYwNvB8n8gGoJc3CBsAommXmLXsottA6pump",
+   "EfL1B3Sk3A6CyM33DSr8oxoVTRF9qhoaeui2sDCyrq3d"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 141,
-   "meteora_virtual_curve": 514,
-   "pump_mayhem": 91,
+   "Pump.fun": 143,
+   "meteora_virtual_curve": 532,
+   "pump_mayhem": 93,
    "ray_launchpad": 2
   },
-  "near_sum": 2398,
-  "new_sum": 2400,
+  "near_sum": 2518,
+  "new_sum": 2520,
   "runners": {
    "1msidMvpDAL9XohRroM6cYjSgxJgRQvdz1nRdpepump": {
     "launchpad": "Pump.fun",
@@ -12312,7 +12334,7 @@
     "symbol": "FOG"
    }
   },
-  "samples": 40,
+  "samples": 42,
   "words": {
    "ajax": 21,
    "alive": 8,
@@ -12350,7 +12372,7 @@
    "rip": 10,
    "sam": 21,
    "screener": 7,
-   "self": 36,
+   "self": 39,
    "sydney": 8,
    "until": 15,
    "year": 8

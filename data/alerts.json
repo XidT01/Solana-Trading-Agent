@@ -7581,5 +7581,56 @@
   "usd": 519,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2027-01-01T10:07:21+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [
+   "top 10 hold 31%",
+   "bundlers 27%"
+  ],
+  "grade": "A",
+  "mcap": 41907,
+  "reject": [],
+  "score": 80,
+  "symbol": "GG",
+  "token": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+  "type": "buy",
+  "usd": 345,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2027-01-01T10:08:51+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 4207,
+  "reject": [],
+  "score": null,
+  "symbol": "\u81ed\u8c46\u8150",
+  "token": "0xca52000000000000000000417ecd318d97d27777",
+  "type": "buy",
+  "usd": 106,
+  "wallet": "0xa61c172ef9bb6a747f3a131d915f15470fcb9daa",
+  "who": " (1 win, best 14.9x \u00b7 WR 40%)"
+ },
+ {
+  "at": "2027-01-01T10:12:01+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 2908,
+  "reject": [],
+  "score": null,
+  "symbol": "\u8e0f\u9a6c\u62cd\u7f8a\u5c41",
+  "token": "0xca52000000000000000000ee10f37dfb0a1f7777",
+  "type": "buy",
+  "usd": 106,
+  "wallet": "0xa61c172ef9bb6a747f3a131d915f15470fcb9daa",
+  "who": " (1 win, best 14.9x \u00b7 WR 40%)"
  }
 ]

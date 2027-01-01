@@ -3107,15 +3107,40 @@
    "0xfa30f7aa9f454d81f1e71a0b87ff4d897f3da87c",
    "0x95409fdf70210c9eba056697c8916fcd74a9bc98",
    "0x7aa6719b064aa56a9fb86701ef2025547a09b78a",
-   "0x9ac4ef15620bf4704b98c07e7657e5382433cc59"
+   "0x9ac4ef15620bf4704b98c07e7657e5382433cc59",
+   "0xb722578abe0dedf3910ca4e2a172e805f581b18b",
+   "0x7255da9c54d9208a53b6b3d1811c98bbb96c635c",
+   "0xf4d8f19eef3fee39ad74ef6aba99b6b7ea2263b1",
+   "0xd90f1b8e8b84fe61872e0242c6f6953f89bff10b",
+   "0xde0b7d6483edc26b8a22cf62a3469bfd0b78ec9c",
+   "0x23a14da1867c41e3c0ab1aee26d95936a6997b3d",
+   "0x1d8ea69274bf4908cafbe58968a4dc96baff95d4",
+   "0xb0381bf390b9c5db576d1fc9cca4f9a7f185597d",
+   "0xec84df000da44f12dbc4c17ed2f40d7144a5e526",
+   "0x84d37293f0f6d54253073676720d7ae7946d52cc",
+   "0x69740c67579060be806f702d1c7de2197db83ac8",
+   "0x858b1d21a40e903df667a1a83e8d48195c26d65f",
+   "0x614728f8b9560e3ec87022f75d018dfab9819624",
+   "0x691b007f8e89fb1f893120b167104a3398f35429",
+   "0xac87892661b5ed23e17a9728c79ca7a050c3ab6a",
+   "0x0ec78036022123ab3ed03cb634c235e5b872b13c",
+   "0xfbc77b55e7b24e98837244e1a99944f68bc06a3e",
+   "0xb7193be6a334230dc62aea20843e077340cc6c75",
+   "0x91732f46f2cbdf185022d38e81d2323933e7fda4",
+   "0x01c76d9a8e637cf4e25da326bedd6721d761c1f1",
+   "0x2ac1048181960c618f51fa8ba539af0d97090453",
+   "0xf965b65a2ebec9df975ded930936797b6aae4a57",
+   "0x60f5a6801c0414f22ffd1f8f6c60821acd49606d",
+   "0x58b4eed54d08dae844a75b3ddd71ce741579bb09",
+   "0xd0eb1a379037d43b017e1742448578f131b5f915"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 451
+   "zora": 476
   },
-  "near_sum": 2400,
-  "new_sum": 2400,
+  "near_sum": 2520,
+  "new_sum": 2520,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3128,7 +3153,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 40,
+  "samples": 42,
   "words": {
    "ajax": 5,
    "alive": 10,
@@ -3164,7 +3189,7 @@
    "rest": 14,
    "riddle": 9,
    "rip": 6,
-   "self": 10,
+   "self": 13,
    "studio": 7,
    "sydney": 10,
    "until": 6,
