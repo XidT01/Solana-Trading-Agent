@@ -9238,6 +9238,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "CD1eKABN3KgubdrxzcYPaaVzc4ERLk6nGZSnr3jB12tu": {
+  "hits": [
+   {
+    "avg_entry_mcap": 10489,
+    "first_buy_time": 1798495640,
+    "first_entry_mcap": 10489,
+    "found_at": "2026-12-28T22:42:47.045312+00:00",
+    "funder": "D8cJRpXaCWVK8c3doDq7Ymoz2XE4WyhFhbgNytWwqptA",
+    "funder_name": null,
+    "mint": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
+    "multiple": 10.47,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 612.73,
+    "qualified": true,
+    "realised_multiple": 10.47,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "YE",
+    "tier": "10x+",
+    "total_multiple": 10.47,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 64.78,
+    "usd_out": 678.34,
+    "wallet": "CD1eKABN3KgubdrxzcYPaaVzc4ERLk6nGZSnr3jB12tu",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "near_bot"
+  ],
+  "removed_at": "2027-01-01T23:08:24.237973+00:00"
+ },
  "CLn2DBfEfFWzp7ykQrSLWx8YEiwVTYL5JdWmuPEFqvJy": {
   "hits": [
    {
