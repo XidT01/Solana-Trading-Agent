@@ -2016,9 +2016,9 @@
     "still_holding_pct": 5.3,
     "symbol": "PELICAN",
     "tier": "5x+",
-    "total_multiple": 5.78,
+    "total_multiple": 5.65,
     "transferred_out": false,
-    "unrealised_usd": 247.65,
+    "unrealised_usd": 191.02,
     "usd_in": 461.42,
     "usd_out": 2417.37,
     "wallet": "3QcyZdzURBNoAkFZcpBUedrJpGJAuAQiwn6Y3wdS6CR5",
@@ -8174,6 +8174,39 @@
    }
   ]
  },
+ "7jhhNiZxg29UbzMA3B6zLaudrEitquZuAin8P5stRKHP": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8743,
+    "first_buy_time": 1798108669,
+    "first_entry_mcap": 8743,
+    "found_at": "2027-01-01T01:49:30.894155+00:00",
+    "funder": "GAUCLMSeXiVuMhDMg4PcLuCaZcV2WreeAAzbgiGHz7Nh",
+    "funder_name": null,
+    "mint": "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq",
+    "multiple": 12.67,
+    "n_trades": 10,
+    "origin": "stonkfun",
+    "pnl_usd": 1543.18,
+    "qualified": true,
+    "realised_multiple": 12.67,
+    "source": "gmgn",
+    "still_holding_pct": 19.6,
+    "symbol": "PELICAN",
+    "tier": "10x+",
+    "total_multiple": 17.13,
+    "transferred_out": false,
+    "unrealised_usd": 581.52,
+    "usd_in": 130.52,
+    "usd_out": 1653.78,
+    "wallet": "7jhhNiZxg29UbzMA3B6zLaudrEitquZuAin8P5stRKHP",
+    "wallet_tags": [
+     "fomo",
+     "padre"
+    ]
+   }
+  ]
+ },
  "7k7VpvzMpDmJvRBvyBqonPpf6AANx8fXzy4NckrVowiN": {
   "hits": [
    {
@@ -11919,6 +11952,36 @@
    }
   ]
  },
+ "AVCDrFWiwMjF4iVQQp8PyZXY6RaRyD4gh8hjdMLmsWnC": {
+  "hits": [
+   {
+    "avg_entry_mcap": 28042,
+    "first_buy_time": 1798295433,
+    "first_entry_mcap": 28042,
+    "found_at": "2027-01-01T01:49:30.894155+00:00",
+    "funder": "AfCy9ez2Y5znpaEjiDkVYXy6kbiTh6yuU4gD1sHGzy3d",
+    "funder_name": null,
+    "mint": "AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq",
+    "multiple": 6.74,
+    "n_trades": 6,
+    "origin": "stonkfun",
+    "pnl_usd": 1356.65,
+    "qualified": true,
+    "realised_multiple": 6.74,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "PELICAN",
+    "tier": "5x+",
+    "total_multiple": 6.74,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 236.47,
+    "usd_out": 1593.16,
+    "wallet": "AVCDrFWiwMjF4iVQQp8PyZXY6RaRyD4gh8hjdMLmsWnC",
+    "wallet_tags": []
+   }
+  ]
+ },
  "AXNQ5bXpskCXfS1F3YHQ9Dfbr1Hww5J6VLiUwcNi8kRS": {
   "hits": [
    {
@@ -12002,7 +12065,6 @@
     "usd_out": 1166.91,
     "wallet": "AYSkeM91xsFExZCx8bxwSFsjDx5QX8De1TzMciZTESb7",
     "wallet_tags": [
-     "fresh_wallet",
      "padre"
     ]
    }
