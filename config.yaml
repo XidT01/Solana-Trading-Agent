@@ -129,6 +129,17 @@ gmgn:
     reject_insider_rate: 0.4       # "rat trader" (insider) share of volume: controlled charts
     reject_sell_tax: 0.15
     min_liquidity_to_mcap: 0.01    # coins at $100K+ with liquidity under 1% of market cap: the price can't be sold into
+  wallet_quality:                  # tracked wallets are dropped when their 30-day GMGN record shows any of these
+    inactive_max_swaps: 0          # 1. no trades at all in 30 days
+    bot_min_swaps: 2000            # 2. near-bot: this many swaps, or...
+    bot_min_coins: 500             #    ...this many coins in 30 days
+    bot_keep_min_win_rate: 0.4     #    (kept if it still wins 40%+ and is in profit)
+    spray_min_coins: 30            # 3. losing sprayer: 30+ coins, win rate under 25%, and a 30-day loss
+    spray_max_win_rate: 0.25
+    lottery_max_buy_usd: 25        # 4. lottery ticket: its only win was a buy under $25
+    rug_keep_min_win_rate: 0.3     # 5. rug-only: its only win is on a coin since flagged unsafe (kept if 30%+ WR and in profit)
+    max_30d_loss_usd: 5000         # 6. lost more than this in realised trades over 30 days
+    # Wallets that won on 2+ coins are only removed by rules 1 and 2.
   alerts:                          # live Telegram alerts when a tracked wallet buys
     enabled: true
     max_wallets_per_chain: 25      # best tracked wallets watched, polled every ~5 minutes

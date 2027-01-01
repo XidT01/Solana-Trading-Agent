@@ -231,7 +231,8 @@ def test_bots_are_dropped_and_never_alerted(cfg, data):
     a.run_cycle(True)
     assert set(read_json(data / "solana" / "wallets.json", {})) == {"HUMAN"}
     tok = read_json(data / "solana" / "tokens.json", {})["MINT1pump"]
-    assert [h["wallet"] for h in tok["wallets"]] == ["HUMAN"] and tok["bots_removed"] == 1
+    assert [h["wallet"] for h in tok["wallets"]] == ["HUMAN"] and tok["wallets_removed"] == 1
+    assert read_json(data / "solana" / "removed_wallets.json", {})["BOT"]["reasons"][0] == "bot"
     assert read_json(data / "solana" / "wallet_profiles.json", {})["BOT"]["bot_tagged"]
     assert a.watched("solana") == ["HUMAN"]
     # a recheck doesn't bring the bot back
@@ -242,3 +243,47 @@ def test_bots_are_dropped_and_never_alerted(cfg, data):
 def test_unprofiled_wallets_are_not_watched(cfg, data):
     write_json(data / "solana" / "wallets.json", {"NEW": {"hits": [{"multiple": 9, "found_at": NOW.isoformat()}]}})
     assert an.Analyzer(cfg, FakeGmgn(), NOW).watched("solana") == []
+
+
+def prof(**kw):
+    p = {"source": "gmgn", "swaps": 300, "coins_traded": 80, "win_rate": 0.35, "realised_pnl_usd": 900, "bot": False}
+    p.update(kw)
+    return p
+
+
+def test_quality_rules(cfg):
+    hit = {"mint": "M1", "usd_in": 120, "first_buy_time": NOW.timestamp() - 40 * 86400}
+    two = [hit, {**hit, "mint": "M2"}]
+    why = lambda hits, p, tokens={}: an.quality_reasons(hits, p, tokens, cfg, NOW)
+    assert why([hit], prof()) == []
+    assert why([hit], prof(swaps=0, coins_traded=0)) == ["inactive_30d"]
+    # GMGN stats can lag: a wallet that won with us this month isn't called inactive
+    assert why([{**hit, "first_buy_time": NOW.timestamp() - 86400}], prof(swaps=0)) == []
+    assert why([hit], prof(swaps=4000, coins_traded=900, win_rate=0.3)) == ["near_bot"]
+    assert why([hit], prof(swaps=4000, coins_traded=900, win_rate=0.48, realised_pnl_usd=11000)) == []  # profitable
+    assert why([hit], prof(coins_traded=155, win_rate=0.11, realised_pnl_usd=-1896)) == ["losing_sprayer"]
+    assert why([{**hit, "usd_in": 18}], prof()) == ["lottery_ticket"]
+    assert why([hit], prof(win_rate=0.28, realised_pnl_usd=-50), {"M1": {"reject": ["insider_traded_55%"]}}) == ["rug_only"]
+    assert why([hit], prof(realised_pnl_usd=200), {"M1": {"reject": ["bundled"]}}) == []  # 35% WR and in profit
+    assert why([hit], prof(realised_pnl_usd=-8490)) == ["big_30d_loser"]
+    # repeat winners are only removed for inactivity or bot-like trading
+    assert why(two, prof(coins_traded=155, win_rate=0.11, realised_pnl_usd=-9000)) == []
+    assert why(two, prof(swaps=4000, win_rate=0.2)) == ["near_bot"]
+
+
+def test_removed_wallet_comes_back_on_a_new_win(cfg, data):
+    cfg["gmgn"]["chains"] = ["solana"]
+    stats = {"LUCKY": {"buy": 300, "sell": 250, "realized_profit": -2000, "pnl_stat": {"token_num": 150, "winrate": 0.1}}}
+    gm = FakeGmgn([coin_row()], [trader("LUCKY", cost=100, sold=900)], stats=stats)
+    an.Analyzer(cfg, gm, NOW, dry_run=True).run_cycle(True)
+    assert read_json(data / "solana" / "wallets.json", {}) == {}
+    assert read_json(data / "solana" / "removed_wallets.json", {})["LUCKY"]["reasons"] == ["losing_sprayer"]
+    # the 6h recheck of the same coin doesn't bring it back...
+    an.Analyzer(cfg, gm, NOW + timedelta(hours=7), dry_run=True).run_cycle(True)
+    assert read_json(data / "solana" / "wallets.json", {}) == {}
+    # ...but a win on a new coin does, with the old hit: a repeat winner is exempt from the sprayer rule
+    gm.rows = [coin_row("MINT2pump", symbol="TWO")]
+    an.Analyzer(cfg, gm, NOW + timedelta(hours=8), dry_run=True).run_cycle(True)
+    back = read_json(data / "solana" / "wallets.json", {})["LUCKY"]["hits"]
+    assert {h["mint"] for h in back} == {"MINT1pump", "MINT2pump"}
+    assert "LUCKY" not in read_json(data / "solana" / "removed_wallets.json", {})

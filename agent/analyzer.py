@@ -25,7 +25,7 @@ from datetime import datetime, timedelta, timezone
 from .common import DATA, load_config, log, read_json, setup_logging, utcnow, write_json
 from .digest import CHAINS as CHAIN_META, coin_link, esc, money, send, short, wallet_link
 from .gmgn import CHAIN_IDS, Gmgn, PlanError
-from .report import data_dir
+from .report import data_dir, sol_usd_hint
 
 CHAINS = ("solana", "bsc", "base", "robinhood")
 STATE = DATA / "analyzer_state.json"
@@ -275,6 +275,36 @@ def profile_from_stats(stats: dict, now: datetime, bot_tags=("sandwich_bot", "wa
     }
 
 
+def quality_reasons(hits: list[dict], prof: dict, tokens: dict, cfg: dict, now: datetime) -> list[str]:
+    """Why a tracked wallet should be dropped (empty = keep). Needs its 30-day GMGN profile."""
+    q = cfg["gmgn"]["wallet_quality"]
+    if prof.get("source") != "gmgn":
+        return []
+    swaps, coins = prof.get("swaps") or 0, prof.get("coins_traded") or 0
+    wr, pnl = prof.get("win_rate") or 0, prof.get("realised_pnl_usd") or 0
+    reasons = []
+    if prof.get("bot"):
+        reasons.append("bot")
+    recent = any((h.get("first_buy_time") or 0) > now.timestamp() - 30 * 86400 for h in hits)
+    if swaps <= q["inactive_max_swaps"] and not recent:  # (GMGN's stats can lag for wallets trading right now)
+        reasons.append("inactive_30d")
+    if (swaps >= q["bot_min_swaps"] or coins >= q["bot_min_coins"]) and not (wr >= q["bot_keep_min_win_rate"] and pnl > 0):
+        reasons.append("near_bot")
+    if len({h["mint"] for h in hits}) < 2:  # repeat winners are only dropped for the two rules above
+        if coins >= q["spray_min_coins"] and wr < q["spray_max_win_rate"] and pnl < 0:
+            reasons.append("losing_sprayer")
+        biggest = max((h.get("usd_in") if h.get("usd_in") is not None else (h.get("sol_in") or 0) * sol_usd_hint())
+                      for h in hits)
+        if biggest < q["lottery_max_buy_usd"]:
+            reasons.append("lottery_ticket")
+        if all((tokens.get(h["mint"]) or {}).get("reject") for h in hits) \
+                and not (wr >= q["rug_keep_min_win_rate"] and pnl > 0):
+            reasons.append("rug_only")
+        if pnl < -q["max_30d_loss_usd"]:
+            reasons.append("big_30d_loser")
+    return reasons
+
+
 # ---------------------------------------------------------------------------------------------- pulse
 def words_of(rows: list[dict]) -> Counter:
     c = Counter()
@@ -421,6 +451,8 @@ class Analyzer:
         tokens = self.load(chain, "tokens.json", {})
         wallets = self.load(chain, "wallets.json", {})
         known_bots = {a for a, p in self.load(chain, "wallet_profiles.json", {}).items() if p.get("bot")}
+        removed = self.load(chain, "removed_wallets.json", {})
+        restored = 0
         queue = sorted((t for t in tokens.values() if self.due(t)),
                        key=lambda t: (t.get("verdict") != "queued", -(t.get("peak_mcap_usd") or 0)))
         for t in queue[: self.g["max_coins_per_cycle"]]:
@@ -461,6 +493,19 @@ class Analyzer:
                 h["found_at"] = prev["found_at"] if prev else now.isoformat()
                 merged.append(h)
             merged += [h for h in old.values() if h["wallet"] not in known_bots]  # earlier winners stay
+            # A wallet removed by the quality rules: its old win stays removed, but a win on a new coin brings it
+            # back with its earlier hits, as a repeat winner (then judged again at the next quality check).
+            keep = []
+            for h in merged:
+                gone = removed.get(h["wallet"])
+                if gone and any(x["mint"] == h["mint"] for x in gone["hits"]):
+                    continue
+                if gone:
+                    wallets[h["wallet"]] = {"hits": gone["hits"]}
+                    del removed[h["wallet"]]
+                    restored += 1
+                keep.append(h)
+            merged = keep
             merged.sort(key=lambda h: -h["multiple"])
             new = [h for h in merged if h["found_at"] == now.isoformat()]
             t.update(verdict="analyzed", reasons=[], wallets=merged)
@@ -475,6 +520,9 @@ class Analyzer:
                      f" skipped {dict(why.most_common(4))}" if traders else "")
         self.save(chain, "tokens.json", tokens)
         self.save(chain, "wallets.json", wallets)
+        if restored:
+            self.save(chain, "removed_wallets.json", removed)
+            log.info("%s: %d removed wallet(s) won again and are back", chain, restored)
 
     # -- 3. wallet profiles (win rate)
     def refresh_profiles(self, chain: str) -> int:
@@ -497,23 +545,34 @@ class Analyzer:
                     bots.add(a)
         if done:
             self.save(chain, "wallet_profiles.json", profiles)
-        if bots:
-            self.drop_wallets(chain, bots)
+        self.apply_quality(chain)
         return done
 
-    def drop_wallets(self, chain: str, bots: set[str]) -> None:
-        """A bot's lucky trades are not a smart wallet: remove it from the tracker and from its coins."""
+    def apply_quality(self, chain: str) -> dict[str, list[str]]:
+        """Drops tracked wallets whose 30-day record fails the quality rules (no API calls).
+        They move to removed_wallets.json with the reasons and their hits, so nothing is lost."""
         wallets = self.load(chain, "wallets.json", {})
-        for a in bots:
-            wallets.pop(a, None)
+        profiles = self.load(chain, "wallet_profiles.json", {})
         tokens = self.load(chain, "tokens.json", {})
+        drop = {}
+        for a, w in wallets.items():
+            why = quality_reasons(w["hits"], profiles.get(a) or {}, tokens, self.cfg, self.now)
+            if why:
+                drop[a] = why
+        if not drop:
+            return {}
+        removed = self.load(chain, "removed_wallets.json", {})
+        for a, why in drop.items():
+            removed[a] = {"reasons": why, "removed_at": self.now.isoformat(), "hits": wallets.pop(a)["hits"]}
         for t in tokens.values():
-            if any(h["wallet"] in bots for h in t.get("wallets") or []):
-                t["wallets"] = [h for h in t["wallets"] if h["wallet"] not in bots]
-                t["bots_removed"] = (t.get("bots_removed") or 0) + 1
+            if any(h["wallet"] in drop for h in t.get("wallets") or []):
+                t["wallets_removed"] = (t.get("wallets_removed") or 0) + sum(h["wallet"] in drop for h in t["wallets"])
+                t["wallets"] = [h for h in t["wallets"] if h["wallet"] not in drop]
         self.save(chain, "wallets.json", wallets)
         self.save(chain, "tokens.json", tokens)
-        log.info("%s: removed %d bot wallet(s) from the tracker", chain, len(bots))
+        self.save(chain, "removed_wallets.json", removed)
+        log.info("%s: removed %d wallet(s): %s", chain, len(drop), dict(Counter(r for v in drop.values() for r in v)))
+        return drop
 
     # -- 4. live buy alerts
     def watched(self, chain: str) -> list[str]:
