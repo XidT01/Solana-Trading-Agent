@@ -3288,15 +3288,29 @@
    "0x5a1c6d975d16a98425290cc76c0f97bb253add95",
    "0x9e95eb74f34fa2f7f434e8b00dd2fabd57172626",
    "0x1e616092c7a7149e8e1805698f0a18e53376f70c",
-   "0xaaf5be43bd9ab672b7413981dc19e4c422730335"
+   "0xaaf5be43bd9ab672b7413981dc19e4c422730335",
+   "0x1ad51fffd2aea2f37a257db4885a9a15ade44050",
+   "0x42499b98baeb20096fce74198c00bf724d59ed95",
+   "0xdad0b54b17e374834e56c549b1cd4a8fd92d1245",
+   "0x759e9430adc9fd4cc66431c4c4c428a93edf7d73",
+   "0x25d61395fcccaf9e624dcc0fdc5c676d474ba906",
+   "0xba3a4ff91052d4c568f716983e9d2061d3b7b571",
+   "0xc8d3b62d08e821ed22e91cf05a3083b655acbbbf",
+   "0x46748b989a64e2801fec609bad801f1015bd5dba",
+   "0xf24c8612307daee79cfe087b0f1cc51da9fb1013",
+   "0x8c06ad9823e50b40102167d1fbf73368e762865f",
+   "0xc4bf0754e903602501eeffe8fa934ea5776be0b8",
+   "0x598cbb52080e7b11590df15935f883cfd5910a92",
+   "0xb7fca104db5119846ff6f016e68578a2bd9f6da7",
+   "0x3a2393a2814b1dc7d56c35c2cf8604e069eeae95"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 632
+   "zora": 646
   },
-  "near_sum": 3059,
-  "new_sum": 3060,
+  "near_sum": 3179,
+  "new_sum": 3180,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3309,7 +3323,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 51,
+  "samples": 53,
   "words": {
    "agenc": 8,
    "alive": 10,
@@ -3318,7 +3332,7 @@
    "clav": 9,
    "curse": 39,
    "dex": 20,
-   "diablo": 15,
+   "diablo": 16,
    "ekko": 11,
    "first": 21,
    "first2027": 19,
@@ -3326,7 +3340,7 @@
    "free": 39,
    "games": 7,
    "grok": 13,
-   "grok5": 15,
+   "grok5": 16,
    "holders": 9,
    "institute": 9,
    "ken": 9,
@@ -3345,11 +3359,11 @@
    "replicating": 10,
    "rest": 14,
    "riddle": 9,
+   "rig": 8,
    "self": 46,
    "srf": 10,
    "studio": 7,
    "sydney": 10,
-   "this": 7,
    "world": 12
   }
  }

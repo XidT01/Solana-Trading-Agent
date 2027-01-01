@@ -262,34 +262,6 @@
    }
   ]
  },
- "0x9c389fb3ca7c3c39d92a566410b976ccf58120c7": {
-  "hits": [
-   {
-    "avg_entry_mcap": 7533,
-    "first_buy_sig": "0xbcd68d715c0151ace035cd0aa492033ab2f20c2908d7302670bb6240f6939276",
-    "first_buy_time": 1795105854,
-    "first_entry_mcap": 7533,
-    "found_at": "2026-11-19T16:40:34.554495+00:00",
-    "hold_fraction_at_target": 0.0,
-    "mint": "0x5c275f84ae7b58f75e68709f60241bbac4a1ad52",
-    "multiple": 9.39,
-    "n_trades": 5,
-    "origin": "pons",
-    "pnl_usd": 2397.84,
-    "qualified": true,
-    "realised_multiple": 9.39,
-    "still_holding_pct": 0.0,
-    "symbol": "CATMARIO",
-    "tier": "5x+",
-    "total_multiple": 9.39,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 285.67,
-    "usd_out": 2683.51,
-    "wallet": "0x9c389fb3ca7c3c39d92a566410b976ccf58120c7"
-   }
-  ]
- },
  "0xbc5425d3e37df9f3bd7fc17ecf7fba7209b7f864": {
   "hits": [
    {
