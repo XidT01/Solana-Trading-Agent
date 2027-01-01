@@ -1603,8 +1603,8 @@
    "flap": 52,
    "fourmeme": 11
   },
-  "near_sum": 780,
-  "new_sum": 780,
+  "near_sum": 900,
+  "new_sum": 900,
   "runners": {
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
@@ -1625,6 +1625,11 @@
     "launchpad": "flap",
     "peak": 434607,
     "symbol": "\u7267\u7f8a\u4eba"
+   },
+   "0x5d2bcabcdcd31eecfab62b9f833396198c557777": {
+    "launchpad": "flap",
+    "peak": 315824,
+    "symbol": "\u8774\u8776\u738b"
    },
    "0x5dfd63503ebef541096715b9f0fa6021f8877777": {
     "launchpad": "flap",
@@ -1655,6 +1660,11 @@
     "launchpad": "flap_pool_launch",
     "peak": 416702,
     "symbol": "FOX"
+   },
+   "0xc79d89f4f80bac98e38c1aab1c917edb54777777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 1269255,
+    "symbol": "\u5e01\u5b89\u5341\u5e74"
    },
    "0xca520000000000000000001a268623715ae87777": {
     "launchpad": "flap_pve",
@@ -1706,6 +1716,11 @@
     "peak": 538696,
     "symbol": "\u5b89\u5c0f\u961f"
    },
+   "0xca52000000000000000000a128b15d9b05e97777": {
+    "launchpad": "flap_pve",
+    "peak": 101817,
+    "symbol": "\u6708\u7403\u94fe"
+   },
    "0xca52000000000000000000bafe9db1391e357777": {
     "launchpad": "flap_pve",
     "peak": 191168,
@@ -1752,7 +1767,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 13,
+  "samples": 15,
   "words": {
    "aid": 1,
    "audacity": 2,

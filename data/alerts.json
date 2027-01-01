@@ -7341,5 +7341,53 @@
   "usd": 122,
   "wallet": "0xa61c172ef9bb6a747f3a131d915f15470fcb9daa",
   "who": " (1 win, best 14.9x \u00b7 WR 40%)"
+ },
+ {
+  "at": "2027-01-01T03:07:55+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 9111,
+  "reject": [],
+  "score": null,
+  "symbol": "DIABLO",
+  "token": "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump",
+  "type": "buy",
+  "usd": 194,
+  "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
+  "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2027-01-01T03:15:43+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 3651,
+  "reject": [],
+  "score": null,
+  "symbol": "\u611b",
+  "token": "0xca520000000000000000002b92c7c377429f7777",
+  "type": "buy",
+  "usd": 106,
+  "wallet": "0xa61c172ef9bb6a747f3a131d915f15470fcb9daa",
+  "who": " (1 win, best 14.9x \u00b7 WR 40%)"
+ },
+ {
+  "at": "2027-01-01T03:33:28+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 6308,
+  "reject": [],
+  "score": null,
+  "symbol": "\u66b4\u5bcc\u5c0f\u7f8a",
+  "token": "0xca52000000000000000000e74d52237615e77777",
+  "type": "buy",
+  "usd": 106,
+  "wallet": "0xa61c172ef9bb6a747f3a131d915f15470fcb9daa",
+  "who": " (1 win, best 14.9x \u00b7 WR 40%)"
  }
 ]

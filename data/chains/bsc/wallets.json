@@ -4632,9 +4632,7 @@
     "usd_in": 44.77,
     "usd_out": 363.34,
     "wallet": "0x751c785b9903a45672095f663b863085b7db7d38",
-    "wallet_tags": [
-     "fresh_wallet"
-    ]
+    "wallet_tags": []
    }
   ]
  },
@@ -5486,9 +5484,9 @@
     "still_holding_pct": 50.0,
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf",
     "tier": "5x+",
-    "total_multiple": 16.83,
+    "total_multiple": 13.52,
     "transferred_out": false,
-    "unrealised_usd": 436.49,
+    "unrealised_usd": 287.75,
     "usd_in": 44.93,
     "usd_out": 319.67,
     "wallet": "0x8afa2d38294201d58ebc5f3edd2b09d290e0d17e",
@@ -10231,21 +10229,21 @@
     "funder": "0x663bf1878efdb031c47707c7300d9e52f065607d",
     "funder_name": null,
     "mint": "0xf95dc0892aa93254d4d2613f3814480184417777",
-    "multiple": 5.05,
-    "n_trades": 2,
+    "multiple": 11.24,
+    "n_trades": 3,
     "origin": "flap_pool_launch",
-    "pnl_usd": 196.51,
+    "pnl_usd": 454.39,
     "qualified": true,
-    "realised_multiple": 5.05,
+    "realised_multiple": 11.24,
     "source": "gmgn",
-    "still_holding_pct": 50.0,
+    "still_holding_pct": 25.0,
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf",
-    "tier": "5x+",
-    "total_multiple": 16.41,
+    "tier": "10x+",
+    "total_multiple": 14.99,
     "transferred_out": false,
-    "unrealised_usd": 511.21,
+    "unrealised_usd": 168.51,
     "usd_in": 44.99,
-    "usd_out": 227.16,
+    "usd_out": 505.75,
     "wallet": "0xf76d341aa361de2da43186448006f2f9ff76b7f4",
     "wallet_tags": []
    }
