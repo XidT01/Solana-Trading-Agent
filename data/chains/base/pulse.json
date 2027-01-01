@@ -2811,15 +2811,34 @@
    "0x880231490431f271f6af3ccc131274687199dc72",
    "0x9988eed9d7582cddcf8a1f427a5537d4d44aa622",
    "0xda67d0cc7c3f6f7e27679a56636d86c6f2f13a8a",
-   "0xc939e4d20e41ae7cf310650b8b69d71f08c959ce"
+   "0xc939e4d20e41ae7cf310650b8b69d71f08c959ce",
+   "0xc7277477ff2a7e0ba7ba2cea7f65d69dc302b085",
+   "0xd208adfeb0d9cf737f9a0adf2e00e0614ce21723",
+   "0xa73e8986a9f712004362793327e8ac46e8afb6eb",
+   "0xfeeb2c20732b55203747afcab31aa8b2ca414904",
+   "0xf5cb0428224fca2d879e6bda0982e8d78e6a9d4c",
+   "0x533499eb0e6b8c61b3f33669d1f25715d64557fa",
+   "0xfbff238aa01b6f7bb194702456b7dd5dd4b40896",
+   "0x88b9d9423069dc0a299ce86cdb3c6c3b272a2a11",
+   "0x98d4880e305c60ec5ddd64e6817784a78dd25f1d",
+   "0xaf3bae57a297d4b6ee1dd0143f22fa0c6f2c9be4",
+   "0x0b8576a1f3ee4d4ee3fad5d76174f274faae8147",
+   "0x0f24dbcd1439017f6628fea2f98ee243b2be3230",
+   "0x53e191f2e214334407e1447e0dc902fa3718af29",
+   "0x5cea312be2e8ff6e63f05636547e9d796cb24a28",
+   "0xe8f20d3d29e6257a9dbfe2f84b9e17e48c8466d4",
+   "0xee509a3e546bba7986d3e1c4128b13eaafd7a5e3",
+   "0x26898f2de262751063be7692c64c10d73681d43e",
+   "0xe2dcf6ae933c737dedfe02e7c6f74d10324eddef",
+   "0xe9ebd884ba18fa33b519a4734150f636377b4ec9"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 155
+   "zora": 174
   },
-  "near_sum": 540,
-  "new_sum": 540,
+  "near_sum": 660,
+  "new_sum": 660,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2832,7 +2851,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 9,
+  "samples": 11,
   "words": {
    "airdrop": 4,
    "ajax": 5,
@@ -2841,20 +2860,19 @@
    "bcat": 3,
    "before": 5,
    "cat": 6,
-   "cocaine": 2,
-   "contextkit": 2,
+   "curse": 11,
    "day": 4,
    "dayone": 3,
    "disease": 3,
-   "elephant": 2,
-   "first": 2,
-   "flying": 2,
+   "free": 11,
    "grok": 3,
+   "holders": 8,
    "improving": 4,
    "institute": 9,
    "ken": 9,
    "kencoin": 9,
    "last": 4,
+   "lifted": 11,
    "live": 8,
    "ludlow": 9,
    "neko": 3,
@@ -2864,6 +2882,7 @@
    "pumpnite": 5,
    "racing": 33,
    "rcat": 3,
+   "record": 8,
    "recursive": 3,
    "resolution": 4,
    "rip": 6,
@@ -2872,8 +2891,8 @@
    "sat": 3,
    "self": 7,
    "std": 3,
-   "transmitting": 3,
-   "until": 6
+   "until": 6,
+   "world": 8
   }
  }
 }

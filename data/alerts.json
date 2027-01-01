@@ -7229,5 +7229,21 @@
   "usd": 261,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2027-01-01T02:34:31.075865+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 16%",
+   "X account reused by 62 coins",
+   "X account launched 5774 coins"
+  ],
+  "grade": "A",
+  "mcap": 52952,
+  "score": 88,
+  "smart": 6,
+  "symbol": "MOONCOIN",
+  "token": "0xca52000000000000000000daad25e5864a497777",
+  "type": "scorecard"
  }
 ]
