@@ -3421,15 +3421,38 @@
    "0xc9bba5209d4bfa2a9902d6c37cc7be0b3d4b63ec",
    "0x6a302a8c07fa521848d98a127568dbdf968375d0",
    "0xd62d4a72d608c7049554350af6b7aee0a640c761",
-   "0xc22e8333242ec74d56b3e52f9e2909c36b4b6e70"
+   "0xc22e8333242ec74d56b3e52f9e2909c36b4b6e70",
+   "0x1de91a71c837eed426ce1dfaa3947cf7fb2be22d",
+   "0x2fd5f45ebddff35338590540da82b09b5178f2dc",
+   "0x4c77c80fcd540447d316b2be59eaf744a5c1813d",
+   "0x0d1e3532630fbf14e3f841660fe1edb57e69888a",
+   "0x5f7f813941d7a0218dbd7b0ec7e503c56cc6dd65",
+   "0x977b54c1b0d70c1e306033400b94b11044a149c2",
+   "0xd2ee395c24995c406cd34af8434303f60b4d1e4f",
+   "0x595ad22ee9de0790ba7652a5f1d8c1d0640ac589",
+   "0xea6af7a13ebd1f53019ee615c601300080de9901",
+   "0xe5643217dfc860435a963d0113ac48a2b02606ec",
+   "0x208f7400699c7ad1a1a5236f5d97de8ceef2a367",
+   "0x8a16a3cdbb6c63f42b5363616bc8bb0d68f61475",
+   "0x8d9d556af48fa62451e5a4cbe1764a92b4d44958",
+   "0xead1f94b3eb2e332ea01d272da6ffb5597eacd3c",
+   "0x2e618b1d455d02531548f2671be57a39b377b1eb",
+   "0xd96577c4758b6d593f7afe34565ef072f52d4ae9",
+   "0xb38312d754c609a12bdc3d61e524b2300054f4e3",
+   "0xf7f5bc985ecfe1add9684a06c50e7354948bcea2",
+   "0x4d7dba045a7674111ee4fe4b68c2ded40b018828",
+   "0x6e18d0df6f04d41c21f79d60f96717c615f4380a",
+   "0x718f191be34bc1d30e52bf97e487083432a4146e",
+   "0x69431b81956234522ddb246b302b874191cd8165",
+   "0x4963dc0cec2476e4e5c81c6902657db2e25d487f"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 765
+   "zora": 788
   },
-  "near_sum": 4435,
-  "new_sum": 4438,
+  "near_sum": 4555,
+  "new_sum": 4558,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3442,7 +3465,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 74,
+  "samples": 76,
   "words": {
    "agenc": 13,
    "alive": 10,
