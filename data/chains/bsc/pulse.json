@@ -1598,16 +1598,17 @@
    "0xf0ace9fc82ee1c6d792af01d064c0ee0dfc27777",
    "0x1744548e6fd3c2d44999dc34bb55bedd31bc7777",
    "0x694586c2599285ba42cd141fe654493113e27777",
-   "0xf8a40ef58141b7954e96f24c59db3aa3d9447777"
+   "0xf8a40ef58141b7954e96f24c59db3aa3d9447777",
+   "0x341bded82c4920e404ef83a159ccb77723137777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 55,
+   "flap": 56,
    "fourmeme": 11
   },
-  "near_sum": 2159,
-  "new_sum": 2160,
+  "near_sum": 2279,
+  "new_sum": 2280,
   "runners": {
    "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
     "launchpad": "flap",
@@ -1716,7 +1717,7 @@
    },
    "0xca520000000000000000005d9f4c8f525aaa7777": {
     "launchpad": "flap_pve",
-    "peak": 322876,
+    "peak": 324617,
     "symbol": "Druk"
    },
    "0xca520000000000000000005e14e02907bd097777": {
@@ -1783,9 +1784,14 @@
     "launchpad": "flap",
     "peak": 581599,
     "symbol": "Ave\u4eba\u751f"
+   },
+   "0xf95dc0892aa93254d4d2613f3814480184417777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 192180,
+    "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 36,
+  "samples": 38,
   "words": {
    "aid": 1,
    "audacity": 2,
