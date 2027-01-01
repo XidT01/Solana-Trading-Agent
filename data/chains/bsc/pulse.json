@@ -1596,21 +1596,28 @@
    "0x38e270111daffd744f3d06940225923abdd57777",
    "0x99bda8b81504b82aa5903c6e8350eda6f7777777",
    "0xf0ace9fc82ee1c6d792af01d064c0ee0dfc27777",
-   "0x1744548e6fd3c2d44999dc34bb55bedd31bc7777"
+   "0x1744548e6fd3c2d44999dc34bb55bedd31bc7777",
+   "0x694586c2599285ba42cd141fe654493113e27777",
+   "0xf8a40ef58141b7954e96f24c59db3aa3d9447777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 53,
+   "flap": 55,
    "fourmeme": 11
   },
-  "near_sum": 1919,
-  "new_sum": 1920,
+  "near_sum": 2039,
+  "new_sum": 2040,
   "runners": {
    "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
     "launchpad": "flap",
     "peak": 398486,
     "symbol": "POPCZ"
+   },
+   "0x1d10bdc0cc93e3f1b548c38ff17cfcea764d7777": {
+    "launchpad": "flap",
+    "peak": 161274,
+    "symbol": "\u5e01\u5b89\u751f\u6d3b"
    },
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
@@ -1778,7 +1785,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 32,
+  "samples": 34,
   "words": {
    "aid": 1,
    "audacity": 2,
@@ -1793,7 +1800,7 @@
    "druk": 4,
    "flap": 2,
    "fox": 2,
-   "gmc": 2,
+   "gmc": 3,
    "goat": 1,
    "hold": 1,
    "mao": 1,
