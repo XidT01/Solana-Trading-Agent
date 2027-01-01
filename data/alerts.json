@@ -7519,5 +7519,51 @@
   "usd": 164,
   "wallet": "EXyRocWQQMWXrHFgeaH9pwAsUZQDvPz4m8qJFbmmJYiu",
   "who": " (1 win, best 27.4x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2027-01-01T06:06:18.799983+00:00",
+  "chain": "bsc",
+  "flags": [
+   "bundlers 21%"
+  ],
+  "grade": "A",
+  "mcap": 25799,
+  "score": 98,
+  "smart": 6,
+  "symbol": "SaturnCoin",
+  "token": "0xca52000000000000000000271706cb78232e7777",
+  "type": "scorecard"
+ },
+ {
+  "at": "2027-01-01T06:13:56+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 21859,
+  "reject": [],
+  "score": null,
+  "symbol": "\u5c4e\u6765\u8fd0\u8f6c",
+  "token": "0x65c9bb64b959a4b0ac720d0a40ba62d808dd7777",
+  "type": "buy",
+  "usd": 131,
+  "wallet": "0x5b46d7518584d4b8927c821025f790a69b614531",
+  "who": " (1 win, best 13.3x \u00b7 WR 34%)"
+ },
+ {
+  "at": "2027-01-01T06:13:56+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 303985,
+  "reject": [],
+  "score": null,
+  "symbol": "\u5c4e\u58f3\u90ce",
+  "token": "0x792a8226cfba102a5262fc4c5f31b1aa47fe7777",
+  "type": "buy",
+  "usd": 135,
+  "wallet": "0x5b46d7518584d4b8927c821025f790a69b614531",
+  "who": " (1 win, best 13.3x \u00b7 WR 34%)"
  }
 ]

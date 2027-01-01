@@ -2979,15 +2979,28 @@
    "0x01c2a62d61d181b75629ff83691cb318efd44929",
    "0xd46115845b3f9b1c0135db085e1b9400910297a6",
    "0x54033eee1786332ed3c0ab30b3ac60c68224c8f5",
-   "0x40ef2987faa07e299f340756c25330e1aade6784"
+   "0x40ef2987faa07e299f340756c25330e1aade6784",
+   "0x53bbe1a8911da87a94a56847fb543de26064d511",
+   "0xa2124d966af02cab1aeb9645e4b8829fd74b3c73",
+   "0x202efa82365d4e6b1332a970007e197b85ee4748",
+   "0xe23e250c61d5cf7267b85a80dd22277e3a2552b1",
+   "0x2a430dc8ac65952ce8097adc494cc636e1786f59",
+   "0x62452681fb232e3f7a84972736cb448b13ee6a4f",
+   "0x7358e76f3a59a6aabca05b1bcc97231b7f7a951a",
+   "0x7db7d31bcf7a5a48906781be6d482eed6cc4604e",
+   "0xd3d584ce52b023b984c7a520db4aae08ec72cc06",
+   "0xfb326188996d185b72ac40d04b0b68786bc67c91",
+   "0xd783dddb0a5ea0d3e45c9888aaf46543c230c147",
+   "0xb20747c6d556dc44e46d160bbf8cf4c53662ae99",
+   "0x5310aabe953e9385a476e0a272ae02693215ca53"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 323
+   "zora": 336
   },
-  "near_sum": 1440,
-  "new_sum": 1440,
+  "near_sum": 1560,
+  "new_sum": 1560,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3000,7 +3013,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 24,
+  "samples": 26,
   "words": {
    "airdrop": 4,
    "ajax": 5,
