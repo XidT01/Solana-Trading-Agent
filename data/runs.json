@@ -28769,5 +28769,19 @@
   "skipped": 0,
   "source": "gmgn",
   "wallets_found": 0
+ },
+ {
+  "analyzed": 0,
+  "api_calls": 13,
+  "at": "2027-01-01T18:06:45.974341+00:00",
+  "below_target_peak": 237,
+  "discovered": 300,
+  "integrity_rejected": 0,
+  "launchpad_rejected": 0,
+  "profiled": 10,
+  "safety_rejected": 0,
+  "skipped": 0,
+  "source": "gmgn",
+  "wallets_found": 0
  }
 ]

@@ -3373,15 +3373,18 @@
    "0x5a1c15e92f740d2da1f3855b1d2bc5489de11597",
    "0xf5a492a135932e18f20cb6fb925ba8b7121a82de",
    "0xd7666b92b6f95b434f9e0d7934964f19406a84f8",
-   "0x139ab04e8f25ba099956b2ec55389eb444097e7c"
+   "0x139ab04e8f25ba099956b2ec55389eb444097e7c",
+   "0x95d3a48ceea71da85512b47a08e18f0f83d6ccec",
+   "0x13a0bd1e74748785674abd442f3cbcf40285d621",
+   "0x011d838eb1d7e9f9c15533aef940e833c219eccd"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 717
+   "zora": 720
   },
-  "near_sum": 4016,
-  "new_sum": 4018,
+  "near_sum": 4076,
+  "new_sum": 4078,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3394,7 +3397,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 67,
+  "samples": 68,
   "words": {
    "agenc": 13,
    "alive": 10,
