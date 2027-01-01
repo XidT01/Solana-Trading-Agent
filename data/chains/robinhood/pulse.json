@@ -319,8 +319,8 @@
    "o1": 3,
    "pons": 2
   },
-  "near_sum": 3103,
-  "new_sum": 5640,
+  "near_sum": 3123,
+  "new_sum": 5700,
   "runners": {
    "0x82ab209c8bde1fdf6d4d825677e445d3da348915": {
     "launchpad": "pons_v3",
@@ -338,7 +338,7 @@
     "symbol": "PYTHIA"
    }
   },
-  "samples": 94,
+  "samples": 95,
   "words": {
    "bhutan": 1,
    "bstr": 1,
@@ -348,6 +348,55 @@
    "hollyhood": 1,
    "irkvia": 1,
    "lear": 1,
+   "lucky": 1,
+   "marscoin": 1,
+   "penny": 1,
+   "ponsify": 1,
+   "pythia": 2,
+   "strategy": 1,
+   "vietnamese": 1,
+   "vnd": 1
+  }
+ },
+ "2027-01-01": {
+  "graduated": [
+   "0xd4631624a57e15ae4fac8c2d01224cc2dbc49b62",
+   "0x31dd995efd50699d6081a0a738868584364f991d",
+   "0xa2f56346d6336bcb0fee7c9ac5fcd59773081c54",
+   "0xf8ac2ccc8418315995ee4ef8e22cc7bbfc867495",
+   "0x7d53ea2b6ccd5ef89e734f289f3d35fa8520cb01",
+   "0x34bec2566284f1a9e1c8b7b68438b6b1eb2fe9b1",
+   "0x0978cc17d923a8ed11336599ff34b2c93fae8b01"
+  ],
+  "hold_n": 0,
+  "hold_sum": 0.0,
+  "launchpads": {
+   "clanker": 3,
+   "o1": 2,
+   "pons": 2
+  },
+  "near_sum": 20,
+  "new_sum": 60,
+  "runners": {
+   "0x8accf7fc603585775b6703be1077ccdc8aa645a9": {
+    "launchpad": "pons_v2",
+    "peak": 185956,
+    "symbol": "HEYROBIN"
+   },
+   "0xa1d07be84428d97fe4ba1b1827f6916368f340de": {
+    "launchpad": "pons_v2",
+    "peak": 317051,
+    "symbol": "PYTHIA"
+   }
+  },
+  "samples": 1,
+  "words": {
+   "bhutan": 1,
+   "bstr": 1,
+   "dong": 1,
+   "heyrobin": 2,
+   "hollyhood": 1,
+   "irkvia": 1,
    "lucky": 1,
    "marscoin": 1,
    "penny": 1,

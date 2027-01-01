@@ -7319,34 +7319,6 @@
  "7L6y5Xr6AmeRzuVAkEv6VihvaosyJapr1bNF1AdVc11A": {
   "hits": [
    {
-    "avg_entry_mcap": 5673,
-    "first_buy_time": 1798672154,
-    "first_entry_mcap": 5673,
-    "found_at": "2026-12-30T23:53:54.952550+00:00",
-    "funder": "B6RQZ6zkT7kmBjUtPAzqbjYnY69CJUA2hA5quVDCCNTC",
-    "funder_name": null,
-    "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump",
-    "multiple": 8.95,
-    "n_trades": 3,
-    "origin": "Pump.fun",
-    "pnl_usd": 981.12,
-    "qualified": true,
-    "realised_multiple": 8.95,
-    "source": "gmgn",
-    "still_holding_pct": 49.0,
-    "symbol": "CRYPTOK",
-    "tier": "5x+",
-    "total_multiple": 12.85,
-    "transferred_out": false,
-    "unrealised_usd": 458.19,
-    "usd_in": 117.41,
-    "usd_out": 1050.52,
-    "wallet": "7L6y5Xr6AmeRzuVAkEv6VihvaosyJapr1bNF1AdVc11A",
-    "wallet_tags": [
-     "axiom"
-    ]
-   },
-   {
     "avg_entry_mcap": 11610,
     "first_buy_time": 1798685343,
     "first_entry_mcap": 11610,
@@ -7369,6 +7341,34 @@
     "unrealised_usd": 0.0,
     "usd_in": 180.29,
     "usd_out": 1018.26,
+    "wallet": "7L6y5Xr6AmeRzuVAkEv6VihvaosyJapr1bNF1AdVc11A",
+    "wallet_tags": [
+     "axiom"
+    ]
+   },
+   {
+    "avg_entry_mcap": 5673,
+    "first_buy_time": 1798672154,
+    "first_entry_mcap": 5673,
+    "found_at": "2026-12-30T23:53:54.952550+00:00",
+    "funder": "B6RQZ6zkT7kmBjUtPAzqbjYnY69CJUA2hA5quVDCCNTC",
+    "funder_name": null,
+    "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump",
+    "multiple": 8.95,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 981.12,
+    "qualified": true,
+    "realised_multiple": 8.95,
+    "source": "gmgn",
+    "still_holding_pct": 49.0,
+    "symbol": "CRYPTOK",
+    "tier": "5x+",
+    "total_multiple": 12.85,
+    "transferred_out": false,
+    "unrealised_usd": 458.19,
+    "usd_in": 117.41,
+    "usd_out": 1050.52,
     "wallet": "7L6y5Xr6AmeRzuVAkEv6VihvaosyJapr1bNF1AdVc11A",
     "wallet_tags": [
      "axiom"
