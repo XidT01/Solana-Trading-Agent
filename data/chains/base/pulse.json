@@ -2716,15 +2716,39 @@
    "0x935c36bbdb83dc6f46a789ce192b8ca8215f9a3b",
    "0xb1bcbe314231978ec825af9fa149461b664b35d8",
    "0x0a25a7b9ddddc073cca7d3dac0195798d2835c09",
-   "0xd563da6fbbecb7cf4abbc44f567467bc9363c1b6"
+   "0xd563da6fbbecb7cf4abbc44f567467bc9363c1b6",
+   "0xdcf6738f8a590717114f2ea2e655d9ebac1f8c21",
+   "0xa8f28c2085117f7f58c360c4776a61b06ffbc357",
+   "0x4f8b24c70dff5f188ff265e143138d87de8ad117",
+   "0x791dfa141a6794b74c107d7e210a7702671d1265",
+   "0xdb560103c6e6f8c0238c1448cf6f6340e17e973b",
+   "0x0040d1dc3c223b0fee67ff433d911d83b5938d44",
+   "0x05574e7ca3ec10c5a720fbbeedebacaf36821ced",
+   "0xcbbfc2a85e88998101a4d5767689f5a6536d5906",
+   "0x7e34438dbf5a001801631ba4f7b510ea1c9b984e",
+   "0x770954c0f1af650edc37ac917af85c641157312e",
+   "0xffeb5512db7a6729b9718a28317c3dab85e60975",
+   "0x902505903de7c3e167ed83690d6d1773b35a41b5",
+   "0x325c558206f9bee260d1b9a42bc81ef96031e9f2",
+   "0xa5f568c25a1983016c8a001d9a2a093213b559b9",
+   "0x99c4acd5356f216b1ea1ea94220f5b5dd00f9b6c",
+   "0x45cc9148e0ea51864f2d393ce90ecaefcac16e29",
+   "0xe77d61f87cd7da6f3627eb227ada05418f0d8f7f",
+   "0x57b32400254c90d862e5ff417ae63fc3bf3f0ac7",
+   "0xea0127b7cef69b18b7f30a94c692cab9f0b889ea",
+   "0x3f53046c64040f2f768b72ed39f1bbc1ca505b18",
+   "0x7fef5453bce8c3e774405ceb288bc537da1a74ac",
+   "0xedc495a83a6d94bd9498c6e416821357dc28cbc1",
+   "0xe4d86fa4c140d81a20720851568c0da6af9387cd",
+   "0x93fc3d02a6ba315451612befdf1a3b131619e104"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 60
+   "zora": 84
   },
-  "near_sum": 60,
-  "new_sum": 60,
+  "near_sum": 180,
+  "new_sum": 180,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -2737,7 +2761,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 1,
+  "samples": 3,
   "words": {
    "airdrop": 4,
    "ajax": 5,
@@ -2767,6 +2791,7 @@
    "orange": 2,
    "perc": 1,
    "pumpnite": 5,
+   "racing": 9,
    "rcat": 3,
    "recursive": 3,
    "resolution": 4,
@@ -2777,8 +2802,7 @@
    "std": 3,
    "transmitting": 3,
    "until": 6,
-   "useless": 2,
-   "venicegoat": 1
+   "useless": 2
   }
  }
 }
