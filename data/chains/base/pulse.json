@@ -3088,15 +3088,34 @@
    "0x05e91a4b7c1c4321bcd4bd0871cbbea7d03ffd07",
    "0x0325246371ab4a337087a3d2967f7317ea1647aa",
    "0xec5e73ae16ec2efcaa4b2995c3c7cadc7492f366",
-   "0x67adf6362cb7e029708716dfb87c83e6e4f778c9"
+   "0x67adf6362cb7e029708716dfb87c83e6e4f778c9",
+   "0x1067f2229f2b0d7bed646f23a734f712e7dbf6f0",
+   "0x27f1c4014ad59d720a8fae793adfe093b8fd71aa",
+   "0xa4e46bfc66ccea555c47e843153d107e43f2bb29",
+   "0x47796aa96dd91961b221b73e3bedd74264ee4263",
+   "0x6f005dabe2275f9a4d5d8b09b881e8a0144f3e8e",
+   "0x0a59e1ffaa87494915545ff850f9d01670468d08",
+   "0x5fe754b9f10d0809ada3db5a44df6a05b8dfcf8f",
+   "0x9d7f7691c1c5b73e737a86b2b10742b00ed616b9",
+   "0x5cb05f674aa92e7f43f7de408608c625a553172c",
+   "0xed525f1d68009ba4e16ebc0ebf31089e38b3969c",
+   "0x9fd1b4ffc30cd4b31c0397841caaf73b1f926c33",
+   "0xe175f3cca57731cb8afc7e66107014f96b86a319",
+   "0x3194473f23ca644477de6413b2db44013506eef1",
+   "0xffb42555d209a91e0d155595fdc031c3f8e9c7e3",
+   "0x59f48b122b20bc2656bb00869855db708659c3ec",
+   "0xfa30f7aa9f454d81f1e71a0b87ff4d897f3da87c",
+   "0x95409fdf70210c9eba056697c8916fcd74a9bc98",
+   "0x7aa6719b064aa56a9fb86701ef2025547a09b78a",
+   "0x9ac4ef15620bf4704b98c07e7657e5382433cc59"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 432
+   "zora": 451
   },
-  "near_sum": 2280,
-  "new_sum": 2280,
+  "near_sum": 2400,
+  "new_sum": 2400,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3109,13 +3128,13 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 38,
+  "samples": 40,
   "words": {
-   "airdrop": 4,
    "ajax": 5,
    "alive": 10,
    "ban": 5,
    "before": 5,
+   "brenda": 5,
    "cat": 8,
    "clav": 9,
    "comedian": 5,
@@ -3145,7 +3164,7 @@
    "rest": 14,
    "riddle": 9,
    "rip": 6,
-   "self": 7,
+   "self": 10,
    "studio": 7,
    "sydney": 10,
    "until": 6,
