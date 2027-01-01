@@ -6146,6 +6146,70 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "9UKJCU4XQUtKMLmgG4KBshz6tPCvBcjyLx6Um1sQLWyb": {
+  "hits": [
+   {
+    "avg_entry_mcap": 10117,
+    "first_buy_time": 1798059150,
+    "first_entry_mcap": 10117,
+    "found_at": "2026-12-28T13:08:37.850028+00:00",
+    "funder": "J7A2kQE5LMogiNnejmAXNt2953YNtsC5eiNohFgDZdqz",
+    "funder_name": null,
+    "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
+    "multiple": 8.35,
+    "n_trades": 8,
+    "origin": "Pump.fun",
+    "pnl_usd": 690.7,
+    "qualified": true,
+    "realised_multiple": 8.35,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "GPRO",
+    "tier": "5x+",
+    "total_multiple": 8.35,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 94.69,
+    "usd_out": 790.59,
+    "wallet": "9UKJCU4XQUtKMLmgG4KBshz6tPCvBcjyLx6Um1sQLWyb",
+    "wallet_tags": [
+     "fomo"
+    ]
+   },
+   {
+    "avg_entry_mcap": 5798,
+    "first_buy_time": 1798697111,
+    "first_entry_mcap": 5798,
+    "found_at": "2026-12-31T07:25:50.895089+00:00",
+    "funder": "J7A2kQE5LMogiNnejmAXNt2953YNtsC5eiNohFgDZdqz",
+    "funder_name": null,
+    "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+    "multiple": 7.26,
+    "n_trades": 8,
+    "origin": "Pump.fun",
+    "pnl_usd": 213.89,
+    "qualified": true,
+    "realised_multiple": 7.26,
+    "source": "gmgn",
+    "still_holding_pct": 11.9,
+    "symbol": "faucet",
+    "tier": "5x+",
+    "total_multiple": 11.27,
+    "transferred_out": false,
+    "unrealised_usd": 136.16,
+    "usd_in": 33.91,
+    "usd_out": 246.17,
+    "wallet": "9UKJCU4XQUtKMLmgG4KBshz6tPCvBcjyLx6Um1sQLWyb",
+    "wallet_tags": [
+     "fomo"
+    ]
+   }
+  ],
+  "reasons": [
+   "near_bot"
+  ],
+  "removed_at": "2027-01-01T13:51:44.733718+00:00"
+ },
  "9VHyhE4YmZLsbFAvvc7TVubzt44dBDVXjsZCdMbJxNbA": {
   "hits": [
    {
@@ -6389,6 +6453,43 @@
    "losing_sprayer"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "9kebHXSkZe3zrSgy9AskczMBMEYeiPQcaK8gna9Wf3pd": {
+  "hits": [
+   {
+    "avg_entry_mcap": 15579,
+    "first_buy_time": 1798715995,
+    "first_entry_mcap": 15579,
+    "found_at": "2026-12-31T12:13:06.247899+00:00",
+    "funder": "3s2ZexmGd5cHvDG1VJRuQmJPvVqrYbmgZF78JES6TFhC",
+    "funder_name": null,
+    "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+    "multiple": 5.2,
+    "n_trades": 23,
+    "origin": "Pump.fun",
+    "pnl_usd": 248.23,
+    "qualified": true,
+    "realised_multiple": 5.2,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "SAM",
+    "tier": "5x+",
+    "total_multiple": 5.2,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 60.16,
+    "usd_out": 312.67,
+    "wallet": "9kebHXSkZe3zrSgy9AskczMBMEYeiPQcaK8gna9Wf3pd",
+    "wallet_tags": [
+     "axiom",
+     "fresh_wallet"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T13:36:44.421370+00:00"
  },
  "9mkpH6zHuCf4k2NiCvNiKuWSbXNn2rFUqG7rBLYgq1bT": {
   "hits": [
@@ -9685,6 +9786,42 @@
    "lottery_ticket"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "DLmEqamBh6bxZNZfQGL9Wrhyirv4h8w7zvPXUzCrXZbD": {
+  "hits": [
+   {
+    "avg_entry_mcap": 16955,
+    "first_buy_time": 1798780430,
+    "first_entry_mcap": 16955,
+    "found_at": "2027-01-01T13:36:44.421370+00:00",
+    "funder": "AobVSwdW9BbpMdJvTqeCN4hPAmh4rHm7vwLnQ5ATSyrS",
+    "funder_name": "Crypto.com",
+    "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
+    "multiple": 5.32,
+    "n_trades": 6,
+    "origin": "Pump.fun",
+    "pnl_usd": 124.6,
+    "qualified": true,
+    "realised_multiple": 5.32,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "FIRST2027",
+    "tier": "5x+",
+    "total_multiple": 5.32,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 29.36,
+    "usd_out": 156.16,
+    "wallet": "DLmEqamBh6bxZNZfQGL9Wrhyirv4h8w7zvPXUzCrXZbD",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-01T13:36:44.421370+00:00"
  },
  "DPHgMJPRP6iUtdTwvjUJm6b5MaWqWQHPH9P5gLsTYUkm": {
   "hits": [

@@ -3266,15 +3266,37 @@
    "0x65b514cf0d399ee0a70336a25008a9fbfba63f9a",
    "0xf50b68b0c41d820482f27e99e95ab95acb9f0a73",
    "0x9707267cf626e665f2364ea654b432c6528e2e5e",
-   "0x3c199c666708086c3d15330baf0b8656dc448c44"
+   "0x3c199c666708086c3d15330baf0b8656dc448c44",
+   "0x79eddfcd8bd638ec36f5451a3b3070404c2ff961",
+   "0xa0e5a031085675e50f7138193aa223fd84998b01",
+   "0x461aaf113701f61e805c2bf2f486d18ff8b924a0",
+   "0x9d48f441516d79aa35e90a451caeb2b2f62e3701",
+   "0x15d41e0bfd7ee6bdaed71a65affbc8a5f2ac61b7",
+   "0xbd69830e7dce66b269dfea34c0a46ff1cba753d5",
+   "0xe135fab05cc80609be7bd8ffa4bf29e40910110f",
+   "0xce0bf5daa030fe686014def5f3280bff68212a12",
+   "0x9fce72fc0018ba8559e37b73ad3628fa56e4e21b",
+   "0x9df7fa897decda84107f7bbceb8f31d5a018d6fd",
+   "0x4b45c47346da0c9182f6c21c965e397bc23fd2dd",
+   "0xf359ee787e775e5484b46e633102fbf3c7d6d716",
+   "0x3e66b87e8daeeb9baa636cbd10c9fa7402c09dba",
+   "0x9c46f4eb432e0f6c79f488c6c4aa2ad0be3c572e",
+   "0x8656063e5858de3b5fdcc79cc23999cb665f8119",
+   "0xecb4abd82950fceecdc654e2936ec42d83f52035",
+   "0xedb40e6ef64ee12ce0d5deebbadd25991d421759",
+   "0x22221a16785df828a49d0412bea0e26ab736fd12",
+   "0x5a1c6d975d16a98425290cc76c0f97bb253add95",
+   "0x9e95eb74f34fa2f7f434e8b00dd2fabd57172626",
+   "0x1e616092c7a7149e8e1805698f0a18e53376f70c",
+   "0xaaf5be43bd9ab672b7413981dc19e4c422730335"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 610
+   "zora": 632
   },
-  "near_sum": 2939,
-  "new_sum": 2940,
+  "near_sum": 3059,
+  "new_sum": 3060,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3287,7 +3309,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 49,
+  "samples": 51,
   "words": {
    "agenc": 8,
    "alive": 10,
@@ -3296,7 +3318,7 @@
    "clav": 9,
    "curse": 39,
    "dex": 20,
-   "diablo": 11,
+   "diablo": 15,
    "ekko": 11,
    "first": 21,
    "first2027": 19,
@@ -3304,7 +3326,7 @@
    "free": 39,
    "games": 7,
    "grok": 13,
-   "grok5": 11,
+   "grok5": 15,
    "holders": 9,
    "institute": 9,
    "ken": 9,
@@ -3323,7 +3345,7 @@
    "replicating": 10,
    "rest": 14,
    "riddle": 9,
-   "self": 41,
+   "self": 46,
    "srf": 10,
    "studio": 7,
    "sydney": 10,
