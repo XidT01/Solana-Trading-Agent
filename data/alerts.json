@@ -7049,5 +7049,37 @@
   "symbol": "SF",
   "token": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
   "type": "scorecard"
+ },
+ {
+  "at": "2027-01-01T01:17:55+00:00",
+  "chain": "bsc",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 22774,
+  "reject": [],
+  "score": null,
+  "symbol": "Ave\u65f6\u4ee3",
+  "token": "0x99bda8b81504b82aa5903c6e8350eda6f7777777",
+  "type": "buy",
+  "usd": 178,
+  "wallet": "0xdebe1c9f488c89982a75f88cf1463295710340a4",
+  "who": " (1 win, best 14.7x \u00b7 WR 52%)"
+ },
+ {
+  "at": "2027-01-01T01:29:38+00:00",
+  "chain": "solana",
+  "cluster": 1,
+  "flags": [],
+  "grade": null,
+  "mcap": 9121,
+  "reject": [],
+  "score": null,
+  "symbol": "Faucetball",
+  "token": "BUK1Wy4p3nLxHnYv4wkAvuyiDYzBuQoy2PGfjV7Bpump",
+  "type": "buy",
+  "usd": 129,
+  "wallet": "FxkiKo5MadJxxVWW1XRfmoQodmiaSxEWrBibC7EgKjJ3",
+  "who": " (2 wins, best 8.0x \u00b7 WR 32%)"
  }
 ]

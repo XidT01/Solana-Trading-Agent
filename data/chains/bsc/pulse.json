@@ -1593,16 +1593,18 @@
    "0xe059ef317c5ca54dc2388de4e0d6fbf13baa7777",
    "0x7b49d61a458c8844c55c33422c1550be6ef14444",
    "0xe78f8ab698e342db396b396d483d5145595a4444",
-   "0x38e270111daffd744f3d06940225923abdd57777"
+   "0x38e270111daffd744f3d06940225923abdd57777",
+   "0x99bda8b81504b82aa5903c6e8350eda6f7777777",
+   "0xf0ace9fc82ee1c6d792af01d064c0ee0dfc27777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 50,
+   "flap": 52,
    "fourmeme": 11
   },
-  "near_sum": 300,
-  "new_sum": 300,
+  "near_sum": 420,
+  "new_sum": 420,
   "runners": {
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
@@ -1750,12 +1752,12 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 5,
+  "samples": 7,
   "words": {
    "aid": 1,
    "audacity": 2,
    "auspicious": 2,
-   "ave": 3,
+   "ave": 4,
    "bibi": 1,
    "cas20": 2,
    "chinese": 2,
