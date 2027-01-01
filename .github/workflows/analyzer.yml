@@ -1,7 +1,8 @@
 name: Analyzer
 
 # 24/7 memecoin analyzer on the GMGN API (all four chains in one job).
-# Each run loops for ~5 hours: live wallet alerts every 5 minutes, coin discovery every 15, and a data
+# Each run loops for ~5 hours: live wallet alerts every 5 minutes, the early radar every minute in between,
+# coin discovery every 15, and a data
 # commit + website refresh every 30. Then it starts the next run itself. GitHub's cron is unreliable,
 # so the schedule below is only a backup that restarts the loop if it ever stops.
 # Stop it by setting campaign.end_date in config.yaml, or by disabling this workflow in the Actions tab.
@@ -71,6 +72,11 @@ jobs:
             if [ $(( started - last_push )) -ge 1740 ]; then push_data; last_push=$started; fi
             next=$(( started + 300 ))
             [ "$next" -ge "$stop_at" ] && break
+            # until the next cycle, the early radar re-reads the trenches every minute
+            wait=$(( next - $(date +%s) ))
+            if [ "$wait" -gt 20 ]; then
+              timeout $(( wait + 60 )) python -m agent.radar --until "$next" || echo "::warning::radar failed"
+            fi
             wait=$(( next - $(date +%s) ))
             [ "$wait" -gt 0 ] && sleep "$wait"
           done

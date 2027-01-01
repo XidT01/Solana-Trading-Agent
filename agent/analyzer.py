@@ -305,6 +305,40 @@ def quality_reasons(hits: list[dict], prof: dict, tokens: dict, cfg: dict, now: 
     return reasons
 
 
+def update_outcomes(alerts: list[dict], chain: str, rows: dict[str, dict], now: datetime, days: float = 3) -> None:
+    """Records how high each 🚀 early / ⭐ high-score alert's coin went *after* the alert (for the hit rate).
+    Uses the current market cap, and GMGN's all-time high once it passes the high at alert time."""
+    cutoff = (now - timedelta(days=days)).isoformat()
+    for a in alerts:
+        if a.get("type") not in ("early", "scorecard") or a.get("chain") != chain or a["at"] < cutoff:
+            continue
+        row = rows.get(a["token"])
+        if not row:
+            continue
+        a.setdefault("peak_after", a.get("mcap") or 0)
+        cand = num(row.get("market_cap"))
+        ath, ath0 = num(row.get("history_highest_market_cap")), a.get("ath_at_alert")
+        if ath0 is not None and ath > ath0:
+            cand = max(cand, ath)
+        if cand > a["peak_after"]:
+            a["peak_after"] = round(cand)
+            a["peak_at"] = now.isoformat()
+        a["mcap_now"] = round(num(row.get("market_cap")))
+
+
+def alert_performance(alerts: list[dict], since_iso: str, until_iso: str | None = None) -> dict:
+    """Hit rate of early / high-score alerts: how many ran 2x / 5x / 10x above the market cap at alert time."""
+    out = {}
+    for kind in ("early", "scorecard"):
+        xs = [a["peak_after"] / a["mcap"] for a in alerts if a.get("type") == kind and a.get("mcap") and "peak_after" in a
+              and a["at"] >= since_iso and (until_iso is None or a["at"] <= until_iso)]
+        if xs:
+            xs.sort()
+            out[kind] = {"n": len(xs), "2x": sum(x >= 2 for x in xs), "5x": sum(x >= 5 for x in xs),
+                         "10x": sum(x >= 10 for x in xs), "median": round(xs[len(xs) // 2], 2)}
+    return out
+
+
 # ---------------------------------------------------------------------------------------------- pulse
 def words_of(rows: list[dict]) -> Counter:
     c = Counter()
@@ -423,6 +457,7 @@ class Analyzer:
             tokens[addr] = rec
             self.maybe_scorecard_alert(chain, rec, rec_old)
         self.save(chain, "tokens.json", self.prune(tokens))
+        update_outcomes(self.alerts, chain, rows, now)
         pulse = self.load(chain, "pulse.json", {})
         update_pulse(pulse, now.date().isoformat(), chain, trenches, ranked, runners)
         self.save(chain, "pulse.json", {k: pulse[k] for k in sorted(pulse)[-35:]})
@@ -710,7 +745,8 @@ class Analyzer:
             f"Score <b>{rec['score']}/100</b> ({rec['grade']}) · {money(rec['mcap_usd'])} mcap · "
             f"{rec['age_hours']:.1f}h old · {rec['smart_degen_count']} smart wallets holding · {esc(rec['origin'])}{flags}")
         self.alerts.append({"type": "scorecard", "chain": chain, "token": rec["mint"], "symbol": rec["symbol"],
-                            "mcap": rec["mcap_usd"], "score": rec["score"], "grade": rec["grade"],
+                            "mcap": rec["mcap_usd"], "ath_at_alert": rec["peak_mcap_usd"], "peak_after": rec["mcap_usd"],
+                            "score": rec["score"], "grade": rec["grade"],
                             "smart": rec["smart_degen_count"], "at": self.now.isoformat(), "flags": rec["flags"][:4]})
 
     # -- the whole cycle
@@ -741,7 +777,7 @@ class Analyzer:
             print(f"::error::{e}")
         finally:
             write_json(STATE, self.state)
-            write_json(ALERTS, self.alerts[-500:])
+            write_json(ALERTS, self.alerts[-800:])
             if self.messages:
                 if self.dry:
                     print("\n\n".join(self.messages))

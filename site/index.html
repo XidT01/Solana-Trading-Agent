@@ -568,18 +568,20 @@ $$("[data-lf]").forEach(b => b.onclick = () => {
 function renderAlerts() {
   const rows = state.alerts.filter(a => a.chain === state.chain).slice().reverse().slice(0, 200);
   const head = `<thead><tr><th class="sticky">When</th><th>Alert</th><th>Coin</th><th class="num">Mcap</th>
-    <th class="num">Buy</th><th class="num">Score</th><th class="hide-sm">Flags</th></tr></thead>`;
+    <th class="num">Buy</th><th class="num">Score</th><th class="num" title="Highest market cap after the alert, vs the market cap at the alert">Peak after</th><th class="hide-sm">Flags</th></tr></thead>`;
   if (!rows.length) {
-    $("#a-table").innerHTML = head + `<tbody><tr><td colspan="7"><div class="empty"><strong>No alerts yet</strong>
-      Alerts fire when a tracked wallet buys a small-cap coin, when 2+ buy the same one, or when a new coin scores high with smart money in.</div></td></tr></tbody>`;
+    $("#a-table").innerHTML = head + `<tbody><tr><td colspan="8"><div class="empty"><strong>No alerts yet</strong>
+      Alerts fire when a young coin shows early momentum (🚀), when a tracked wallet buys a small cap (🔔, 🚨 for 2+), or when a new coin scores high with smart money in (⭐).</div></td></tr></tbody>`;
     return;
   }
   $("#a-table").innerHTML = head + `<tbody>${rows.map(a => {
-    const what = a.type === "scorecard" ? `⭐ High-score coin · ${a.smart} smart wallets`
+    const what = a.type === "early" ? `🚀 Early · ${a.age_min} min old · ${a.smart} smart${a.tracked ? ` · 🔥 ${a.tracked} tracked` : ""}`
+      : a.type === "scorecard" ? `⭐ High-score coin · ${a.smart} smart wallets`
       : a.cluster >= 2 ? `🚨 ${a.cluster} tracked wallets · ${wallet(a.wallet)}` : `🔔 ${wallet(a.wallet)}`;
     const flags = [...(a.reject || []).map(r => "⛔ " + r.replace(/_/g, " ")), ...(a.flags || []).map(f => "⚠️ " + f)].join(" · ");
     return `<tr><td class="sticky muted">${ago(a.at)}</td><td>${what}</td><td>${coinLink(a.token, a.symbol)}</td>
       <td class="num">${money(a.mcap)}</td><td class="num">${a.usd ? money(a.usd) : "–"}</td><td class="num">${scoreBadge(a)}</td>
+      <td class="num">${a.peak_after && a.mcap ? `<span class="${a.peak_after / a.mcap >= 2 ? "good" : "muted"}"><strong>${num(a.peak_after / a.mcap, 1)}x</strong> ${money(a.peak_after)}</span>` : "–"}</td>
       <td class="flags hide-sm">${esc(flags)}</td></tr>`;
   }).join("")}</tbody>`;
 }

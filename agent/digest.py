@@ -109,9 +109,12 @@ def alerts_line(alerts: list[dict], chain: str, day: str) -> str:
         return ""
     clusters = len({a["token"] for a in buys if a.get("cluster", 1) >= 2})
     stars = sum(a.get("type") == "scorecard" for a in todays)
+    early = sum(a.get("type") == "early" for a in todays)
     bits = [f"{len(buys)} tracked-wallet buy{'s' if len(buys) != 1 else ''}"]
     if clusters:
         bits.append(f"{clusters} cluster{'s' if clusters != 1 else ''}")
+    if early:
+        bits.append(f"{early} early")
     if stars:
         bits.append(f"{stars} high-score coin{'s' if stars != 1 else ''}")
     return "🔔 Alerts: " + " · ".join(bits)
@@ -158,7 +161,8 @@ def chain_section(chain: str, r: dict | None, day: str, profiles: dict | None = 
 
 
 def build_messages(day: str, reports: dict[str, dict | None], cfg: dict, profiles: dict | None = None,
-                   pulses: dict | None = None, alerts: list[dict] | None = None) -> list[str]:
+                   pulses: dict | None = None, alerts: list[dict] | None = None,
+                   alerts_perf: dict | None = None) -> list[str]:
     """profiles: {chain: {wallet: profile}} (a flat {wallet: profile} is taken as Solana's)."""
     profiles = profiles or {}
     if profiles and not set(profiles) <= set(CHAINS):
@@ -174,6 +178,15 @@ def build_messages(day: str, reports: dict[str, dict | None], cfg: dict, profile
               f"<i>Coins that peaked at {money(w['target_mcap_usd'])}+ · entry under {money(w['max_entry_mcap_usd'])}"
               f" · {w['min_multiple']:g}x+ · WR = 30-day win rate (coins traded)</i>")
     sections = [chain_section(k, reports.get(k), day, profiles.get(k), pulses.get(k), alerts) for k in CHAINS]
+    perf = (alerts_perf or {})
+    lines = []
+    for kind, label in (("early", "🚀 Early alerts"), ("scorecard", "⭐ High-score alerts")):
+        p = perf.get(kind)
+        if p:
+            lines.append(f"{label} (last 7 days): {p['n']} sent · <b>{p['2x']}</b> ran 2x+ · <b>{p['5x']}</b> 5x+ · "
+                         f"{p['10x']} 10x+ after the alert (median {p['median']:g}x)")
+    if lines:
+        sections.append("🎯 <b>Alert hit rate</b>\n" + "\n".join(lines))
     footer = "<i>Automated on-chain analysis. Not financial advice.</i>"
     messages, current = [], header
     for sec in sections:  # split between chains if the message gets too long
@@ -238,10 +251,13 @@ def main(argv=None) -> int:
     if not any(r and r["stats"].get("runs") for r in reports.values()):
         print(f"::warning::No scans recorded on {day}; no Telegram report sent")
         return 0
-    from .analyzer import ALERTS, pulse_summary
+    from .analyzer import ALERTS, alert_performance, pulse_summary
     profiles = {k: read_json(data_dir(k) / "wallet_profiles.json", {}) for k in CHAINS}
     pulses = {k: pulse_summary(read_json(data_dir(k) / "pulse.json", {}), day) for k in CHAINS}
-    messages = build_messages(day, reports, cfg, profiles, pulses, read_json(ALERTS, []))
+    all_alerts = read_json(ALERTS, [])
+    week = (date.fromisoformat(day) - timedelta(days=7)).isoformat()
+    messages = build_messages(day, reports, cfg, profiles, pulses, all_alerts,
+                              alert_performance(all_alerts, week, day + "T23:59:59"))
     if args.dry_run:
         print("\n\n----- next message -----\n\n".join(messages))
         return 0

@@ -149,6 +149,22 @@ gmgn:
     cluster_minutes: 60            # 2+ tracked wallets buying the same coin within this = cluster alert
     max_per_cycle: 12
     ignore_tokens: [So11111111111111111111111111111111111111112, EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v]
+  radar:                           # 🚀 EARLY alerts: young coins before the move (agent/radar.py)
+    enabled: true
+    interval_seconds: 60           # trenches are re-read this often between the 5-minute cycles
+    min_mcap_usd: 8000             # the window where a coin is "still early"
+    max_mcap_usd: 45000
+    max_age_minutes: 90
+    min_score: 80                  # scorecard, with no hard fails
+    min_holders: 40
+    min_smart_wallets: 3           # GMGN smart-money wallets holding (or 1+ of our tracked wallets buying)
+    min_buy_sell_ratio: 1.3        # buys outpacing sells
+    momentum_window_minutes: 10    # momentum = over the last 10 minutes:
+    min_holder_growth: 0.15        #   holders up 15%+, or...
+    min_smart_added: 2             #   2+ more smart wallets joined
+    tracked_buy_window_minutes: 60 # one of our tracked wallets buying within the hour also counts as momentum
+    history_points: 15
+    max_per_day_per_chain: 15
   scorecard_alerts:                # alert on brand-new coins that score well and smart wallets already hold
     enabled: true
     min_score: 80

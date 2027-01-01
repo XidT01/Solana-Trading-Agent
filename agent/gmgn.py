@@ -29,6 +29,17 @@ class PlanError(RuntimeError):
     """The route costs more than the plan allows (PLAN_UPGRADE_REQUIRED): retrying can never succeed."""
 
 
+def normalize_trench_row(r: dict) -> dict:
+    """Trenches rows name some fields differently from rank rows; add the rank-style names."""
+    for rank_name, trench_name in (("creation_timestamp", "created_timestamp"), ("buys", "buys_24h"),
+                                   ("sells", "sells_24h"), ("bundler_rate", "bundler_trader_amount_rate")):
+        if r.get(rank_name) in (None, 0, "") and r.get(trench_name) not in (None, ""):
+            r[rank_name] = r[trench_name]
+    if "twitter_username" not in r and ("twitter_handle" in r or "twitter" in r):
+        r["twitter_username"] = r.get("twitter_handle") or r.get("twitter") or ""
+    return r
+
+
 class Gmgn:
     def __init__(self, api_key: str | None = None, plan: str = "free", timeout: float = 30):
         self.key = api_key or os.environ.get("GMGN_API_KEY") or ""
@@ -113,6 +124,9 @@ class Gmgn:
         out = {k: v for k, v in d.items() if isinstance(v, list)}
         if "pump" in out and "near_completion" not in out:  # older responses name this category "pump"
             out["near_completion"] = out.pop("pump")
+        for rows in out.values():
+            for r in rows:
+                normalize_trench_row(r)
         return out
 
     def token_info(self, chain: str, token: str) -> dict:
