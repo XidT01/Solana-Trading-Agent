@@ -3719,15 +3719,27 @@
    "0x39a59f8d0b3fab3cbe014fec10488f687dc2f4ab",
    "0x25d3d8b5b9cec432adfda0a64fd56de71f8f59c0",
    "0x509b39b007badf386facc4afc85dcbc317efbada",
-   "0x1d9d0f33fdbe0946052a9514d303bae57c9e9c9c"
+   "0x1d9d0f33fdbe0946052a9514d303bae57c9e9c9c",
+   "0x98c605db6f0fc49ec424ffeb21b25d865ee8bc9e",
+   "0xc6765fa54a1c6b5c5ed59ae9df39c1730681736e",
+   "0x54a4f1243ff174016e11a33dc302b9492e0f2ed2",
+   "0x7e9335ab62fc49219a97385fb637f57f08bdf7b7",
+   "0xc51101021348be10aad44c64813bd76ed27d95bc",
+   "0xd35981c1d5a6f199f749b091750a3cdba759f81f",
+   "0xa2d4cadb493c10538fdbff398ed7ebd400c68789",
+   "0xfa254a2910ea2da487f3dcdb8e95603e64884cf8",
+   "0xaf724e38bdc2d5750cbdfe7fb5785e7825da8938",
+   "0x468e92471085176af7dd2aa682f5a74d9fe54c05",
+   "0x3f2a4c0080662ecde8c096968ae0180a91ce0c30",
+   "0x3395aabf7a3e72054217854c10acbb8ae0318088"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 75
+   "zora": 87
   },
-  "near_sum": 180,
-  "new_sum": 180,
+  "near_sum": 299,
+  "new_sum": 300,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3740,8 +3752,9 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 3,
+  "samples": 5,
   "words": {
+   "cat": 3,
    "chan": 10,
    "collective": 2,
    "contextkit": 2,
@@ -3765,22 +3778,21 @@
    "missile": 1,
    "new": 2,
    "neweden": 2,
-   "operation": 1,
-   "peace": 3,
+   "peace": 4,
    "phage": 2,
    "renault": 2,
    "reserve": 2,
-   "spread": 7,
+   "room": 3,
+   "spread": 8,
    "squares": 2,
    "stream": 2,
    "this": 6,
-   "tokenization": 1,
+   "trench": 3,
    "united": 2,
-   "wallahi": 1,
-   "war": 17,
-   "warcoin": 15,
+   "war": 22,
+   "warcoin": 17,
    "will": 6,
-   "world": 3,
+   "world": 4,
    "year": 2
   }
  }

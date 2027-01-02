@@ -2059,6 +2059,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "4Z49w3CZHjcgagsk1bxZGWao6yH7uoDCBMtBsqydzRsu": {
+  "hits": [
+   {
+    "avg_entry_mcap": 11431,
+    "first_buy_time": 1798501475,
+    "first_entry_mcap": 11431,
+    "found_at": "2026-12-29T00:27:46.239023+00:00",
+    "funder": "DGuUANhY2xmkAVvknoPt7UfCB8NQqo4fypQ3Uauk7XaT",
+    "funder_name": null,
+    "mint": "HxcPNmd3LNmD6mNHAk3BuDi73zNamojXCtoed5TEpump",
+    "multiple": 7.38,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 187.92,
+    "qualified": true,
+    "realised_multiple": 7.38,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "PURPS",
+    "tier": "5x+",
+    "total_multiple": 7.38,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 29.54,
+    "usd_out": 217.83,
+    "wallet": "4Z49w3CZHjcgagsk1bxZGWao6yH7uoDCBMtBsqydzRsu",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-02T00:55:07.287734+00:00"
+ },
  "4ZGxVJZSaMyjMfRR2rcT3Ky4jxV3mk3rTwzRXC54T3ga": {
   "hits": [
    {
@@ -14461,6 +14495,40 @@
    "losing_sprayer"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "Hv44KXfnZNzEsen9xCDqytyQBUYKnidLSfGNDV419KAs": {
+  "hits": [
+   {
+    "avg_entry_mcap": 13439,
+    "first_buy_time": 1798847902,
+    "first_entry_mcap": 13439,
+    "found_at": "2027-01-02T00:55:07.287734+00:00",
+    "funder": "9FeysPK3SWKZBU1zgisFdmwqdv4aNaxC7XWxu1v9hHMH",
+    "funder_name": null,
+    "mint": "Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump",
+    "multiple": 5.27,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 141.15,
+    "qualified": true,
+    "realised_multiple": 5.27,
+    "source": "gmgn",
+    "still_holding_pct": 6.3,
+    "symbol": "FFD",
+    "tier": "5x+",
+    "total_multiple": 5.85,
+    "transferred_out": false,
+    "unrealised_usd": 19.01,
+    "usd_in": 32.6,
+    "usd_out": 171.86,
+    "wallet": "Hv44KXfnZNzEsen9xCDqytyQBUYKnidLSfGNDV419KAs",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-02T00:55:07.287734+00:00"
  },
  "HzM2P6yNdSdsCRdUEKy8XT3GPsVcA2HGaNxCNbRRd4LP": {
   "hits": [
