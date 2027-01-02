@@ -3731,15 +3731,29 @@
    "0xaf724e38bdc2d5750cbdfe7fb5785e7825da8938",
    "0x468e92471085176af7dd2aa682f5a74d9fe54c05",
    "0x3f2a4c0080662ecde8c096968ae0180a91ce0c30",
-   "0x3395aabf7a3e72054217854c10acbb8ae0318088"
+   "0x3395aabf7a3e72054217854c10acbb8ae0318088",
+   "0xefc412e76d62ddb97d45556dce716b3316a35624",
+   "0xa1982792b3316ffd662897fd424418900004e4cd",
+   "0xabdbf1df1df160b49407e8495a2cc14d8a150c5c",
+   "0xdc7dbfc10d9bffd315370979427927eeab60c322",
+   "0x436aae04209d01aad78d75f9f0fc6547e1565ce0",
+   "0x839ad37efb534adb04ae5249656a72aa0ba3c0d2",
+   "0xdc1811a1e226881774d1b484f8ff64ee8fc96109",
+   "0x6e42c80c2ce358e652da1cca6ba98c1166ea6596",
+   "0xfca825b63e19e58e92bc505fabc255ec18d81def",
+   "0x58ab4c9c95c19f17284fcf816397850c54812326",
+   "0x553adf0ede183b492c1cc35e62d1e74e8561d842",
+   "0xbc04aaaf72f9d434de135e88625d93da57eb2188",
+   "0xbdf177d257a7fc826dce403fd1faa081ffb621cc",
+   "0x87cf271a6b75c38e0d57bae91a9bfe1548947603"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 87
+   "zora": 101
   },
-  "near_sum": 299,
-  "new_sum": 300,
+  "near_sum": 419,
+  "new_sum": 420,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3752,8 +3766,9 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 5,
+  "samples": 7,
   "words": {
+   "agenc": 9,
    "cat": 3,
    "chan": 10,
    "collective": 2,
@@ -3774,8 +3789,6 @@
    "large": 4,
    "leanbadge": 2,
    "meme": 10,
-   "midnight": 1,
-   "missile": 1,
    "new": 2,
    "neweden": 2,
    "peace": 4,
@@ -3793,6 +3806,7 @@
    "warcoin": 17,
    "will": 6,
    "world": 4,
+   "wwiii": 4,
    "year": 2
   }
  }

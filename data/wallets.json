@@ -7025,36 +7025,6 @@
    }
   ]
  },
- "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ": {
-  "hits": [
-   {
-    "avg_entry_mcap": 13979,
-    "first_buy_time": 1798482758,
-    "first_entry_mcap": 13979,
-    "found_at": "2026-12-29T01:12:46.681594+00:00",
-    "funder": "Df6qmRsfAGUg8XhthbMB3WCGeSewYh4iFTfaYyS2hEBU",
-    "funder_name": null,
-    "mint": "HpLedmdnNi46RUGN4EfSDYfVZzDTfcEPSAsujuFvpump",
-    "multiple": 42.4,
-    "n_trades": 6,
-    "origin": "Pump.fun",
-    "pnl_usd": 2728.47,
-    "qualified": true,
-    "realised_multiple": 42.4,
-    "source": "gmgn",
-    "still_holding_pct": 0.0,
-    "symbol": "NIFE",
-    "tier": "10x+",
-    "total_multiple": 42.4,
-    "transferred_out": false,
-    "unrealised_usd": 0.0,
-    "usd_in": 65.94,
-    "usd_out": 2795.7,
-    "wallet": "BY2VTYREB6hfYa29HtUTb5sQjmaG4J3T2bkiWVDsjXVQ",
-    "wallet_tags": []
-   }
-  ]
- },
  "BYxhxZuKJyhsxbZMd9khdKjQpsdbsVXQMU9UwRsghUbK": {
   "hits": [
    {
@@ -7696,6 +7666,38 @@
     "usd_out": 870.35,
     "wallet": "CXdYfuG4QQatBaUb5HL5zTyfdfx4UP1Lndts8iXZnQPN",
     "wallet_tags": []
+   }
+  ]
+ },
+ "CYJ3p2UQ3uCj9BpCzfR2AsxAqd7r4dy2fTwGdS8pGhjS": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9989,
+    "first_buy_time": 1798829248,
+    "first_entry_mcap": 9989,
+    "found_at": "2027-01-02T01:40:07.439900+00:00",
+    "funder": "7gpZ5TeeHZL63kEumYtJE8FGBEzGmoxCKbJoTwjzg2ac",
+    "funder_name": null,
+    "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+    "multiple": 5.24,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 246.45,
+    "qualified": true,
+    "realised_multiple": 5.24,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "CREATE",
+    "tier": "5x+",
+    "total_multiple": 5.24,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 58.36,
+    "usd_out": 305.96,
+    "wallet": "CYJ3p2UQ3uCj9BpCzfR2AsxAqd7r4dy2fTwGdS8pGhjS",
+    "wallet_tags": [
+     "axiom"
+    ]
    }
   ]
  },
