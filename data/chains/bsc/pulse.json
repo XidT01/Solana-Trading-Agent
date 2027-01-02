@@ -1919,16 +1919,17 @@
    "0x47ad973b5bc0e18865c5134911cb84e551507777",
    "0xae14100ba47435fc26fe7b3f280867c25e4e7777",
    "0xbe76f68d1581af8b0e36431545bdb89f64607777",
-   "0xfccedbb4a175463b6d619d564b54a8b5299d7777"
+   "0xfccedbb4a175463b6d619d564b54a8b5299d7777",
+   "0x9080acb6d8903e47b05bd5a5e10e87928dca7777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 63,
+   "flap": 64,
    "fourmeme": 1
   },
-  "near_sum": 2638,
-  "new_sum": 2640,
+  "near_sum": 2758,
+  "new_sum": 2760,
   "runners": {
    "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
     "launchpad": "flap",
@@ -2012,7 +2013,7 @@
    },
    "0xca520000000000000000006a4ae433c4775c7777": {
     "launchpad": "flap_pve",
-    "peak": 202703,
+    "peak": 212557,
     "symbol": "Koko"
    },
    "0xca5200000000000000000072d6bfed53c0c07777": {
@@ -2071,7 +2072,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 44,
+  "samples": 46,
   "words": {
    "aid": 1,
    "ant": 1,
@@ -2090,7 +2091,7 @@
    "fun": 1,
    "gmc": 3,
    "goat": 3,
-   "happy2027": 1,
+   "happy2027": 2,
    "hold": 1,
    "koko": 2,
    "mao": 1,

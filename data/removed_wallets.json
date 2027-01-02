@@ -15551,6 +15551,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "J7g1e32LFWf1jRJLfZ3bU7fe6adVv1Gnwvu14rqkU2nS": {
+  "hits": [
+   {
+    "avg_entry_mcap": 23017,
+    "first_buy_time": 1798776692,
+    "first_entry_mcap": 23017,
+    "found_at": "2027-01-01T11:23:11.244516+00:00",
+    "funder": "2AQdpHJ2JpcEgPiATUXjQxA8QmafFegfQwSLWSprPicm",
+    "funder_name": "Coinbase Hot Wallet",
+    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+    "multiple": 10.14,
+    "n_trades": 4,
+    "origin": "Pump.fun",
+    "pnl_usd": 904.17,
+    "qualified": true,
+    "realised_multiple": 10.14,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AGENT4",
+    "tier": "10x+",
+    "total_multiple": 10.14,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 98.73,
+    "usd_out": 1000.73,
+    "wallet": "J7g1e32LFWf1jRJLfZ3bU7fe6adVv1Gnwvu14rqkU2nS",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-02T11:28:47.481967+00:00"
+ },
  "J9TYAsWWidbrcZybmLSfrLzryANf4CgJBLdvwdGuC8MB": {
   "hits": [
    {
