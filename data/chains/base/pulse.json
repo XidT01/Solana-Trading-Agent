@@ -3789,16 +3789,21 @@
    "0x169d1c14eccf9098788319fba643a5657c4c0b31",
    "0x6aed3c9f2f748e685c0b52ec208df29ae65fbbf2",
    "0xd78ebc70c5b73aa096438d82d04ff65b6a71c06a",
-   "0x8fa10767e6d9eb25f93d1eac92eb2851d084cddc"
+   "0x8fa10767e6d9eb25f93d1eac92eb2851d084cddc",
+   "0x843e6a3817a3904b9313dc540db3f193e5d84859",
+   "0x31b92820bf9bd06f00423dee7ef135325f261f86",
+   "0x3f288b42a5bd1c4ae2c26be8c45d10d0321b56fe",
+   "0x7ade55fd63d9fc7d4e3ac7ff149cca1dda3f5c39",
+   "0x9d6eb0bcfb17f1365ab46246cbb3f36dcbb89270"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 144,
+   "zora": 149,
    "zora_creator": 1
   },
-  "near_sum": 1018,
-  "new_sum": 1020,
+  "near_sum": 1138,
+  "new_sum": 1140,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3811,20 +3816,20 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 17,
+  "samples": 19,
   "words": {
    "agenc": 10,
    "cat": 3,
    "chan": 10,
    "collective": 2,
    "contextkit": 2,
-   "cooked": 1,
+   "create": 2,
+   "createmeagame": 2,
    "dtcc": 2,
    "eden": 2,
    "eisenkot": 2,
    "fabrice": 2,
    "fent": 2,
-   "fly": 1,
    "gadi": 2,
    "goysquares": 2,
    "grok": 2,
