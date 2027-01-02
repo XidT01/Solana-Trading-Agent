@@ -827,6 +827,42 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "2zL5VNKDwu313Q3XxBiu17nkCQJQRiCSNkqD4B7oht6c": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6984,
+    "first_buy_time": 1798685273,
+    "first_entry_mcap": 6984,
+    "found_at": "2026-12-31T03:53:54.637281+00:00",
+    "funder": "GtFNKMtAQaSAJo1zWSHSs8N5A9Uf8VGfQzttFrnhDxQp",
+    "funder_name": null,
+    "mint": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
+    "multiple": 5.47,
+    "n_trades": 14,
+    "origin": "Pump.fun",
+    "pnl_usd": 527.89,
+    "qualified": true,
+    "realised_multiple": 5.47,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "YUTO",
+    "tier": "5x+",
+    "total_multiple": 5.47,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 120.09,
+    "usd_out": 656.59,
+    "wallet": "2zL5VNKDwu313Q3XxBiu17nkCQJQRiCSNkqD4B7oht6c",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer"
+  ],
+  "removed_at": "2027-01-02T04:10:07.644995+00:00"
+ },
  "3159xZ6ekDizcHJtn3b19NuePSecH1ZuM3AvkSCdUDXi": {
   "hits": [
    {
@@ -4912,6 +4948,42 @@
    "near_bot"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "7MbH9QDZERJJqn9FxtwmNC8PcGKSaJb7PnjtpPkGGMKz": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9282,
+    "first_buy_time": 1798566713,
+    "first_entry_mcap": 9282,
+    "found_at": "2026-12-29T03:45:18.475837+00:00",
+    "funder": "DcUNP6DJYRKfRYEKC8UR3aX1P4BkbZiQ5HtBDWQEGHp",
+    "funder_name": null,
+    "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r",
+    "multiple": 5.63,
+    "n_trades": 10,
+    "origin": "Pump.fun",
+    "pnl_usd": 1008.44,
+    "qualified": true,
+    "realised_multiple": 5.63,
+    "source": "gmgn",
+    "still_holding_pct": 37.6,
+    "symbol": "NUKE",
+    "tier": "5x+",
+    "total_multiple": 6.21,
+    "transferred_out": false,
+    "unrealised_usd": 112.75,
+    "usd_in": 197.19,
+    "usd_out": 1110.94,
+    "wallet": "7MbH9QDZERJJqn9FxtwmNC8PcGKSaJb7PnjtpPkGGMKz",
+    "wallet_tags": [
+     "fomo"
+    ]
+   }
+  ],
+  "reasons": [
+   "near_bot"
+  ],
+  "removed_at": "2027-01-02T04:10:07.644995+00:00"
  },
  "7Ph1JaRxWi4qeTzakQJazHtciZJqf1KsTMHYqAnwH18p": {
   "hits": [
