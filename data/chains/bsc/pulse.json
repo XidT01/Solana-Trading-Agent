@@ -1923,8 +1923,8 @@
    "flap": 59,
    "fourmeme": 1
   },
-  "near_sum": 540,
-  "new_sum": 540,
+  "near_sum": 660,
+  "new_sum": 660,
   "runners": {
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
@@ -1940,6 +1940,11 @@
     "launchpad": "flap",
     "peak": 1593116,
     "symbol": "\u5927\u7ed3\u679c"
+   },
+   "0x519be6a387fa478e7e24fb33c4da103deb767777": {
+    "launchpad": "flap",
+    "peak": 1824068,
+    "symbol": "\u559c\u7f8a\u7f8a"
    },
    "0x5c20a08283df2be89991a13e9b9f0e51111e7777": {
     "launchpad": "flap",
@@ -2042,7 +2047,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 9,
+  "samples": 11,
   "words": {
    "aid": 1,
    "ant": 1,

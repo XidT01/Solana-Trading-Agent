@@ -1240,6 +1240,43 @@
   ],
   "removed_at": "2027-01-01T16:06:45.013627+00:00"
  },
+ "3SXWz3UxnhMMPwDWnAW63vBcX9X8bhn87MDRZTziaf3m": {
+  "hits": [
+   {
+    "avg_entry_mcap": 29680,
+    "first_buy_time": 1798854713,
+    "first_entry_mcap": 29680,
+    "found_at": "2027-01-02T02:25:07.862100+00:00",
+    "funder": "FxGJEp27pyS4gHGSq6eYsJgjwb1PDQp2U1x7vgZUFpoQ",
+    "funder_name": null,
+    "mint": "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump",
+    "multiple": 7.23,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 353.48,
+    "qualified": true,
+    "realised_multiple": 7.23,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "Peace",
+    "tier": "5x+",
+    "total_multiple": 7.23,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 57.54,
+    "usd_out": 416.02,
+    "wallet": "3SXWz3UxnhMMPwDWnAW63vBcX9X8bhn87MDRZTziaf3m",
+    "wallet_tags": [
+     "axiom",
+     "fresh_wallet"
+    ]
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-02T02:40:07.906971+00:00"
+ },
  "3Xw995Gq3P6KNcAjeNZUqVEfBFsstm5JeswRQegCcenq": {
   "hits": [
    {
@@ -5974,6 +6011,38 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "8EWuJ3StgREQJpLkHAVSaF7ba4BRdomZ9fK28xq5KF2p": {
+  "hits": [
+   {
+    "avg_entry_mcap": 7052,
+    "first_buy_sig": "jVfT7mBUG4dkLqpg7Qxj9KWqMNwMafyVD7t91UWs4QGKt1366ow1nnPUSFS7jWH2DGAga2KjmNtrBADaR5xsgnK",
+    "first_buy_time": 1794714348,
+    "first_entry_mcap": 3993,
+    "found_at": "2026-11-15T18:00:07.875822+00:00",
+    "hold_fraction_at_target": 0.369,
+    "mint": "2tHPtosmh76mmJHeskid7nYUeHjGUQ4ZAYChwdGJpump",
+    "multiple": 6.47,
+    "n_trades": 8,
+    "origin": "pumpfun",
+    "pnl_sol": 12.1171,
+    "qualified": true,
+    "realised_multiple": 6.47,
+    "sol_in": 1.2611,
+    "sol_out": 8.1617,
+    "still_holding_pct": 36.9,
+    "symbol": "TAIL",
+    "tier": "5x+",
+    "total_multiple": 10.61,
+    "transferred_out": false,
+    "unrealised_sol": 5.2165,
+    "wallet": "8EWuJ3StgREQJpLkHAVSaF7ba4BRdomZ9fK28xq5KF2p"
+   }
+  ],
+  "reasons": [
+   "inactive_30d"
+  ],
+  "removed_at": "2027-01-02T02:25:07.862100+00:00"
+ },
  "8HVqdLmVwahGUoQmgJiVJMNcDKVgzqb8Uy7X7fzs7aPt": {
   "hits": [
    {
@@ -6389,6 +6458,43 @@
    "lottery_ticket"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "9BAWrvvpF1u8fW7UUdSAgdkfAFJPvuHNoxVT4rbT4RbE": {
+  "hits": [
+   {
+    "avg_entry_mcap": 22219,
+    "first_buy_time": 1798854240,
+    "first_entry_mcap": 22219,
+    "found_at": "2027-01-02T02:25:07.862100+00:00",
+    "funder": "Fg7TW61uuLGd73R5w5PJhSnh96a4x9sqxp5LTkGYi2s3",
+    "funder_name": null,
+    "mint": "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump",
+    "multiple": 5.38,
+    "n_trades": 13,
+    "origin": "Pump.fun",
+    "pnl_usd": 1234.66,
+    "qualified": true,
+    "realised_multiple": 5.38,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "Peace",
+    "tier": "5x+",
+    "total_multiple": 5.38,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 286.67,
+    "usd_out": 1542.74,
+    "wallet": "9BAWrvvpF1u8fW7UUdSAgdkfAFJPvuHNoxVT4rbT4RbE",
+    "wallet_tags": [
+     "axiom",
+     "fresh_wallet"
+    ]
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-02T02:40:07.906971+00:00"
  },
  "9BTkebU9BHS25TSaMS8Ej71vc4XV6dTT57HaooobukKS": {
   "hits": [
@@ -12824,6 +12930,44 @@
    "lottery_ticket"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "Fk4jQ2PsvZGzMtK6tVzYwWqnnR1x2wim1RA3ViasteG9": {
+  "hits": [
+   {
+    "avg_entry_mcap": 27821,
+    "first_buy_time": 1798854277,
+    "first_entry_mcap": 27821,
+    "found_at": "2027-01-02T02:25:07.862100+00:00",
+    "funder": "AxiomRXZAq1Jgjj9pHmNqVP7Lhu67wLXZJZbaK87TTSk",
+    "funder_name": null,
+    "mint": "Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump",
+    "multiple": 5.62,
+    "n_trades": 36,
+    "origin": "Pump.fun",
+    "pnl_usd": 408.58,
+    "qualified": true,
+    "realised_multiple": 5.62,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "Peace",
+    "tier": "5x+",
+    "total_multiple": 5.62,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 89.37,
+    "usd_out": 502.07,
+    "wallet": "Fk4jQ2PsvZGzMtK6tVzYwWqnnR1x2wim1RA3ViasteG9",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "bot",
+   "near_bot",
+   "big_30d_loser"
+  ],
+  "removed_at": "2027-01-02T02:25:07.862100+00:00"
  },
  "FoiUSo9E8pjCzXw8NKsRFm6Fx4jUsDtoYD2xTNAi3KsD": {
   "hits": [
