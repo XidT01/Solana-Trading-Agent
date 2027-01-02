@@ -11409,6 +11409,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "DdvMRgByj7B6hVMzYoQow1xVShmrHMByCNnFwrN5LeDL": {
+  "hits": [
+   {
+    "avg_entry_mcap": 6288,
+    "first_buy_time": 1798769175,
+    "first_entry_mcap": 6288,
+    "found_at": "2027-01-01T02:49:30.856669+00:00",
+    "funder": "ETitbFHQ6AKa7WVU3RrCGhHRZFXbaXSo1Ps4Victp65a",
+    "funder_name": null,
+    "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+    "multiple": 22.48,
+    "n_trades": 7,
+    "origin": "Pump.fun",
+    "pnl_usd": 2258.1,
+    "qualified": true,
+    "realised_multiple": 22.48,
+    "source": "gmgn",
+    "still_holding_pct": 10.7,
+    "symbol": "free",
+    "tier": "10x+",
+    "total_multiple": 22.74,
+    "transferred_out": false,
+    "unrealised_usd": 26.1,
+    "usd_in": 103.81,
+    "usd_out": 2334.16,
+    "wallet": "DdvMRgByj7B6hVMzYoQow1xVShmrHMByCNnFwrN5LeDL",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-02T12:43:47.298500+00:00"
+ },
  "DfBhD6H1CcjKm5J9V2CAYmXqdQ2Nj1U9thqqPf9qkRUX": {
   "hits": [
    {
@@ -12798,6 +12832,45 @@
    "big_30d_loser"
   ],
   "removed_at": "2027-01-02T08:57:06.396040+00:00"
+ },
+ "F7ydXiVrkoJtyqpftRk9gp2MxVZUoNFfxfGguVg9UHvz": {
+  "hits": [
+   {
+    "avg_entry_mcap": 3473,
+    "first_buy_time": 1798810034,
+    "first_entry_mcap": 3473,
+    "found_at": "2027-01-02T12:43:47.298500+00:00",
+    "funder": "iGdFcQoyR2MwbXMHQskhmNsqddZ6rinsipHc4TNSdwu",
+    "funder_name": "Bybit",
+    "mint": "4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump",
+    "multiple": 6.56,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 268.64,
+    "qualified": true,
+    "realised_multiple": 6.56,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "CINDERWAKE",
+    "tier": "5x+",
+    "total_multiple": 6.56,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 49.16,
+    "usd_out": 322.57,
+    "wallet": "F7ydXiVrkoJtyqpftRk9gp2MxVZUoNFfxfGguVg9UHvz",
+    "wallet_tags": [
+     "axiom",
+     "gmgn"
+    ]
+   }
+  ],
+  "reasons": [
+   "near_bot",
+   "losing_sprayer",
+   "big_30d_loser"
+  ],
+  "removed_at": "2027-01-02T12:43:47.298500+00:00"
  },
  "F8dB2yUV5RZomaseiyZm3MECstD68BcjTQx7ZNqFwp3P": {
   "hits": [

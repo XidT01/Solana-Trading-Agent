@@ -3955,17 +3955,22 @@
    "0x6634c99b92b7359f91562f0bc8c46c88b60c467c",
    "0x6393f942d1d0640739bc72474060e454de153d19",
    "0xc1097d422439370088928221221b680be53f7b7f",
-   "0xfd587f34cfaadfec9e2cd4c73f2d0451c756a515"
+   "0xfd587f34cfaadfec9e2cd4c73f2d0451c756a515",
+   "0xcb8ab8460a49245bd15b0246e75574be46dbf284",
+   "0x56ce1fb22618e7a7922a60d81350a676c2214d80",
+   "0x27fb2916d694999c6ff3e6db2258d8e81279d831",
+   "0x8ef7966ee1c053140c87bfea86df1e52a2dda2c1",
+   "0xbf2b47dfe047ef1c77702f3f50eee72d328c69a9"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 309,
+   "zora": 314,
    "zora_creator": 1
   },
-  "near_sum": 2997,
-  "new_sum": 3000,
+  "near_sum": 3117,
+  "new_sum": 3120,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3978,7 +3983,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 50,
+  "samples": 52,
   "words": {
    "account": 8,
    "agenc": 11,
