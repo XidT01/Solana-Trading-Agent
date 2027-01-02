@@ -1111,6 +1111,38 @@
    }
   ]
  },
+ "3BuaWcuaKka1CRMPo5nEhRPNTj2NKJ2CLmRPne2WKi9Z": {
+  "hits": [
+   {
+    "avg_entry_mcap": 9551,
+    "first_buy_time": 1798867701,
+    "first_entry_mcap": 9551,
+    "found_at": "2027-01-02T12:28:47.364883+00:00",
+    "funder": "6QZqfcLnJvW3tDeKSsJTPZoACDVMCDQozoVXn8nfJ2Ws",
+    "funder_name": null,
+    "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+    "multiple": 6.88,
+    "n_trades": 7,
+    "origin": "Pump.fun",
+    "pnl_usd": 170.63,
+    "qualified": true,
+    "realised_multiple": 6.88,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "GROKBOY",
+    "tier": "5x+",
+    "total_multiple": 6.88,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 29.6,
+    "usd_out": 203.57,
+    "wallet": "3BuaWcuaKka1CRMPo5nEhRPNTj2NKJ2CLmRPne2WKi9Z",
+    "wallet_tags": [
+     "trojan"
+    ]
+   }
+  ]
+ },
  "3Crq3vrycagiNhveJ4Wg1to66C7pLcWjGMCJ17NESy9J": {
   "hits": [
    {
@@ -4781,6 +4813,39 @@
     "transferred_out": false,
     "unrealised_sol": 0.0,
     "wallet": "7k7VpvzMpDmJvRBvyBqonPpf6AANx8fXzy4NckrVowiN"
+   }
+  ]
+ },
+ "7mZz6MsrehEb2xJtZvVUJLyKdeo5yGUFhi5pMuEPGQzA": {
+  "hits": [
+   {
+    "avg_entry_mcap": 18397,
+    "first_buy_time": 1798867815,
+    "first_entry_mcap": 18397,
+    "found_at": "2027-01-02T12:28:47.364883+00:00",
+    "funder": "4KdsvcEJ2JakGhbZtMFyFZdWbt9unisT5LeCm8FmSJY3",
+    "funder_name": null,
+    "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+    "multiple": 6.2,
+    "n_trades": 9,
+    "origin": "Pump.fun",
+    "pnl_usd": 1285.89,
+    "qualified": true,
+    "realised_multiple": 6.2,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "GROKBOY",
+    "tier": "5x+",
+    "total_multiple": 6.2,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 250.89,
+    "usd_out": 1556.61,
+    "wallet": "7mZz6MsrehEb2xJtZvVUJLyKdeo5yGUFhi5pMuEPGQzA",
+    "wallet_tags": [
+     "fresh_wallet",
+     "gmgn"
+    ]
    }
   ]
  },

@@ -1,4 +1,41 @@
 {
+ "2AF5w9P6TsZk7Fddrr8QLWEHGJQgnZDUFebggRS4w1r8": {
+  "hits": [
+   {
+    "avg_entry_mcap": 25163,
+    "first_buy_time": 1798867782,
+    "first_entry_mcap": 25163,
+    "found_at": "2027-01-02T12:28:47.364883+00:00",
+    "funder": "AxiomRXZAq1Jgjj9pHmNqVP7Lhu67wLXZJZbaK87TTSk",
+    "funder_name": null,
+    "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+    "multiple": 5.53,
+    "n_trades": 5,
+    "origin": "Pump.fun",
+    "pnl_usd": 222.73,
+    "qualified": true,
+    "realised_multiple": 5.53,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "GROKBOY",
+    "tier": "5x+",
+    "total_multiple": 5.53,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 49.91,
+    "usd_out": 275.92,
+    "wallet": "2AF5w9P6TsZk7Fddrr8QLWEHGJQgnZDUFebggRS4w1r8",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "losing_sprayer",
+   "big_30d_loser"
+  ],
+  "removed_at": "2027-01-02T12:28:47.364883+00:00"
+ },
  "2Act2A3sp2UNCivjGD8DLiF8sNyxnWu225SiaZah4aHA": {
   "hits": [
    {
