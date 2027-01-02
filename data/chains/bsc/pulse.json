@@ -1915,17 +1915,23 @@
    "0x4bcd900d802938795d3bfdad593fa78f539e7777",
    "0x46e7bcb47a6933946944f7871b181f73f1354444",
    "0x4042e36498624d67ea4f2d197ffcacf3aab47777",
-   "0x80eb4b58e4ad933ea2d3ea4bc4ce18c8039e7777"
+   "0x80eb4b58e4ad933ea2d3ea4bc4ce18c8039e7777",
+   "0x47ad973b5bc0e18865c5134911cb84e551507777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 59,
+   "flap": 60,
    "fourmeme": 1
   },
-  "near_sum": 660,
-  "new_sum": 660,
+  "near_sum": 780,
+  "new_sum": 780,
   "runners": {
+   "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
+    "launchpad": "flap",
+    "peak": 398486,
+    "symbol": "POPCZ"
+   },
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
     "peak": 1120453,
@@ -1960,6 +1966,11 @@
     "launchpad": "flap",
     "peak": 211879,
     "symbol": "\u9f99\u5934"
+   },
+   "0x9f12310c1e8455eef0cfef199c333693ed1b7777": {
+    "launchpad": "flap",
+    "peak": 251184,
+    "symbol": "\u4f60\u653e\u7f8a\u8fc7\u6765\u5427"
    },
    "0xba93d4edb16c703be08ad85b80fd4bb583407777": {
     "launchpad": "flap_pool_launch",
@@ -2047,7 +2058,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 11,
+  "samples": 13,
   "words": {
    "aid": 1,
    "ant": 1,
@@ -2073,6 +2084,7 @@
    "mutant": 1,
    "nft": 1,
    "pluto": 1,
+   "popcz": 2,
    "qq1139763055": 1,
    "qune": 1,
    "return": 1,
@@ -2087,8 +2099,7 @@
    "suncoin": 1,
    "thunder": 2,
    "uponly": 2,
-   "wfai": 6,
-   "yang": 1
+   "wfai": 6
   }
  }
 }

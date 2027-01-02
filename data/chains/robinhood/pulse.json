@@ -419,17 +419,18 @@
    "0x31dd995efd50699d6081a0a738868584364f991d",
    "0xa2f56346d6336bcb0fee7c9ac5fcd59773081c54",
    "0xf8ac2ccc8418315995ee4ef8e22cc7bbfc867495",
-   "0x7d53ea2b6ccd5ef89e734f289f3d35fa8520cb01"
+   "0x7d53ea2b6ccd5ef89e734f289f3d35fa8520cb01",
+   "0xfe68ba8e8aae8efd6095cd94a6dad2829e79632c"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 2,
    "o1": 1,
-   "pons": 2
+   "pons": 3
   },
-  "near_sum": 313,
-  "new_sum": 660,
+  "near_sum": 372,
+  "new_sum": 780,
   "runners": {
    "0x211e89b908c1bbf46f1d340f5361a78900999797": {
     "launchpad": "pons_v2",
@@ -442,7 +443,7 @@
     "symbol": "HEYROBIN"
    }
   },
-  "samples": 11,
+  "samples": 13,
   "words": {
    "bhutan": 1,
    "bstr": 1,
@@ -451,7 +452,7 @@
    "hollyhood": 1,
    "irkvia": 1,
    "nemotron": 2,
-   "ponsify": 1,
+   "ponsify": 2,
    "strategy": 1,
    "vietnamese": 1,
    "vnd": 1
