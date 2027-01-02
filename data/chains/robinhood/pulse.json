@@ -421,7 +421,8 @@
    "0xf8ac2ccc8418315995ee4ef8e22cc7bbfc867495",
    "0x7d53ea2b6ccd5ef89e734f289f3d35fa8520cb01",
    "0xfe68ba8e8aae8efd6095cd94a6dad2829e79632c",
-   "0xae9ebb48cfaf1e99c90fbfa40ef54d2a0e001e18"
+   "0xae9ebb48cfaf1e99c90fbfa40ef54d2a0e001e18",
+   "0x8150042b33c9cd04ee932e0998b8aa77f14fa72e"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
@@ -429,14 +430,14 @@
    "clanker": 2,
    "longxyz": 1,
    "o1": 1,
-   "pons": 3
+   "pons": 4
   },
-  "near_sum": 1622,
-  "new_sum": 3240,
+  "near_sum": 1682,
+  "new_sum": 3360,
   "runners": {
    "0x211e89b908c1bbf46f1d340f5361a78900999797": {
     "launchpad": "pons_v2",
-    "peak": 167835,
+    "peak": 186674,
     "symbol": "NEMOTRON"
    },
    "0x8accf7fc603585775b6703be1077ccdc8aa645a9": {
@@ -445,7 +446,7 @@
     "symbol": "HEYROBIN"
    }
   },
-  "samples": 54,
+  "samples": 56,
   "words": {
    "bhutan": 1,
    "bstr": 1,
@@ -457,6 +458,8 @@
    "irkvia": 1,
    "nemotron": 2,
    "ponsify": 2,
+   "sfox": 1,
+   "shibafoxai": 1,
    "strategy": 1,
    "vietnamese": 1,
    "vnd": 1

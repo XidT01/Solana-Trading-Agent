@@ -3004,14 +3004,40 @@
     "wallet_tags": [
      "gmgn"
     ]
+   },
+   {
+    "avg_entry_mcap": 15288,
+    "first_buy_time": 1798896320,
+    "first_entry_mcap": 15288,
+    "found_at": "2027-01-02T13:58:47.660198+00:00",
+    "funder": "ERjvbVse2ekXqKxP3ZvqXtFWx94kNpMoj6PqnJfaxgja",
+    "funder_name": null,
+    "mint": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+    "multiple": 5.75,
+    "n_trades": 11,
+    "origin": "Pump.fun",
+    "pnl_usd": 974.19,
+    "qualified": true,
+    "realised_multiple": 5.75,
+    "source": "gmgn",
+    "still_holding_pct": 26.9,
+    "symbol": "XGames",
+    "tier": "5x+",
+    "total_multiple": 8.76,
+    "transferred_out": false,
+    "unrealised_usd": 592.79,
+    "usd_in": 197.19,
+    "usd_out": 1134.76,
+    "wallet": "5Jj91nTb2CnTS4TTemgyCcy2kfSyMsPBsMXMn6djLR9n",
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ],
   "reasons": [
-   "near_bot",
-   "losing_sprayer",
-   "big_30d_loser"
+   "near_bot"
   ],
-  "removed_at": "2027-01-01T12:26:32.622406+00:00"
+  "removed_at": "2027-01-02T13:58:47.660198+00:00"
  },
  "5MLq6eUXA9G5cmT2TsnQLCSkD5VpaY9seibgVL3TMSH9": {
   "hits": [
@@ -3614,6 +3640,40 @@
    "near_bot"
   ],
   "removed_at": "2027-01-01T23:40:06.690683+00:00"
+ },
+ "62hzK5qqYZPzuNoPCoqk25pFiiqoeNZNaddnQCLQGbaZ": {
+  "hits": [
+   {
+    "avg_entry_mcap": 16523,
+    "first_buy_time": 1798719610,
+    "first_entry_mcap": 16523,
+    "found_at": "2026-12-31T13:13:06.473061+00:00",
+    "funder": "5F1seMKUqSNhv45f6FhB2cFmgJbk8U1avJw7M6TexUq1",
+    "funder_name": null,
+    "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+    "multiple": 14.66,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 541.37,
+    "qualified": true,
+    "realised_multiple": 14.66,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "GABL",
+    "tier": "10x+",
+    "total_multiple": 14.66,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 39.64,
+    "usd_out": 581.2,
+    "wallet": "62hzK5qqYZPzuNoPCoqk25pFiiqoeNZNaddnQCLQGbaZ",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "rug_only"
+  ],
+  "removed_at": "2027-01-02T13:43:47.160765+00:00"
  },
  "653EgcNJHJHPZdugiTgUqFNqotkwQiVsBb3ZFTHgaV1s": {
   "hits": [
@@ -8852,6 +8912,42 @@
    "lottery_ticket"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "BCWvAox5zaVXDSShJdaqDeSg2tzweEbrErT2SqQSnNum": {
+  "hits": [
+   {
+    "avg_entry_mcap": 13992,
+    "first_buy_time": 1798896275,
+    "first_entry_mcap": 13992,
+    "found_at": "2027-01-02T13:58:47.660198+00:00",
+    "funder": "Cc3bpPzUvgAzdW9Nv7dUQ8cpap8Xa7ujJgLdpqGrTCu6",
+    "funder_name": null,
+    "mint": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+    "multiple": 6.55,
+    "n_trades": 3,
+    "origin": "Pump.fun",
+    "pnl_usd": 269.84,
+    "qualified": true,
+    "realised_multiple": 6.55,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "XGames",
+    "tier": "5x+",
+    "total_multiple": 6.55,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 48.76,
+    "usd_out": 319.55,
+    "wallet": "BCWvAox5zaVXDSShJdaqDeSg2tzweEbrErT2SqQSnNum",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "near_bot",
+   "losing_sprayer",
+   "big_30d_loser"
+  ],
+  "removed_at": "2027-01-02T13:58:47.660198+00:00"
  },
  "BERTV9KwGNz41PiAaEub6JWAWmLDCj6o7kPDVopJ85oe": {
   "hits": [
@@ -15360,6 +15456,42 @@
    "lottery_ticket"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "HgExUFKQy3VBkAm3MbkxzSYMJoygWb7X2mz86ZbnJj3G": {
+  "hits": [
+   {
+    "avg_entry_mcap": 13672,
+    "first_buy_time": 1798896196,
+    "first_entry_mcap": 13672,
+    "found_at": "2027-01-02T13:58:47.660198+00:00",
+    "funder": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+    "funder_name": null,
+    "mint": "2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump",
+    "multiple": 5.65,
+    "n_trades": 7,
+    "origin": "Pump.fun",
+    "pnl_usd": 494.43,
+    "qualified": true,
+    "realised_multiple": 5.65,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "XGames",
+    "tier": "5x+",
+    "total_multiple": 5.65,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 109.08,
+    "usd_out": 616.42,
+    "wallet": "HgExUFKQy3VBkAm3MbkxzSYMJoygWb7X2mz86ZbnJj3G",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "near_bot"
+  ],
+  "removed_at": "2027-01-02T13:58:47.660198+00:00"
  },
  "HhV9JN5AaCJYZuZrT8mmjWvuRbNCtpZSXMTpr7w51Xz3": {
   "hits": [
