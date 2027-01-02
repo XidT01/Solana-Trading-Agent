@@ -14267,14 +14267,40 @@
     "wallet_tags": [
      "gmgn"
     ]
+   },
+   {
+    "avg_entry_mcap": 16886,
+    "first_buy_time": 1798776211,
+    "first_entry_mcap": 16886,
+    "found_at": "2027-01-02T05:27:06.664752+00:00",
+    "funder": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+    "funder_name": null,
+    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+    "multiple": 5.79,
+    "n_trades": 2,
+    "origin": "Pump.fun",
+    "pnl_usd": 195.75,
+    "qualified": true,
+    "realised_multiple": 5.79,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AGENT4",
+    "tier": "5x+",
+    "total_multiple": 5.79,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 41.55,
+    "usd_out": 240.72,
+    "wallet": "HC7UihENLqfGJtW6dfmKdwtPsAn1q8mdA3ZvJExbTPYC",
+    "wallet_tags": [
+     "gmgn"
+    ]
    }
   ],
   "reasons": [
-   "near_bot",
-   "losing_sprayer",
-   "big_30d_loser"
+   "near_bot"
   ],
-  "removed_at": "2027-01-01T12:26:32.622406+00:00"
+  "removed_at": "2027-01-02T05:27:06.664752+00:00"
  },
  "HDQ6xixkvP1EgnjDkv4ZZon7o6TAnDDFcy5e8msZ1bnZ": {
   "hits": [

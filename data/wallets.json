@@ -6016,32 +6016,6 @@
  "9bREBjcx6de2d19FH2hFmgNP1cLukdBNWaXcVWVYPSzj": {
   "hits": [
    {
-    "avg_entry_mcap": 8970,
-    "first_buy_time": 1798775707,
-    "first_entry_mcap": 8970,
-    "found_at": "2027-01-01T11:23:11.244516+00:00",
-    "funder": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
-    "funder_name": "Binance",
-    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
-    "multiple": 5.2,
-    "n_trades": 7,
-    "origin": "Pump.fun",
-    "pnl_usd": 213.93,
-    "qualified": true,
-    "realised_multiple": 5.2,
-    "source": "gmgn",
-    "still_holding_pct": 16.9,
-    "symbol": "AGENT4",
-    "tier": "5x+",
-    "total_multiple": 6.51,
-    "transferred_out": false,
-    "unrealised_usd": 64.28,
-    "usd_in": 49.21,
-    "usd_out": 255.94,
-    "wallet": "9bREBjcx6de2d19FH2hFmgNP1cLukdBNWaXcVWVYPSzj",
-    "wallet_tags": []
-   },
-   {
     "avg_entry_mcap": 8297,
     "first_buy_time": 1798774587,
     "first_entry_mcap": 8297,
@@ -6064,6 +6038,32 @@
     "unrealised_usd": 341.5,
     "usd_in": 49.23,
     "usd_out": 256.95,
+    "wallet": "9bREBjcx6de2d19FH2hFmgNP1cLukdBNWaXcVWVYPSzj",
+    "wallet_tags": []
+   },
+   {
+    "avg_entry_mcap": 8966,
+    "first_buy_time": 1798775707,
+    "first_entry_mcap": 8966,
+    "found_at": "2027-01-01T11:23:11.244516+00:00",
+    "funder": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+    "funder_name": "Binance",
+    "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+    "multiple": 6.02,
+    "n_trades": 8,
+    "origin": "Pump.fun",
+    "pnl_usd": 245.55,
+    "qualified": true,
+    "realised_multiple": 6.02,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "AGENT4",
+    "tier": "5x+",
+    "total_multiple": 6.02,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 49.21,
+    "usd_out": 296.0,
     "wallet": "9bREBjcx6de2d19FH2hFmgNP1cLukdBNWaXcVWVYPSzj",
     "wallet_tags": []
    }
@@ -12353,9 +12353,9 @@
  "J7g1e32LFWf1jRJLfZ3bU7fe6adVv1Gnwvu14rqkU2nS": {
   "hits": [
    {
-    "avg_entry_mcap": 23026,
+    "avg_entry_mcap": 23017,
     "first_buy_time": 1798776692,
-    "first_entry_mcap": 23026,
+    "first_entry_mcap": 23017,
     "found_at": "2027-01-01T11:23:11.244516+00:00",
     "funder": "2AQdpHJ2JpcEgPiATUXjQxA8QmafFegfQwSLWSprPicm",
     "funder_name": "Coinbase Hot Wallet",
