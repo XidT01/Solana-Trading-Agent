@@ -3786,7 +3786,7 @@
   "coins_traded": 4,
   "losses": 0,
   "period": "30d",
-  "profiled_at": "2027-01-01T05:04:31.121720+00:00",
+  "profiled_at": "2027-01-02T05:12:06.284067+00:00",
   "realised_pnl_usd": 427.88,
   "source": "gmgn",
   "swaps": 7,
@@ -7318,19 +7318,19 @@
   "big_wins": 0,
   "bot": false,
   "bot_tagged": false,
-  "coins_traded": 19,
-  "losses": 8,
+  "coins_traded": 94,
+  "losses": 49,
   "period": "30d",
-  "profiled_at": "2027-01-01T04:49:30.967644+00:00",
-  "realised_pnl_usd": 126.5,
+  "profiled_at": "2027-01-02T04:57:07.088945+00:00",
+  "realised_pnl_usd": 207.73,
   "source": "gmgn",
-  "swaps": 77,
+  "swaps": 228,
   "tags": [
    "arbitrager",
    "pumpfun"
   ],
-  "win_rate": 0.385,
-  "wins": 11
+  "win_rate": 0.21,
+  "wins": 45
  },
  "9cE8KiWxQao3bWihohjzFhFmJV3632tXorKxWojUEoET": {
   "big_wins": 0,
