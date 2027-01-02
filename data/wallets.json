@@ -94,6 +94,39 @@
    }
   ]
  },
+ "22WjtRbMrgWD3wj38nZKGnhumw9rpc9yJPw36Env9vgJ": {
+  "hits": [
+   {
+    "avg_entry_mcap": 23812,
+    "first_buy_time": 1798835891,
+    "first_entry_mcap": 23812,
+    "found_at": "2027-01-02T03:40:08.018549+00:00",
+    "funder": "AxiomRXZAq1Jgjj9pHmNqVP7Lhu67wLXZJZbaK87TTSk",
+    "funder_name": null,
+    "mint": "6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT",
+    "multiple": 5.16,
+    "n_trades": 8,
+    "origin": "meteora_virtual_curve",
+    "pnl_usd": 394.03,
+    "qualified": true,
+    "realised_multiple": 5.16,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u039e",
+    "tier": "5x+",
+    "total_multiple": 5.16,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 95.85,
+    "usd_out": 494.73,
+    "wallet": "22WjtRbMrgWD3wj38nZKGnhumw9rpc9yJPw36Env9vgJ",
+    "wallet_tags": [
+     "axiom",
+     "padre"
+    ]
+   }
+  ]
+ },
  "26b8Qf4Vm8u1frRuHWNXbFcH3GqDnoGYGQjjviCP4YMP": {
   "hits": [
    {
@@ -10605,6 +10638,39 @@
     "wallet": "Fe5TBEJFjMVmc6tCGGd8DKqsFYiZaNbQaNMX6vgGMV8j",
     "wallet_tags": [
      "padre"
+    ]
+   }
+  ]
+ },
+ "FkXBd9Qk4vPXZRL8GKRnsuSAJR5ou7pssdDWLjgnhJeZ": {
+  "hits": [
+   {
+    "avg_entry_mcap": 5259,
+    "first_buy_time": 1798834014,
+    "first_entry_mcap": 5259,
+    "found_at": "2027-01-02T03:40:08.018549+00:00",
+    "funder": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+    "funder_name": null,
+    "mint": "6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT",
+    "multiple": 5.37,
+    "n_trades": 3,
+    "origin": "meteora_virtual_curve",
+    "pnl_usd": 284.86,
+    "qualified": true,
+    "realised_multiple": 5.37,
+    "source": "gmgn",
+    "still_holding_pct": 37.5,
+    "symbol": "\u039e",
+    "tier": "5x+",
+    "total_multiple": 9.64,
+    "transferred_out": false,
+    "unrealised_usd": 259.7,
+    "usd_in": 60.83,
+    "usd_out": 326.71,
+    "wallet": "FkXBd9Qk4vPXZRL8GKRnsuSAJR5ou7pssdDWLjgnhJeZ",
+    "wallet_tags": [
+     "gmgn",
+     "photon"
     ]
    }
   ]

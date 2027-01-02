@@ -3776,16 +3776,24 @@
    "0x0efd4c25f1c22463cd9b8187f3d14fc6c70c903d",
    "0x03d69ef641a711344297d2d0ce779244464a298a",
    "0xfea66c215508fe977427ae092d5df13fcbef622d",
-   "0x51c5f73f6aa871c3286565e29099e0e09de04bd8"
+   "0x51c5f73f6aa871c3286565e29099e0e09de04bd8",
+   "0xffafdd607cfba4854c2cd0e1c75388ddd1166b89",
+   "0xa3fe855b96e4f0e6cde8e714fd5ed4c5653bac09",
+   "0xe0f221a1f1ce77dc51a435657f9f1fc2ff168388",
+   "0xafca481412c3cb6e0260c20af580a617a81faa05",
+   "0x0494159d571fa96bea0cf3cbf91cddb17edf98fa",
+   "0xa7fb16339f55fa4c004fb500368d4d965b83f841",
+   "0x268ca2f2788be086af87f488e405c8834e3d8d4b",
+   "0x35a88494858ed5055998a2afd6175b3a6057dc20"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "zora": 131,
+   "zora": 139,
    "zora_creator": 1
   },
-  "near_sum": 779,
-  "new_sum": 780,
+  "near_sum": 898,
+  "new_sum": 900,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3798,7 +3806,7 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 13,
+  "samples": 15,
   "words": {
    "agenc": 9,
    "cat": 3,
@@ -3834,10 +3842,10 @@
    "this": 6,
    "trench": 3,
    "united": 2,
-   "war": 23,
+   "war": 26,
    "warcoin": 17,
    "will": 6,
-   "world": 16,
+   "world": 17,
    "wwiii": 4,
    "year": 2
   }

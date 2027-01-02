@@ -8244,6 +8244,42 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "AqJc4PnMbsL82iWt6Fk3jiaNz3Bt5ckftJaL5ZUxQcHs": {
+  "hits": [
+   {
+    "avg_entry_mcap": 8566,
+    "first_buy_time": 1798834160,
+    "first_entry_mcap": 8566,
+    "found_at": "2027-01-02T03:40:08.018549+00:00",
+    "funder": "4z5eqB7kyoaS8m3NaL5CdwMQzqPV7dh6X6fLGjV7tPFt",
+    "funder_name": null,
+    "mint": "6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT",
+    "multiple": 5.65,
+    "n_trades": 15,
+    "origin": "meteora_virtual_curve",
+    "pnl_usd": 1006.88,
+    "qualified": true,
+    "realised_multiple": 5.65,
+    "source": "gmgn",
+    "still_holding_pct": 19.6,
+    "symbol": "\u039e",
+    "tier": "5x+",
+    "total_multiple": 7.02,
+    "transferred_out": false,
+    "unrealised_usd": 288.09,
+    "usd_in": 210.57,
+    "usd_out": 1190.34,
+    "wallet": "AqJc4PnMbsL82iWt6Fk3jiaNz3Bt5ckftJaL5ZUxQcHs",
+    "wallet_tags": [
+     "photon"
+    ]
+   }
+  ],
+  "reasons": [
+   "big_30d_loser"
+  ],
+  "removed_at": "2027-01-02T03:40:08.018549+00:00"
+ },
  "AsEqwGCNfnB4LK7ewMGc9i9LJ1nsQRNzBGrADY1GNm8Z": {
   "hits": [
    {
@@ -15193,6 +15229,42 @@
    "big_30d_loser"
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
+ },
+ "Ubh7TewtgqjevdzPzaXA5FZx9RezTk6dfoyvk8x2WMg": {
+  "hits": [
+   {
+    "avg_entry_mcap": 23235,
+    "first_buy_time": 1798835542,
+    "first_entry_mcap": 23235,
+    "found_at": "2027-01-02T03:40:08.018549+00:00",
+    "funder": "6wYP37hvEeJTKEhywCtDktWVMyenuWfbgReUZ45t9ZSe",
+    "funder_name": null,
+    "mint": "6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT",
+    "multiple": 5.77,
+    "n_trades": 13,
+    "origin": "meteora_virtual_curve",
+    "pnl_usd": 185.24,
+    "qualified": true,
+    "realised_multiple": 5.77,
+    "source": "gmgn",
+    "still_holding_pct": 0.0,
+    "symbol": "\u039e",
+    "tier": "5x+",
+    "total_multiple": 5.77,
+    "transferred_out": false,
+    "unrealised_usd": 0.0,
+    "usd_in": 38.84,
+    "usd_out": 224.24,
+    "wallet": "Ubh7TewtgqjevdzPzaXA5FZx9RezTk6dfoyvk8x2WMg",
+    "wallet_tags": [
+     "axiom"
+    ]
+   }
+  ],
+  "reasons": [
+   "near_bot"
+  ],
+  "removed_at": "2027-01-02T03:40:08.018549+00:00"
  },
  "X7NMrHCwqtYEXHS4VV64aUHab5mRi5wgsDTpB1RMSSH": {
   "hits": [
