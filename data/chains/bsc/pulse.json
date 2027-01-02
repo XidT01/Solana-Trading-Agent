@@ -1923,8 +1923,8 @@
    "flap": 59,
    "fourmeme": 1
   },
-  "near_sum": 60,
-  "new_sum": 60,
+  "near_sum": 180,
+  "new_sum": 180,
   "runners": {
    "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
     "launchpad": "flap",
@@ -2011,10 +2011,20 @@
     "peak": 153867,
     "symbol": "\u8d22\u8fd0\u98de\u7f8a"
    },
+   "0xca52000000000000000000c4d7c7737f70797777": {
+    "launchpad": "flap_pve",
+    "peak": 342285,
+    "symbol": "520"
+   },
    "0xca52000000000000000000e0dc65b0ade8c47777": {
     "launchpad": "flap_pve",
     "peak": 262513,
     "symbol": "\u8715\u53d8"
+   },
+   "0xca52000000000000000000ff3adce1d919ed7777": {
+    "launchpad": "flap_pve",
+    "peak": 287078,
+    "symbol": "AudaCity"
    },
    "0xd59714013890e6615cc1a5eb1764d3223e0f7777": {
     "launchpad": "flap",
@@ -2032,10 +2042,11 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 1,
+  "samples": 3,
   "words": {
    "aid": 1,
    "ant": 1,
+   "audacity": 2,
    "auspicious": 1,
    "ave": 4,
    "burn": 1,
@@ -2053,6 +2064,7 @@
    "happy2027": 1,
    "hold": 1,
    "mao": 1,
+   "moonbase": 2,
    "mutant": 1,
    "nft": 1,
    "pluto": 1,
