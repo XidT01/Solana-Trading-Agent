@@ -1917,16 +1917,17 @@
    "0x4042e36498624d67ea4f2d197ffcacf3aab47777",
    "0x80eb4b58e4ad933ea2d3ea4bc4ce18c8039e7777",
    "0x47ad973b5bc0e18865c5134911cb84e551507777",
-   "0xae14100ba47435fc26fe7b3f280867c25e4e7777"
+   "0xae14100ba47435fc26fe7b3f280867c25e4e7777",
+   "0xbe76f68d1581af8b0e36431545bdb89f64607777"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "flap": 61,
+   "flap": 62,
    "fourmeme": 1
   },
-  "near_sum": 2098,
-  "new_sum": 2100,
+  "near_sum": 2158,
+  "new_sum": 2160,
   "runners": {
    "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
     "launchpad": "flap",
@@ -2008,6 +2009,11 @@
     "peak": 408132,
     "symbol": "SUMMER"
    },
+   "0xca520000000000000000006a4ae433c4775c7777": {
+    "launchpad": "flap_pve",
+    "peak": 202703,
+    "symbol": "Koko"
+   },
    "0xca5200000000000000000072d6bfed53c0c07777": {
     "launchpad": "flap_pve",
     "peak": 966541,
@@ -2064,7 +2070,7 @@
     "symbol": "Ave\u4eba\u751f"
    }
   },
-  "samples": 35,
+  "samples": 36,
   "words": {
    "aid": 1,
    "ant": 1,
@@ -2082,9 +2088,10 @@
    "fox": 1,
    "fun": 1,
    "gmc": 3,
-   "goat": 1,
+   "goat": 3,
    "happy2027": 1,
    "hold": 1,
+   "koko": 2,
    "mao": 1,
    "moonbase": 2,
    "mutant": 1,
@@ -2102,7 +2109,6 @@
    "sock": 2,
    "sockcoin": 2,
    "summer": 2,
-   "suncoin": 1,
    "thunder": 2,
    "uponly": 2,
    "wfai": 6

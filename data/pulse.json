@@ -14957,17 +14957,28 @@
    "H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump",
    "7cgXz2nbQhxouCDVKJttCewha6Fe5ZAu72nppDSrzVEn",
    "amL375c4HUJtx2X3ss6ZuKsEPAAdJgVLt6uX5HXi9J7",
-   "vZ2SQ5MSsUVSitsULn6ccrUfTucYXbKPVE3KSUcpump"
+   "vZ2SQ5MSsUVSitsULn6ccrUfTucYXbKPVE3KSUcpump",
+   "9JNBEe7xJJ4G9LCwVatQ62eDTphhWRnK6n3ZGVRB2mWJ",
+   "AbAyEVNfpCTe7khZpKd7mbGgqEuNHjF1njKKPVzeg7ab",
+   "HX2fEDf4ccBhhv4HsWJt29z2srpsDZR9TgsyoXmTpump",
+   "G7Y688Bmb79fUtdQnwbKBqP67TNNb8S2w8AWskkffTtb",
+   "5GKrW7xBCngoU6EnfGUB1HuM3SaKDe62zL5ozCHWm5Sh",
+   "7cS7WerJoM6yeFFdPuq2g3GpfcGzhwXk5nAq6aFyLSni",
+   "FXfYmyakfVoRdNKxQ2srd3RvbZ4tz1eFXw6pGdKq4kyV",
+   "8bzwnPYDosuTbAseHMUaQoFdQwij94xEuq7TapZzFsJv",
+   "4FU5tazLbDT2C5fGzQDvCUByBvkqjEtNQnJduLHSYU4A",
+   "j1niXfGLxkMgdgRiRwC14yf66GMeiDUYBQMchDeZ46c",
+   "ELBpRacat1JEurEk86JFHnVB4oCDiTLpVfGwzenmi7D1"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
-   "Pump.fun": 204,
-   "meteora_virtual_curve": 568,
+   "Pump.fun": 206,
+   "meteora_virtual_curve": 577,
    "pump_mayhem": 81
   },
-  "near_sum": 2100,
-  "new_sum": 2100,
+  "near_sum": 2160,
+  "new_sum": 2160,
   "runners": {
    "2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": {
     "launchpad": "Pump.fun",
@@ -15003,6 +15014,11 @@
     "launchpad": "Pump.fun",
     "peak": 736022,
     "symbol": "PEPEF"
+   },
+   "4ZPbNAawgPg5smRREXyYTQEaxZ8K4YbPgoHWQvHLpump": {
+    "launchpad": "Pump.fun",
+    "peak": 194776,
+    "symbol": "TACR"
    },
    "4emkvbZEAqyjCCE38SSrduArgkQUKGMQfY7yjNMxpump": {
     "launchpad": "Pump.fun",
@@ -15098,6 +15114,11 @@
     "launchpad": "Pump.fun",
     "peak": 2515453,
     "symbol": "SIR"
+   },
+   "9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump": {
+    "launchpad": "Pump.fun",
+    "peak": 132094,
+    "symbol": "didi"
    },
    "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump": {
     "launchpad": "Pump.fun",
@@ -15275,7 +15296,7 @@
     "symbol": "Peace"
    }
   },
-  "samples": 35,
+  "samples": 36,
   "words": {
    "acn": 7,
    "blub": 22,
@@ -15288,29 +15309,29 @@
    "comedian": 7,
    "diablo": 5,
    "drowned": 8,
-   "greg": 11,
+   "greg": 13,
    "grok": 30,
    "grokboy": 30,
    "here": 8,
    "improving": 19,
    "iran": 14,
    "kilroy": 8,
-   "livewar": 54,
+   "livewar": 56,
    "meme": 8,
    "memes": 7,
    "mrfrog": 7,
-   "news": 14,
+   "news": 16,
    "not": 7,
    "paradigm": 9,
    "peace": 40,
    "reliquary": 15,
    "room": 10,
-   "self": 29,
+   "self": 31,
    "spread": 7,
    "tree": 21,
    "trumpedo": 7,
    "utopia": 9,
-   "war": 86,
+   "war": 87,
    "warcoin": 37,
    "was": 8,
    "willow": 21,

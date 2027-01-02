@@ -3898,17 +3898,21 @@
    "0x3d80634970f63105c476430fddf02d89b87f4e73",
    "0x6722bea3a89208d5cd94101e6aadf9a73c448f27",
    "0x4b663eda215b781ef824425af65fc7a6f83efd74",
-   "0x43cecb690e1a5c957e298c8b3a870e145690f43e"
+   "0x43cecb690e1a5c957e298c8b3a870e145690f43e",
+   "0x26ce66b5f1c9ced2895d1c91a563f5a0924be378",
+   "0x0410133e2853375bfd2abb6fe2fae070d5e47e6c",
+   "0xdf867e89baea0025b61955b3d157d05b84644e19",
+   "0x0c68cd8dd2fb916d85cca4f32ef230e5955c1d57"
   ],
   "hold_n": 0,
   "hold_sum": 0.0,
   "launchpads": {
    "clanker": 1,
-   "zora": 252,
+   "zora": 256,
    "zora_creator": 1
   },
-  "near_sum": 2097,
-  "new_sum": 2100,
+  "near_sum": 2157,
+  "new_sum": 2160,
   "runners": {
    "0x8b6066fca432d178dcd4f8d924f6b9a54cf3cccc": {
     "launchpad": "clanker",
@@ -3921,13 +3925,13 @@
     "symbol": "NEWEDEN"
    }
   },
-  "samples": 35,
+  "samples": 36,
   "words": {
-   "account": 7,
+   "account": 8,
    "agenc": 11,
    "american": 4,
    "chan": 10,
-   "crypto": 12,
+   "crypto": 13,
    "digital": 9,
    "dof": 4,
    "dor": 5,
@@ -3943,14 +3947,14 @@
    "meme": 10,
    "oil": 29,
    "peace": 15,
-   "reserve": 27,
+   "reserve": 28,
    "soar": 4,
    "spread": 8,
    "strategic": 4,
    "system": 4,
-   "tacr": 7,
+   "tacr": 8,
    "this": 6,
-   "trump": 7,
+   "trump": 8,
    "trust": 4,
    "ugr": 4,
    "united": 12,
