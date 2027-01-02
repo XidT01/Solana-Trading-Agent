@@ -1616,8 +1616,8 @@
    "flap": 65,
    "fourmeme": 11
   },
-  "near_sum": 5398,
-  "new_sum": 5400,
+  "near_sum": 5458,
+  "new_sum": 5460,
   "runners": {
    "0x1c049fbaecec99a4a22c81c41a1ca882b5167777": {
     "launchpad": "flap",
@@ -1810,7 +1810,7 @@
     "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
    }
   },
-  "samples": 90,
+  "samples": 91,
   "words": {
    "aid": 1,
    "audacity": 2,
@@ -1852,6 +1852,226 @@
    "wfai": 6,
    "world": 1,
    "zkore": 2
+  }
+ },
+ "2027-01-02": {
+  "graduated": [
+   "0x11a7df9f24627be1a3788828534af444fac17777",
+   "0xbff139a69de4f9981d7252b5891e7b37a42b7777",
+   "0x9f46c7e5f1e9273e822a0bb54beb3d8d35587777",
+   "0xe233f71da18808f06e3b2203f8b4c4d1cd407777",
+   "0x0573baaf45e23c343ec21b6dc1c907df0c457777",
+   "0xae220b9679637ea2489c9d20b1716d6999217777",
+   "0x4ac5ea69fc270dca009436f2cd9c8a1903fe7777",
+   "0x44d4e4d508b7ba419c70c19c7988235e1a087777",
+   "0x41de860ee77fd9210d8e206bb35fa4e6fc187777",
+   "0x341bded82c4920e404ef83a159ccb77723137777",
+   "0x694586c2599285ba42cd141fe654493113e27777",
+   "0xf8a40ef58141b7954e96f24c59db3aa3d9447777",
+   "0x1744548e6fd3c2d44999dc34bb55bedd31bc7777",
+   "0x99bda8b81504b82aa5903c6e8350eda6f7777777",
+   "0xf0ace9fc82ee1c6d792af01d064c0ee0dfc27777",
+   "0x38e270111daffd744f3d06940225923abdd57777",
+   "0xcb7bb9280bd4e7abd089dcb8efcc1a1602617777",
+   "0x95c8f2b04dfd959b50963b86e0e235ad07397777",
+   "0x50644c40ab0b92323e77adcb3381c66f9af77777",
+   "0x655722498b04b19d69ce463f868dc3ac353a7777",
+   "0xa73c1416151434a60ecd6e16d2bae1e5b6817777",
+   "0x11036c3cc8263ad0805b3c106e217a4f440c7777",
+   "0xf11aba85a4209beed51fdcc91f229e757c3f7777",
+   "0xf7a09d3bdb9634c5a4db6a7320a5bacb4a4e7777",
+   "0x6b38ba3860c437c64938dae7191df39bacf67777",
+   "0xfdc1694ed014b38372ee54a854371a7581157777",
+   "0xcd494c481755d433abf90a25e4e03d4a92707777",
+   "0x9eb7bd28a1368b3dced8146b17c50d99db017777",
+   "0x858fdd32e0cb69d6ba5c404da71c74e8f0bc7777",
+   "0xb1c3e61e7b918029c8b1c61eb0a6ae0d04387777",
+   "0xc77899f010c10e82b2f0bceee3ff763b6e147777",
+   "0xd3092df38c869e3049906c31425181e110c77777",
+   "0x35cc020a0895cf50071d5de729d3f0bfbe367777",
+   "0x31a29a0be2bcbb9ff6d04144f250001f1a757777",
+   "0xb46bc0b16f84d87685f727bdabd572000e057777",
+   "0x2e3a82a26303e0b2a64edb2dfda1b47f3f5d7777",
+   "0xd316c3070ea91676e2a9b169b615e93f0dc87777",
+   "0x6b2210e633fd0cdad6fd880cf6e2737168d67777",
+   "0xc4ce217dfe04392e65ed0ac7bd85d3c8c37a7777",
+   "0xd72ecc1ed832d56b0a9f01970c1593a0ee187777",
+   "0xb3507dd7ecf2617991647b4145c1d3a0dd607777",
+   "0x8335eb5bc34a227abd497390c0b91563fa7b7777",
+   "0xf076c0e1051564aa06155cb6e9c0e191f6997777",
+   "0xb146acce4d53d7c0719fe997b6d2fd8e4ecc7777",
+   "0x966350300ffb8500a4fa33ce4866b93043a17777",
+   "0x8db150b0752d02d0cd5c5d952ebfcf666ca87777",
+   "0xfcc3e5a86c1d477b8c728f42fe52406f2d287777",
+   "0xffb1ccd23de0260c8c45dbfc480c0667b0ee7777",
+   "0x942ecd745caa5a8d72a8826b8200a839da297777",
+   "0x090be4a5f65b4a0f462ea33932fc3b42d1897777",
+   "0x07ccfec67a19a469dccd47f26ec74dbb2f277777",
+   "0x874a4ff2f539f04cd281fff11780ac5f18c37777",
+   "0x6ff4c1711c772f5422e573eb355c783673297777",
+   "0x692609f8fc5a83c5e427c90ed4a99e39edfe7777",
+   "0xd9ad3513b0c077bd1ff302e5bd7169f91afc7777",
+   "0xaa84dd1963180bd8bd00c58888cfbec597d27777",
+   "0x4bcd900d802938795d3bfdad593fa78f539e7777",
+   "0x46e7bcb47a6933946944f7871b181f73f1354444",
+   "0x4042e36498624d67ea4f2d197ffcacf3aab47777",
+   "0x80eb4b58e4ad933ea2d3ea4bc4ce18c8039e7777"
+  ],
+  "hold_n": 0,
+  "hold_sum": 0.0,
+  "launchpads": {
+   "flap": 59,
+   "fourmeme": 1
+  },
+  "near_sum": 60,
+  "new_sum": 60,
+  "runners": {
+   "0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777": {
+    "launchpad": "flap",
+    "peak": 1120453,
+    "symbol": "\u7f8a\u7f8a\u5f97\u4ebf"
+   },
+   "0x24370adf0326a4261c92a3d2c173fa9062d8ffff": {
+    "launchpad": "fourmeme",
+    "peak": 491851,
+    "symbol": "\u5584\u7f8e\u7965"
+   },
+   "0x2444688daf3ab61010a4cd330773cedf33117777": {
+    "launchpad": "flap",
+    "peak": 1593116,
+    "symbol": "\u5927\u7ed3\u679c"
+   },
+   "0x5c20a08283df2be89991a13e9b9f0e51111e7777": {
+    "launchpad": "flap",
+    "peak": 434607,
+    "symbol": "\u7267\u7f8a\u4eba"
+   },
+   "0x8b35a2f18fb7b488a06f75c3760a40cc58e37777": {
+    "launchpad": "flap",
+    "peak": 455848,
+    "symbol": "\u534e\u4eba\u9996\u5bcc"
+   },
+   "0x9c23a1850ae763d0f5fb80f1e2a846eaec5b7777": {
+    "launchpad": "flap",
+    "peak": 211879,
+    "symbol": "\u9f99\u5934"
+   },
+   "0xba93d4edb16c703be08ad85b80fd4bb583407777": {
+    "launchpad": "flap_pool_launch",
+    "peak": 416702,
+    "symbol": "FOX"
+   },
+   "0xca520000000000000000001a268623715ae87777": {
+    "launchpad": "flap_pve",
+    "peak": 120887,
+    "symbol": "\u559c\u6c14\u7f8a\u7f8a"
+   },
+   "0xca520000000000000000002369a2fb014f367777": {
+    "launchpad": "flap_pve",
+    "peak": 618860,
+    "symbol": "CAS20"
+   },
+   "0xca520000000000000000003912ca67a7ce977777": {
+    "launchpad": "flap_pve",
+    "peak": 1567096,
+    "symbol": "\u98de\u7f8a"
+   },
+   "0xca52000000000000000000422ea7dacdf6c17777": {
+    "launchpad": "flap_pve",
+    "peak": 439272,
+    "symbol": "SOCK"
+   },
+   "0xca520000000000000000005d9f4c8f525aaa7777": {
+    "launchpad": "flap_pve",
+    "peak": 324617,
+    "symbol": "Druk"
+   },
+   "0xca520000000000000000005e14e02907bd097777": {
+    "launchpad": "flap_pve",
+    "peak": 408132,
+    "symbol": "SUMMER"
+   },
+   "0xca5200000000000000000072d6bfed53c0c07777": {
+    "launchpad": "flap_pve",
+    "peak": 966541,
+    "symbol": "\u9020\u6d6a"
+   },
+   "0xca520000000000000000007c846be936a8527777": {
+    "launchpad": "flap_pve",
+    "peak": 538696,
+    "symbol": "\u5b89\u5c0f\u961f"
+   },
+   "0xca52000000000000000000bafe9db1391e357777": {
+    "launchpad": "flap_pve",
+    "peak": 191168,
+    "symbol": "\u96f7\u9f99"
+   },
+   "0xca52000000000000000000bd5af5af691ce67777": {
+    "launchpad": "flap_pve",
+    "peak": 153867,
+    "symbol": "\u8d22\u8fd0\u98de\u7f8a"
+   },
+   "0xca52000000000000000000e0dc65b0ade8c47777": {
+    "launchpad": "flap_pve",
+    "peak": 262513,
+    "symbol": "\u8715\u53d8"
+   },
+   "0xd59714013890e6615cc1a5eb1764d3223e0f7777": {
+    "launchpad": "flap",
+    "peak": 288479,
+    "symbol": "\u873b\u8713\u72d7"
+   },
+   "0xdbef02ee0459439a3fddd113ea997b34ce0a7777": {
+    "launchpad": "flap",
+    "peak": 2540015,
+    "symbol": "GMC"
+   },
+   "0xe57f7c9021f7fd20df148755f3ee61a732217777": {
+    "launchpad": "flap",
+    "peak": 581599,
+    "symbol": "Ave\u4eba\u751f"
+   }
+  },
+  "samples": 1,
+  "words": {
+   "aid": 1,
+   "ant": 1,
+   "auspicious": 1,
+   "ave": 4,
+   "burn": 1,
+   "cas20": 1,
+   "chinese": 1,
+   "devil": 1,
+   "dontbuy": 1,
+   "dragon": 2,
+   "druk": 4,
+   "flap": 1,
+   "fox": 1,
+   "fun": 1,
+   "gmc": 3,
+   "goat": 1,
+   "happy2027": 1,
+   "hold": 1,
+   "mao": 1,
+   "mutant": 1,
+   "nft": 1,
+   "pluto": 1,
+   "qq1139763055": 1,
+   "qune": 1,
+   "return": 1,
+   "runed": 1,
+   "satur": 1,
+   "sheep": 1,
+   "shibcat": 1,
+   "snowball": 1,
+   "sock": 2,
+   "sockcoin": 2,
+   "summer": 2,
+   "suncoin": 1,
+   "thunder": 2,
+   "uponly": 2,
+   "wfai": 6,
+   "yang": 1
   }
  }
 }

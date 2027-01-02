@@ -1960,6 +1960,40 @@
   ],
   "removed_at": "2027-01-01T12:26:32.622406+00:00"
  },
+ "0x622279fd5550007135493dd69f428429da36f0ae": {
+  "hits": [
+   {
+    "avg_entry_mcap": 29538,
+    "first_buy_time": 1797913120,
+    "first_entry_mcap": 29538,
+    "found_at": "2026-12-28T23:42:46.529180+00:00",
+    "funder": "0x8c826f795466e39acbff1bb4eeeb759609377ba1",
+    "funder_name": null,
+    "mint": "0xacc24104c9e5cbe319c500eab381979c7ecf7777",
+    "multiple": 9.37,
+    "n_trades": 22,
+    "origin": "flap",
+    "pnl_usd": 2137.48,
+    "qualified": true,
+    "realised_multiple": 9.37,
+    "source": "gmgn",
+    "still_holding_pct": 21.2,
+    "symbol": "XUEQIU",
+    "tier": "5x+",
+    "total_multiple": 12.41,
+    "transferred_out": false,
+    "unrealised_usd": 789.78,
+    "usd_in": 259.07,
+    "usd_out": 2426.4,
+    "wallet": "0x622279fd5550007135493dd69f428429da36f0ae",
+    "wallet_tags": []
+   }
+  ],
+  "reasons": [
+   "near_bot"
+  ],
+  "removed_at": "2027-01-02T00:10:06.964059+00:00"
+ },
  "0x630ae8f59f65d02ea6ceab98682f05488f08d0cd": {
   "hits": [
    {
